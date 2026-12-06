@@ -13,7 +13,7 @@ val keyFile = rootProject.file("key.properties")
 if (keyFile.exists()) FileInputStream(keyFile).use { keyProps.load(it) }
 
 android {
-    namespace = "`in`.englishbuddy.english_buddy"
+    namespace = "com.englishbuddy.app"
     compileSdk = flutter.compileSdkVersion
     ndkVersion = flutter.ndkVersion
 
@@ -24,7 +24,7 @@ android {
 
     defaultConfig {
         // TODO: Specify your own unique Application ID (https://developer.android.com/studio/build/application-id.html).
-        applicationId = "`in`.englishbuddy.app"
+        applicationId = "com.englishbuddy.app"
         // You can update the following values to match your application needs.
         // For more information, see: https://flutter.dev/to/review-gradle-config.
         minSdk = maxOf(flutter.minSdkVersion, 23)

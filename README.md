@@ -87,7 +87,7 @@ flutter build apk --debug
    Without `key.properties` the release build falls back to the debug key, which is fine for home use but not for the Play Store.
 4. Install: `adb install build/app/outputs/flutter-apk/app-release.apk`, or copy the APK to the phone and open it (allow "install unknown apps" for the file manager).
 
-App id: `in.englishbuddy.app`, minimum Android 6.0 (API 23).
+App id: `com.englishbuddy.app`, minimum Android 6.0 (API 23).
 
 ## Live AI teacher (optional)
 
