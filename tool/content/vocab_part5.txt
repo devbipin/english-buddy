@@ -1,0 +1,43 @@
+# animals|Animals|प्राणी|🐘
+bee|मधमाशी|🐝|bee|The bee makes honey.|मधमाशी मध बनवते.
+spider|कोळी|🕷️|spi-der|The spider makes a web.|कोळी जाळे विणतो.
+snail|गोगलगाय|🐌|snail|The snail is very slow.|गोगलगाय खूप हळू चालते.
+whale|देवमासा|🐋|whale|The whale lives in the sea.|देवमासा समुद्रात राहतो.
+dolphin|डॉल्फिन|🐬|dol-phin|The dolphin is smart.|डॉल्फिन हुशार असतो.
+ox|बैल|🐂|ox|The ox helps the farmer.|बैल शेतकऱ्याला मदत करतो.
+puppy|पिल्लू|🐶|pup-py|The puppy is playful.|पिल्लू खेळकर आहे.
+kitten|मांजरीचे पिल्लू|🐱|kit-ten|The kitten is sleeping.|मांजरीचे पिल्लू झोपले आहे.
+lizard|पाल|🦎|liz-ard|A lizard is on the wall.|भिंतीवर पाल आहे.
+mosquito|डास|🦟|mos-qui-to|A mosquito bites.|डास चावतो.
+crab|खेकडा|🦀|crab|The crab walks sideways.|खेकडा तिरका चालतो.
+kangaroo|कांगारू|🦘|kan-ga-roo|The kangaroo jumps high.|कांगारू उंच उडी मारतो.
+panda|पांडा|🐼|pan-da|The panda eats bamboo.|पांडा बांबू खातो.
+# school|School objects|शाळेतील वस्तू|🎒
+map|नकाशा|🗺️|map|Look at the map of India.|भारताचा नकाशा बघ.
+computer|संगणक|💻|com-pu-ter|We learn on the computer.|आम्ही संगणकावर शिकतो.
+picture|चित्र|🖼️|pic-ture|Draw a picture.|एक चित्र काढ.
+word|शब्द|🔤|word|Read this word.|हा शब्द वाच.
+letter|अक्षर|🅰️|let-ter|A is the first letter.|A हे पहिले अक्षर आहे.
+story|गोष्ट|📖|sto-ry|Tell me a story.|मला एक गोष्ट सांग.
+question|प्रश्न|❓|ques-tion|Ask a question.|एक प्रश्न विचार.
+answer|उत्तर|💡|an-swer|I know the answer.|मला उत्तर माहीत आहे.
+# nature|Nature|निसर्ग|🌳
+island|बेट|🏝️|is-land|An island has water all around.|बेटाच्या चारही बाजूंनी पाणी असते.
+desert|वाळवंट|🏜️|des-ert|A desert has a lot of sand.|वाळवंटात खूप वाळू असते.
+waterfall|धबधबा|💦|wa-ter-fall|The waterfall is beautiful.|धबधबा सुंदर आहे.
+sunflower|सूर्यफूल|🌻|sun-flow-er|The sunflower is yellow.|सूर्यफूल पिवळे आहे.
+field|शेत|🌾|field|The farmer works in the field.|शेतकरी शेतात काम करतो.
+cave|गुहा|🕳️|cave|The bear lives in a cave.|अस्वल गुहेत राहते.
+# household|Household objects|घरातील वस्तू|🏠
+sofa|सोफा|🛋️|so-fa|We sit on the sofa.|आम्ही सोफ्यावर बसतो.
+roof|छत|🏠|roof|The cat is on the roof.|मांजर छतावर आहे.
+wall|भिंत|🧱|wall|There is a clock on the wall.|भिंतीवर घड्याळ आहे.
+box|खोके|📦|box|The toys are in the box.|खेळणी खोक्यात आहेत.
+candle|मेणबत्ती|🕯️|can-dle|Light the candle.|मेणबत्ती लाव.
+fridge|फ्रिज|🧊|fridge|Milk is in the fridge.|दूध फ्रिजमध्ये आहे.
+# food|Food and drinks|खाणे आणि पेये|🍛
+pizza|पिझ्झा|🍕|piz-za|We share a pizza.|आम्ही पिझ्झा वाटून खातो.
+popcorn|पॉपकॉर्न|🍿|pop-corn|I eat popcorn at the movie.|मी चित्रपट पाहताना पॉपकॉर्न खातो.
+chocolate|चॉकलेट|🍫|choc-o-late|Chocolate is sweet.|चॉकलेट गोड असते.
+jam|जॅम|🍓|jam|I put jam on bread.|मी ब्रेडवर जॅम लावतो.
+peanuts|शेंगदाणे|🥜|pea-nuts|Monkeys like peanuts.|माकडांना शेंगदाणे आवडतात.

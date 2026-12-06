@@ -1,0 +1,705 @@
+{
+"scenarios": [
+{
+"id": "intro",
+"title": "Introducing yourself",
+"marathiTitle": "स्वतःची ओळख",
+"emoji": "🙋",
+"turns": [
+{
+"prompt": "What is your name?",
+"expected": [
+[
+"my name is",
+"i am",
+"i'm"
+]
+],
+"model": "My name is {name}.",
+"marathiHint": "तुझे नाव सांग: My name is ..."
+},
+{
+"prompt": "How old are you?",
+"expected": [
+[
+"years",
+"year",
+"eight",
+"seven",
+"nine",
+"8",
+"7",
+"9"
+]
+],
+"model": "I am eight years old.",
+"marathiHint": "तुझे वय सांग: I am ... years old."
+},
+{
+"prompt": "Where do you live?",
+"expected": [
+[
+"live",
+"pune",
+"in"
+]
+],
+"model": "I live in Pune.",
+"marathiHint": "तू कुठे राहतोस? I live in ..."
+},
+{
+"prompt": "Which class are you in?",
+"expected": [
+[
+"class",
+"grade",
+"standard",
+"second",
+"two",
+"2"
+]
+],
+"model": "I am in Grade 2.",
+"marathiHint": "तू कोणत्या इयत्तेत आहेस? I am in Grade ..."
+}
+]
+},
+{
+"id": "family",
+"title": "Talking about your family",
+"marathiTitle": "कुटुंबाबद्दल बोलणे",
+"emoji": "👨‍👩‍👧",
+"turns": [
+{
+"prompt": "How many people are there in your family?",
+"expected": [
+[
+"three",
+"four",
+"five",
+"six",
+"seven",
+"3",
+"4",
+"5",
+"6",
+"7",
+"people",
+"members"
+]
+],
+"model": "There are four people in my family.",
+"marathiHint": "तुझ्या कुटुंबात किती लोक आहेत? There are ... people in my family."
+},
+{
+"prompt": "What does your mother like?",
+"expected": [
+[
+"likes",
+"like",
+"loves"
+]
+],
+"model": "My mother likes cooking.",
+"marathiHint": "आईला काय आवडते? My mother likes ..."
+},
+{
+"prompt": "Do you have a brother or a sister?",
+"expected": [
+[
+"yes",
+"no",
+"brother",
+"sister"
+]
+],
+"model": "Yes, I have a sister.",
+"marathiHint": "तुला भाऊ किंवा बहीण आहे का? Yes, I have a ... / No, I do not."
+}
+]
+},
+{
+"id": "teacher",
+"title": "Talking to your teacher",
+"marathiTitle": "शिक्षकांशी बोलणे",
+"emoji": "🧑‍🏫",
+"turns": [
+{
+"prompt": "Good morning! How are you today?",
+"expected": [
+[
+"fine",
+"good",
+"great",
+"well",
+"okay",
+"ok",
+"happy"
+]
+],
+"model": "Good morning, teacher! I am fine, thank you.",
+"marathiHint": "तू कसा आहेस? I am fine, thank you."
+},
+{
+"prompt": "You forgot your notebook. What will you say?",
+"expected": [
+[
+"sorry"
+]
+],
+"model": "Sorry, teacher. I forgot my notebook.",
+"marathiHint": "माफी मागताना Sorry म्हणतात."
+},
+{
+"prompt": "You did not understand. What can you ask?",
+"expected": [
+[
+"please",
+"again",
+"repeat",
+"explain"
+]
+],
+"model": "Please can you explain again?",
+"marathiHint": "पुन्हा सांगायला सांग: Please explain again."
+}
+]
+},
+{
+"id": "permission",
+"title": "Asking for permission",
+"marathiTitle": "परवानगी मागणे",
+"emoji": "🙏",
+"turns": [
+{
+"prompt": "You want to drink water in class. What will you ask?",
+"expected": [
+[
+"may i",
+"can i",
+"please"
+],
+[
+"water",
+"drink"
+]
+],
+"model": "May I drink water, please?",
+"marathiHint": "परवानगी मागताना May I ... please? म्हणतात."
+},
+{
+"prompt": "You want to go to the washroom. What will you ask?",
+"expected": [
+[
+"may i",
+"can i",
+"please"
+],
+[
+"washroom",
+"toilet",
+"bathroom",
+"go"
+]
+],
+"model": "May I go to the washroom, please?",
+"marathiHint": "May I go to the washroom, please?"
+},
+{
+"prompt": "You want to borrow your friend's eraser. What will you say?",
+"expected": [
+[
+"may i",
+"can i",
+"please"
+],
+[
+"eraser",
+"rubber",
+"borrow",
+"use"
+]
+],
+"model": "Can I borrow your eraser, please?",
+"marathiHint": "Can I borrow your eraser, please?"
+}
+]
+},
+{
+"id": "friends",
+"title": "Talking to friends",
+"marathiTitle": "मित्रांशी बोलणे",
+"emoji": "🧑‍🤝‍🧑",
+"turns": [
+{
+"prompt": "Hi! Do you want to play with me?",
+"expected": [
+[
+"yes",
+"sure",
+"okay",
+"ok",
+"no",
+"let's",
+"lets"
+]
+],
+"model": "Yes! Let's play together.",
+"marathiHint": "Yes, let's play! म्हणजे हो, चल खेळूया."
+},
+{
+"prompt": "What game do you like?",
+"expected": [
+[
+"like",
+"cricket",
+"football",
+"hide",
+"tag",
+"carrom",
+"chess",
+"game"
+]
+],
+"model": "I like cricket.",
+"marathiHint": "तुला कोणता खेळ आवडतो? I like ..."
+},
+{
+"prompt": "What is your favourite colour?",
+"expected": [
+[
+"red",
+"blue",
+"green",
+"yellow",
+"pink",
+"orange",
+"purple",
+"black",
+"white",
+"colour",
+"color"
+]
+],
+"model": "My favourite colour is blue.",
+"marathiHint": "My favourite colour is ..."
+}
+]
+},
+{
+"id": "shopping",
+"title": "Shopping",
+"marathiTitle": "खरेदी",
+"emoji": "🛒",
+"turns": [
+{
+"prompt": "Welcome to the shop! What do you want?",
+"expected": [
+[
+"want",
+"like",
+"please",
+"give"
+]
+],
+"model": "I want two bananas, please.",
+"marathiHint": "तुला काय हवे आहे? I want ... please."
+},
+{
+"prompt": "How many apples do you want?",
+"expected": [
+[
+"one",
+"two",
+"three",
+"four",
+"five",
+"six",
+"1",
+"2",
+"3",
+"4",
+"5",
+"6",
+"apples"
+]
+],
+"model": "I want three apples, please.",
+"marathiHint": "किती? I want ... apples."
+},
+{
+"prompt": "That is twenty rupees. Here are your apples!",
+"expected": [
+[
+"thank"
+]
+],
+"model": "Thank you!",
+"marathiHint": "वस्तू मिळाल्यावर Thank you म्हण."
+}
+]
+},
+{
+"id": "restaurant",
+"title": "Visiting a restaurant",
+"marathiTitle": "उपाहारगृहात",
+"emoji": "🍽️",
+"turns": [
+{
+"prompt": "Hello! What would you like to eat?",
+"expected": [
+[
+"like",
+"want",
+"please",
+"dosa",
+"idli",
+"pav",
+"rice",
+"pizza",
+"sandwich"
+]
+],
+"model": "I would like a dosa, please.",
+"marathiHint": "I would like ... please."
+},
+{
+"prompt": "What would you like to drink?",
+"expected": [
+[
+"water",
+"juice",
+"milk",
+"lassi",
+"please",
+"like"
+]
+],
+"model": "Some mango juice, please.",
+"marathiHint": "Some ... please."
+},
+{
+"prompt": "Is the food tasty?",
+"expected": [
+[
+"yes",
+"tasty",
+"good",
+"delicious",
+"nice"
+]
+],
+"model": "Yes, it is very tasty!",
+"marathiHint": "Yes, it is very tasty!"
+}
+]
+},
+{
+"id": "school_talk",
+"title": "Talking about school",
+"marathiTitle": "शाळेबद्दल बोलणे",
+"emoji": "🏫",
+"turns": [
+{
+"prompt": "What is the name of your favourite subject?",
+"expected": [
+[
+"english",
+"maths",
+"math",
+"science",
+"marathi",
+"hindi",
+"drawing",
+"art",
+"subject",
+"evs"
+]
+],
+"model": "My favourite subject is English.",
+"marathiHint": "My favourite subject is ..."
+},
+{
+"prompt": "How do you go to school?",
+"expected": [
+[
+"bus",
+"car",
+"walk",
+"cycle",
+"bicycle",
+"auto",
+"rickshaw",
+"van",
+"scooter"
+]
+],
+"model": "I go to school by bus.",
+"marathiHint": "I go to school by ..."
+},
+{
+"prompt": "What do you do at recess?",
+"expected": [
+[
+"eat",
+"play",
+"lunch",
+"talk",
+"run"
+]
+],
+"model": "I eat my lunch and play with friends.",
+"marathiHint": "मधल्या सुट्टीत तू काय करतोस? I ... "
+}
+]
+},
+{
+"id": "describe",
+"title": "Describing pictures",
+"marathiTitle": "चित्राचे वर्णन",
+"emoji": "🖼️",
+"turns": [
+{
+"prompt": "Look: 🐘🌳. What can you see?",
+"expected": [
+[
+"elephant"
+]
+],
+"model": "I can see an elephant near a tree.",
+"marathiHint": "I can see a ..."
+},
+{
+"prompt": "Look: 🧒⚽🌞. What is the boy doing?",
+"expected": [
+[
+"play",
+"playing",
+"kick",
+"football",
+"ball"
+]
+],
+"model": "The boy is playing football.",
+"marathiHint": "The boy is ...ing."
+},
+{
+"prompt": "Look: 🐈📦. Where is the cat?",
+"expected": [
+[
+"box",
+"in",
+"inside"
+]
+],
+"model": "The cat is in the box.",
+"marathiHint": "The cat is in the ..."
+}
+]
+},
+{
+"id": "hobbies",
+"title": "Talking about hobbies",
+"marathiTitle": "छंदांबद्दल बोलणे",
+"emoji": "🎨",
+"turns": [
+{
+"prompt": "What do you like to do on Sunday?",
+"expected": [
+[
+"like",
+"play",
+"draw",
+"read",
+"watch",
+"sleep",
+"cycle",
+"swim"
+]
+],
+"model": "I like to draw on Sunday.",
+"marathiHint": "I like to ... on Sunday."
+},
+{
+"prompt": "Do you like drawing or singing?",
+"expected": [
+[
+"drawing",
+"singing",
+"draw",
+"sing",
+"both",
+"like"
+]
+],
+"model": "I like drawing.",
+"marathiHint": "I like ..."
+},
+{
+"prompt": "Why do you like it?",
+"expected": [
+[
+"because",
+"fun",
+"happy",
+"nice",
+"good",
+"like"
+]
+],
+"model": "Because it is fun!",
+"marathiHint": "Because it is ..."
+}
+]
+},
+{
+"id": "questions",
+"title": "Asking and answering questions",
+"marathiTitle": "प्रश्न विचारणे व उत्तर देणे",
+"emoji": "❓",
+"turns": [
+{
+"prompt": "Ask me my name.",
+"expected": [
+[
+"what"
+],
+[
+"name"
+]
+],
+"model": "What is your name?",
+"marathiHint": "What is your name? असे विचार."
+},
+{
+"prompt": "Ask me where I live.",
+"expected": [
+[
+"where"
+],
+[
+"live"
+]
+],
+"model": "Where do you live?",
+"marathiHint": "Where do you live? असे विचार."
+},
+{
+"prompt": "Ask me how I am.",
+"expected": [
+[
+"how"
+],
+[
+"you"
+]
+],
+"model": "How are you?",
+"marathiHint": "How are you? असे विचार."
+}
+]
+},
+{
+"id": "routine",
+"title": "Daily routine",
+"marathiTitle": "दिनचर्या",
+"emoji": "⏰",
+"turns": [
+{
+"prompt": "What time do you wake up?",
+"expected": [
+[
+"wake",
+"get up",
+"o'clock",
+"clock",
+"six",
+"seven",
+"five",
+"6",
+"7",
+"5",
+"morning"
+]
+],
+"model": "I wake up at seven o'clock.",
+"marathiHint": "I wake up at ... o'clock."
+},
+{
+"prompt": "What do you do after waking up?",
+"expected": [
+[
+"brush",
+"wash",
+"bath",
+"drink",
+"exercise",
+"pray",
+"teeth"
+]
+],
+"model": "I brush my teeth.",
+"marathiHint": "I brush my teeth."
+},
+{
+"prompt": "What do you do before sleeping?",
+"expected": [
+[
+"read",
+"brush",
+"pray",
+"story",
+"sleep",
+"change",
+"dinner"
+]
+],
+"model": "I read a story before sleeping.",
+"marathiHint": "I ... before sleeping."
+}
+]
+}
+],
+"marathiToEnglish": [
+{
+"marathi": "मी आनंदी आहे.",
+"english": "I am happy."
+},
+{
+"marathi": "हे माझे पुस्तक आहे.",
+"english": "This is my book."
+},
+{
+"marathi": "मला आंबा आवडतो.",
+"english": "I like mango."
+},
+{
+"marathi": "तू कसा आहेस?",
+"english": "How are you?"
+},
+{
+"marathi": "माझे नाव अयान आहे.",
+"english": "My name is Ayan."
+},
+{
+"marathi": "कुत्रा धावतो.",
+"english": "The dog runs."
+},
+{
+"marathi": "आकाश निळे आहे.",
+"english": "The sky is blue."
+},
+{
+"marathi": "मी शाळेत जातो.",
+"english": "I go to school."
+},
+{
+"marathi": "कृपया मला पाणी द्या.",
+"english": "Please give me water."
+},
+{
+"marathi": "आज पाऊस पडत आहे.",
+"english": "It is raining today."
+}
+]
+}

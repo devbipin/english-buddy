@@ -1,0 +1,95 @@
+# emotions|Emotions|भावना|😊
+happy|आनंदी|😊|hap-py|I am happy today.|मी आज आनंदी आहे.
+sad|दुःखी|😢|sad|The boy is sad.|मुलगा दुःखी आहे.
+angry|रागावलेला|😠|an-gry|Do not be angry.|रागावू नकोस.
+scared|घाबरलेला|😨|scared|The cat is scared of the dog.|मांजर कुत्र्याला घाबरते.
+surprised|आश्चर्यचकित|😲|sur-prised|I am surprised by the gift.|भेटवस्तू पाहून मी आश्चर्यचकित झालो.
+tired|थकलेला|😩|tired|I am tired after playing.|खेळून मी थकलो आहे.
+hungry|भुकेलेला|😋|hun-gry|I am hungry.|मला भूक लागली आहे.
+thirsty|तहानलेला|🥵|thirs-ty|I am thirsty. Give me water.|मला तहान लागली आहे. मला पाणी दे.
+sleepy|झोपाळू|😪|sleep-y|The baby is sleepy.|बाळाला झोप आली आहे.
+excited|उत्साही|🤩|ex-cit-ed|I am excited about the trip.|मी सहलीबद्दल उत्साही आहे.
+proud|अभिमानी|😌|proud|My mother is proud of me.|आईला माझा अभिमान आहे.
+shy|लाजाळू|😳|shy|The new girl is shy.|नवी मुलगी लाजाळू आहे.
+calm|शांत|😌|calm|Stay calm and breathe.|शांत राहा आणि श्वास घे.
+brave|धाडसी|🦸|brave|The soldier is brave.|सैनिक धाडसी आहे.
+kind|दयाळू|🤗|kind|Be kind to animals.|प्राण्यांशी दयाळूपणे वाग.
+bored|कंटाळलेला|🥱|bored|I am bored at home.|मला घरी कंटाळा आला आहे.
+worried|काळजीत|😟|wor-ried|Mother is worried about me.|आईला माझी काळजी वाटते.
+love|प्रेम|❤️|love|I love my family.|माझे माझ्या कुटुंबावर प्रेम आहे.
+smile|हसू|😃|smile|She has a sweet smile.|तिचे हसू गोड आहे.
+friendly|मैत्रीपूर्ण|🙂|friend-ly|Our neighbour is friendly.|आमचे शेजारी मैत्रीपूर्ण आहेत.
+# opposites|Opposite words|विरुद्धार्थी शब्द|↔️
+big|मोठा|🐘|big|The elephant is big.|हत्ती मोठा आहे.
+small|लहान|🐭|small|The mouse is small.|उंदीर लहान आहे.
+tall|उंच|🦒|tall|The giraffe is tall.|जिराफ उंच आहे.
+short|बुटका|🐕|short|The puppy is short.|पिल्लू बुटके आहे.
+fast|वेगवान|🐇|fast|The rabbit is fast.|ससा वेगवान आहे.
+slow|हळू|🐢|slow|The tortoise is slow.|कासव हळू आहे.
+up|वर|⬆️|up|The kite goes up.|पतंग वर जातो.
+down|खाली|⬇️|down|The ball falls down.|चेंडू खाली पडतो.
+in|आत|📥|in|The cat is in the box.|मांजर खोक्यात आहे.
+out|बाहेर|📤|out|The dog is out of the house.|कुत्रा घराबाहेर आहे.
+day|दिवस|🌞|day|We play in the day.|आम्ही दिवसा खेळतो.
+night|रात्र|🌃|night|We sleep at night.|आम्ही रात्री झोपतो.
+old|जुना|📜|old|This book is old.|हे पुस्तक जुने आहे.
+new|नवीन|✨|new|I have a new bag.|माझ्याकडे नवीन दप्तर आहे.
+clean|स्वच्छ|🧼|clean|My room is clean.|माझी खोली स्वच्छ आहे.
+dirty|घाणेरडा|💩|dirt-y|My shoes are dirty.|माझे बूट घाणेरडे आहेत.
+full|भरलेला|🥛|full|The glass is full.|पेला भरलेला आहे.
+empty|रिकामा|🫙|emp-ty|The box is empty.|डबा रिकामा आहे.
+heavy|जड|🏋️|heav-y|The bag is heavy.|दप्तर जड आहे.
+light weight|हलका|🪶|light|A feather is light.|पीस हलके असते.
+long|लांब|🐍|long|The snake is long.|साप लांब आहे.
+wet|ओला|💦|wet|My shirt is wet.|माझा शर्ट ओला आहे.
+dry|कोरडा|🏜️|dry|The towel is dry.|टॉवेल कोरडा आहे.
+soft|मऊ|🧸|soft|The teddy is soft.|टेडी मऊ आहे.
+hard|कठीण|🪨|hard|The stone is hard.|दगड कठीण आहे.
+near|जवळ|📍|near|The school is near my house.|शाळा माझ्या घराजवळ आहे.
+far|दूर|🔭|far|The moon is far away.|चंद्र खूप दूर आहे.
+thick|जाड|📚|thick|This book is thick.|हे पुस्तक जाड आहे.
+thin|पातळ|📄|thin|The paper is thin.|कागद पातळ आहे.
+sweet|गोड|🍬|sweet|Sugar is sweet.|साखर गोड असते.
+sour|आंबट|🍋|sour|Lemon is sour.|लिंबू आंबट असते.
+good|चांगला|👍|good|He is a good boy.|तो चांगला मुलगा आहे.
+bad|वाईट|👎|bad|Lying is bad.|खोटे बोलणे वाईट आहे.
+rich|श्रीमंत|💰|rich|The king is rich.|राजा श्रीमंत आहे.
+poor|गरीब|🪙|poor|We help poor people.|आम्ही गरीब लोकांना मदत करतो.
+early|लवकर|🌅|ear-ly|I wake up early.|मी लवकर उठतो.
+late|उशिरा|🌙|late|Do not be late for school.|शाळेत उशिरा जाऊ नकोस.
+young|तरुण|🧒|young|The puppy is young.|पिल्लू लहान आहे.
+# everyday|Everyday English|रोजचे इंग्रजी|💬
+hello|नमस्कार|👋|hel-lo|Hello, how are you?|नमस्कार, तू कसा आहेस?
+goodbye|निरोप|👋|good-bye|Say goodbye to your friends.|मित्रांचा निरोप घे.
+please|कृपया|🙏|please|Please give me water.|कृपया मला पाणी द्या.
+thank you|धन्यवाद|🙏|thank you|Thank you for the gift.|भेटवस्तूबद्दल धन्यवाद.
+sorry|माफ करा|🙇|sor-ry|I am sorry.|मला माफ करा.
+yes|हो|✅|yes|Yes, I can do it.|हो, मी ते करू शकतो.
+no|नाही|❌|no|No, thank you.|नाही, धन्यवाद.
+good morning|सुप्रभात|🌅|good morn-ing|Good morning, teacher!|सुप्रभात, शिक्षक!
+good night|शुभ रात्री|🌙|good night|Good night, mother!|शुभ रात्री, आई!
+welcome|स्वागत|🤗|wel-come|Welcome to our home.|आमच्या घरी तुमचे स्वागत आहे.
+name|नाव|🏷️|name|My name is Ayan.|माझे नाव अयान आहे.
+today|आज|📅|to-day|Today is Monday.|आज सोमवार आहे.
+tomorrow|उद्या|📆|to-mor-row|Tomorrow is a holiday.|उद्या सुट्टी आहे.
+yesterday|काल|🗓️|yes-ter-day|Yesterday it rained.|काल पाऊस पडला.
+morning|सकाळ|🌄|morn-ing|I wake up in the morning.|मी सकाळी उठतो.
+evening|संध्याकाळ|🌇|eve-ning|We play in the evening.|आम्ही संध्याकाळी खेळतो.
+week|आठवडा|📅|week|A week has seven days.|आठवड्यात सात दिवस असतात.
+birthday|वाढदिवस|🎂|birth-day|Today is my birthday.|आज माझा वाढदिवस आहे.
+festival|सण|🪔|fes-ti-val|Diwali is a festival of lights.|दिवाळी हा दिव्यांचा सण आहे.
+gift|भेटवस्तू|🎁|gift|I got a gift.|मला एक भेटवस्तू मिळाली.
+toy|खेळणे|🧸|toy|This is my toy.|हे माझे खेळणे आहे.
+ball|चेंडू|⚽|ball|Throw the ball.|चेंडू फेक.
+kite|पतंग|🪁|kite|We fly kites on Sankranti.|संक्रांतीला आम्ही पतंग उडवतो.
+market|बाजार|🏪|mar-ket|We buy vegetables at the market.|आम्ही बाजारात भाज्या घेतो.
+hospital|रुग्णालय|🏥|hos-pi-tal|The doctor works in a hospital.|डॉक्टर रुग्णालयात काम करतात.
+doctor|डॉक्टर|🧑‍⚕️|doc-tor|The doctor helps sick people.|डॉक्टर आजारी लोकांना मदत करतात.
+farmer|शेतकरी|🧑‍🌾|farm-er|The farmer grows rice.|शेतकरी भात पिकवतो.
+police|पोलीस|👮|po-lice|The police keep us safe.|पोलीस आपले रक्षण करतात.
+temple|मंदिर|🛕|tem-ple|We visit the temple.|आम्ही मंदिरात जातो.
+park|उद्यान|🏞️|park|Children play in the park.|मुले उद्यानात खेळतात.
+money|पैसे|💵|mon-ey|Keep your money safe.|तुझे पैसे सुरक्षित ठेव.
+time|वेळ|⏰|time|What time is it?|किती वाजले?
+Monday|सोमवार|📅|Mon-day|School starts on Monday.|शाळा सोमवारी सुरू होते.
+Sunday|रविवार|📅|Sun-day|Sunday is a holiday.|रविवारी सुट्टी असते.

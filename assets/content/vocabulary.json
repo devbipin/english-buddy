@@ -1,0 +1,6650 @@
+{
+"categories": [
+{
+"id": "fruits",
+"name": "Fruits",
+"marathiName": "फळे",
+"emoji": "🍎"
+},
+{
+"id": "vegetables",
+"name": "Vegetables",
+"marathiName": "भाज्या",
+"emoji": "🥕"
+},
+{
+"id": "animals",
+"name": "Animals",
+"marathiName": "प्राणी",
+"emoji": "🐘"
+},
+{
+"id": "birds",
+"name": "Birds",
+"marathiName": "पक्षी",
+"emoji": "🦜"
+},
+{
+"id": "colours",
+"name": "Colours",
+"marathiName": "रंग",
+"emoji": "🎨"
+},
+{
+"id": "shapes",
+"name": "Shapes",
+"marathiName": "आकार",
+"emoji": "🔷"
+},
+{
+"id": "numbers",
+"name": "Numbers",
+"marathiName": "संख्या",
+"emoji": "🔢"
+},
+{
+"id": "family",
+"name": "Family members",
+"marathiName": "कुटुंबातील सदस्य",
+"emoji": "👨‍👩‍👧"
+},
+{
+"id": "body",
+"name": "Body parts",
+"marathiName": "शरीराचे अवयव",
+"emoji": "🖐️"
+},
+{
+"id": "school",
+"name": "School objects",
+"marathiName": "शाळेतील वस्तू",
+"emoji": "🎒"
+},
+{
+"id": "household",
+"name": "Household objects",
+"marathiName": "घरातील वस्तू",
+"emoji": "🏠"
+},
+{
+"id": "food",
+"name": "Food and drinks",
+"marathiName": "खाणे आणि पेये",
+"emoji": "🍛"
+},
+{
+"id": "clothes",
+"name": "Clothes",
+"marathiName": "कपडे",
+"emoji": "👕"
+},
+{
+"id": "transport",
+"name": "Transport",
+"marathiName": "वाहतूक",
+"emoji": "🚌"
+},
+{
+"id": "nature",
+"name": "Nature",
+"marathiName": "निसर्ग",
+"emoji": "🌳"
+},
+{
+"id": "weather",
+"name": "Weather",
+"marathiName": "हवामान",
+"emoji": "🌦️"
+},
+{
+"id": "actions",
+"name": "Action words",
+"marathiName": "क्रियापदे",
+"emoji": "🏃"
+},
+{
+"id": "emotions",
+"name": "Emotions",
+"marathiName": "भावना",
+"emoji": "😊"
+},
+{
+"id": "opposites",
+"name": "Opposite words",
+"marathiName": "विरुद्धार्थी शब्द",
+"emoji": "↔️"
+},
+{
+"id": "everyday",
+"name": "Everyday English",
+"marathiName": "रोजचे इंग्रजी",
+"emoji": "💬"
+}
+],
+"words": [
+{
+"id": "apple",
+"word": "apple",
+"marathi": "सफरचंद",
+"emoji": "🍎",
+"category": "fruits",
+"syllables": [
+"ap",
+"ple"
+],
+"sentence": "This is a red apple.",
+"marathiSentence": "हे लाल सफरचंद आहे."
+},
+{
+"id": "banana",
+"word": "banana",
+"marathi": "केळे",
+"emoji": "🍌",
+"category": "fruits",
+"syllables": [
+"ba",
+"na",
+"na"
+],
+"sentence": "The banana is yellow.",
+"marathiSentence": "केळे पिवळे आहे."
+},
+{
+"id": "mango",
+"word": "mango",
+"marathi": "आंबा",
+"emoji": "🥭",
+"category": "fruits",
+"syllables": [
+"man",
+"go"
+],
+"sentence": "I like sweet mangoes.",
+"marathiSentence": "मला गोड आंबे आवडतात."
+},
+{
+"id": "orange",
+"word": "orange",
+"marathi": "संत्रे",
+"emoji": "🍊",
+"category": "fruits",
+"syllables": [
+"or",
+"ange"
+],
+"sentence": "The orange is juicy.",
+"marathiSentence": "संत्रे रसाळ आहे."
+},
+{
+"id": "grapes",
+"word": "grapes",
+"marathi": "द्राक्षे",
+"emoji": "🍇",
+"category": "fruits",
+"syllables": [
+"grapes"
+],
+"sentence": "Grapes are green.",
+"marathiSentence": "द्राक्षे हिरवी आहेत."
+},
+{
+"id": "watermelon",
+"word": "watermelon",
+"marathi": "कलिंगड",
+"emoji": "🍉",
+"category": "fruits",
+"syllables": [
+"wa",
+"ter",
+"mel",
+"on"
+],
+"sentence": "The watermelon is big.",
+"marathiSentence": "कलिंगड मोठे आहे."
+},
+{
+"id": "pineapple",
+"word": "pineapple",
+"marathi": "अननस",
+"emoji": "🍍",
+"category": "fruits",
+"syllables": [
+"pine",
+"ap",
+"ple"
+],
+"sentence": "A pineapple has a crown.",
+"marathiSentence": "अननसाला मुकुट असतो."
+},
+{
+"id": "strawberry",
+"word": "strawberry",
+"marathi": "स्ट्रॉबेरी",
+"emoji": "🍓",
+"category": "fruits",
+"syllables": [
+"straw",
+"ber",
+"ry"
+],
+"sentence": "The strawberry is red.",
+"marathiSentence": "स्ट्रॉबेरी लाल आहे."
+},
+{
+"id": "cherry",
+"word": "cherry",
+"marathi": "चेरी",
+"emoji": "🍒",
+"category": "fruits",
+"syllables": [
+"cher",
+"ry"
+],
+"sentence": "The cherry is small.",
+"marathiSentence": "चेरी लहान आहे."
+},
+{
+"id": "lemon",
+"word": "lemon",
+"marathi": "लिंबू",
+"emoji": "🍋",
+"category": "fruits",
+"syllables": [
+"lem",
+"on"
+],
+"sentence": "The lemon is sour.",
+"marathiSentence": "लिंबू आंबट आहे."
+},
+{
+"id": "coconut",
+"word": "coconut",
+"marathi": "नारळ",
+"emoji": "🥥",
+"category": "fruits",
+"syllables": [
+"co",
+"co",
+"nut"
+],
+"sentence": "A coconut is hard.",
+"marathiSentence": "नारळ कडक असतो."
+},
+{
+"id": "pear",
+"word": "pear",
+"marathi": "नासपती",
+"emoji": "🍐",
+"category": "fruits",
+"syllables": [
+"pear"
+],
+"sentence": "The pear is green.",
+"marathiSentence": "नासपती हिरवी आहे."
+},
+{
+"id": "peach",
+"word": "peach",
+"marathi": "पीच",
+"emoji": "🍑",
+"category": "fruits",
+"syllables": [
+"peach"
+],
+"sentence": "The peach is soft.",
+"marathiSentence": "पीच मऊ आहे."
+},
+{
+"id": "kiwi",
+"word": "kiwi",
+"marathi": "किवी",
+"emoji": "🥝",
+"category": "fruits",
+"syllables": [
+"ki",
+"wi"
+],
+"sentence": "A kiwi is brown outside.",
+"marathiSentence": "किवी बाहेरून तपकिरी असते."
+},
+{
+"id": "guava",
+"word": "guava",
+"marathi": "पेरू",
+"emoji": "🍈",
+"category": "fruits",
+"syllables": [
+"gua",
+"va"
+],
+"sentence": "I eat a guava.",
+"marathiSentence": "मी पेरू खातो."
+},
+{
+"id": "papaya",
+"word": "papaya",
+"marathi": "पपई",
+"emoji": "🍈",
+"category": "fruits",
+"syllables": [
+"pa",
+"pa",
+"ya"
+],
+"sentence": "Papaya is good for health.",
+"marathiSentence": "पपई आरोग्यासाठी चांगली आहे."
+},
+{
+"id": "pomegranate",
+"word": "pomegranate",
+"marathi": "डाळिंब",
+"emoji": "🍎",
+"category": "fruits",
+"syllables": [
+"pom",
+"e",
+"gran",
+"ate"
+],
+"sentence": "A pomegranate has many seeds.",
+"marathiSentence": "डाळिंबात खूप दाणे असतात."
+},
+{
+"id": "fig",
+"word": "fig",
+"marathi": "अंजीर",
+"emoji": "",
+"category": "fruits",
+"syllables": [
+"fig"
+],
+"sentence": "The fig is sweet.",
+"marathiSentence": "अंजीर गोड आहे."
+},
+{
+"id": "chikoo",
+"word": "chikoo",
+"marathi": "चिकू",
+"emoji": "",
+"category": "fruits",
+"syllables": [
+"chi",
+"koo"
+],
+"sentence": "Chikoo is brown.",
+"marathiSentence": "चिकू तपकिरी आहे."
+},
+{
+"id": "jackfruit",
+"word": "jackfruit",
+"marathi": "फणस",
+"emoji": "🍈",
+"category": "fruits",
+"syllables": [
+"jack",
+"fruit"
+],
+"sentence": "A jackfruit is very big.",
+"marathiSentence": "फणस खूप मोठा असतो."
+},
+{
+"id": "custard_apple",
+"word": "custard apple",
+"marathi": "सीताफळ",
+"emoji": "🍏",
+"category": "fruits",
+"syllables": [
+"cus",
+"tard ap",
+"ple"
+],
+"sentence": "A custard apple is sweet.",
+"marathiSentence": "सीताफळ गोड असते."
+},
+{
+"id": "blueberry",
+"word": "blueberry",
+"marathi": "ब्लूबेरी",
+"emoji": "🫐",
+"category": "fruits",
+"syllables": [
+"blue",
+"ber",
+"ry"
+],
+"sentence": "Blueberries are tiny.",
+"marathiSentence": "ब्लूबेरी खूप लहान असतात."
+},
+{
+"id": "melon",
+"word": "melon",
+"marathi": "खरबूज",
+"emoji": "🍈",
+"category": "fruits",
+"syllables": [
+"mel",
+"on"
+],
+"sentence": "The melon is round.",
+"marathiSentence": "खरबूज गोल आहे."
+},
+{
+"id": "dates",
+"word": "dates",
+"marathi": "खजूर",
+"emoji": "🌴",
+"category": "fruits",
+"syllables": [
+"dates"
+],
+"sentence": "Dates are sweet.",
+"marathiSentence": "खजूर गोड असतात."
+},
+{
+"id": "potato",
+"word": "potato",
+"marathi": "बटाटा",
+"emoji": "🥔",
+"category": "vegetables",
+"syllables": [
+"po",
+"ta",
+"to"
+],
+"sentence": "I like potato.",
+"marathiSentence": "मला बटाटा आवडतो."
+},
+{
+"id": "tomato",
+"word": "tomato",
+"marathi": "टोमॅटो",
+"emoji": "🍅",
+"category": "vegetables",
+"syllables": [
+"to",
+"ma",
+"to"
+],
+"sentence": "The tomato is red.",
+"marathiSentence": "टोमॅटो लाल आहे."
+},
+{
+"id": "onion",
+"word": "onion",
+"marathi": "कांदा",
+"emoji": "🧅",
+"category": "vegetables",
+"syllables": [
+"on",
+"ion"
+],
+"sentence": "Cutting an onion makes eyes water.",
+"marathiSentence": "कांदा कापताना डोळ्यांत पाणी येते."
+},
+{
+"id": "carrot",
+"word": "carrot",
+"marathi": "गाजर",
+"emoji": "🥕",
+"category": "vegetables",
+"syllables": [
+"car",
+"rot"
+],
+"sentence": "The carrot is orange.",
+"marathiSentence": "गाजर केशरी आहे."
+},
+{
+"id": "cabbage",
+"word": "cabbage",
+"marathi": "कोबी",
+"emoji": "🥬",
+"category": "vegetables",
+"syllables": [
+"cab",
+"bage"
+],
+"sentence": "The cabbage is green.",
+"marathiSentence": "कोबी हिरवा आहे."
+},
+{
+"id": "cauliflower",
+"word": "cauliflower",
+"marathi": "फुलकोबी",
+"emoji": "🥦",
+"category": "vegetables",
+"syllables": [
+"cau",
+"li",
+"flow",
+"er"
+],
+"sentence": "The cauliflower is white.",
+"marathiSentence": "फुलकोबी पांढरा आहे."
+},
+{
+"id": "brinjal",
+"word": "brinjal",
+"marathi": "वांगे",
+"emoji": "🍆",
+"category": "vegetables",
+"syllables": [
+"brin",
+"jal"
+],
+"sentence": "Brinjal is purple.",
+"marathiSentence": "वांगे जांभळे आहे."
+},
+{
+"id": "peas",
+"word": "peas",
+"marathi": "मटार",
+"emoji": "🫛",
+"category": "vegetables",
+"syllables": [
+"peas"
+],
+"sentence": "Peas are small and green.",
+"marathiSentence": "मटार लहान आणि हिरवे असतात."
+},
+{
+"id": "cucumber",
+"word": "cucumber",
+"marathi": "काकडी",
+"emoji": "🥒",
+"category": "vegetables",
+"syllables": [
+"cu",
+"cum",
+"ber"
+],
+"sentence": "The cucumber is cool.",
+"marathiSentence": "काकडी थंड आहे."
+},
+{
+"id": "pumpkin",
+"word": "pumpkin",
+"marathi": "भोपळा",
+"emoji": "🎃",
+"category": "vegetables",
+"syllables": [
+"pump",
+"kin"
+],
+"sentence": "The pumpkin is round.",
+"marathiSentence": "भोपळा गोल आहे."
+},
+{
+"id": "spinach",
+"word": "spinach",
+"marathi": "पालक",
+"emoji": "🥬",
+"category": "vegetables",
+"syllables": [
+"spin",
+"ach"
+],
+"sentence": "Spinach makes us strong.",
+"marathiSentence": "पालक आपल्याला मजबूत बनवतो."
+},
+{
+"id": "garlic",
+"word": "garlic",
+"marathi": "लसूण",
+"emoji": "🧄",
+"category": "vegetables",
+"syllables": [
+"gar",
+"lic"
+],
+"sentence": "Garlic smells strong.",
+"marathiSentence": "लसणाचा वास तीव्र असतो."
+},
+{
+"id": "ginger",
+"word": "ginger",
+"marathi": "आले",
+"emoji": "🫚",
+"category": "vegetables",
+"syllables": [
+"gin",
+"ger"
+],
+"sentence": "Mother puts ginger in tea.",
+"marathiSentence": "आई चहात आले घालते."
+},
+{
+"id": "corn",
+"word": "corn",
+"marathi": "मका",
+"emoji": "🌽",
+"category": "vegetables",
+"syllables": [
+"corn"
+],
+"sentence": "Corn is yellow.",
+"marathiSentence": "मका पिवळा आहे."
+},
+{
+"id": "chilli",
+"word": "chilli",
+"marathi": "मिरची",
+"emoji": "🌶️",
+"category": "vegetables",
+"syllables": [
+"chil",
+"li"
+],
+"sentence": "The chilli is hot.",
+"marathiSentence": "मिरची तिखट आहे."
+},
+{
+"id": "capsicum",
+"word": "capsicum",
+"marathi": "ढोबळी मिरची",
+"emoji": "🫑",
+"category": "vegetables",
+"syllables": [
+"cap",
+"si",
+"cum"
+],
+"sentence": "The capsicum is green.",
+"marathiSentence": "ढोबळी मिरची हिरवी आहे."
+},
+{
+"id": "beans",
+"word": "beans",
+"marathi": "घेवडा",
+"emoji": "🫛",
+"category": "vegetables",
+"syllables": [
+"beans"
+],
+"sentence": "We eat beans for lunch.",
+"marathiSentence": "आम्ही जेवणात घेवडा खातो."
+},
+{
+"id": "radish",
+"word": "radish",
+"marathi": "मुळा",
+"emoji": "🥕",
+"category": "vegetables",
+"syllables": [
+"rad",
+"ish"
+],
+"sentence": "The radish is white.",
+"marathiSentence": "मुळा पांढरा आहे."
+},
+{
+"id": "beetroot",
+"word": "beetroot",
+"marathi": "बीट",
+"emoji": "🫜",
+"category": "vegetables",
+"syllables": [
+"beet",
+"root"
+],
+"sentence": "Beetroot is dark red.",
+"marathiSentence": "बीट गडद लाल असते."
+},
+{
+"id": "lady_finger",
+"word": "lady finger",
+"marathi": "भेंडी",
+"emoji": "🫛",
+"category": "vegetables",
+"syllables": [
+"la",
+"dy fin",
+"ger"
+],
+"sentence": "I like lady finger.",
+"marathiSentence": "मला भेंडी आवडते."
+},
+{
+"id": "mushroom",
+"word": "mushroom",
+"marathi": "अळंबी",
+"emoji": "🍄",
+"category": "vegetables",
+"syllables": [
+"mush",
+"room"
+],
+"sentence": "A mushroom looks like an umbrella.",
+"marathiSentence": "अळंबी छत्रीसारखी दिसते."
+},
+{
+"id": "sweet_potato",
+"word": "sweet potato",
+"marathi": "रताळे",
+"emoji": "🍠",
+"category": "vegetables",
+"syllables": [
+"sweet po",
+"ta",
+"to"
+],
+"sentence": "Sweet potato is sweet.",
+"marathiSentence": "रताळे गोड असते."
+},
+{
+"id": "coriander",
+"word": "coriander",
+"marathi": "कोथिंबीर",
+"emoji": "🌿",
+"category": "vegetables",
+"syllables": [
+"co",
+"ri",
+"an",
+"der"
+],
+"sentence": "Coriander leaves are green.",
+"marathiSentence": "कोथिंबिरीची पाने हिरवी असतात."
+},
+{
+"id": "broccoli",
+"word": "broccoli",
+"marathi": "ब्रोकोली",
+"emoji": "🥦",
+"category": "vegetables",
+"syllables": [
+"broc",
+"co",
+"li"
+],
+"sentence": "Broccoli looks like a small tree.",
+"marathiSentence": "ब्रोकोली लहान झाडासारखी दिसते."
+},
+{
+"id": "lettuce",
+"word": "lettuce",
+"marathi": "लेट्यूस",
+"emoji": "🥬",
+"category": "vegetables",
+"syllables": [
+"let",
+"tuce"
+],
+"sentence": "Lettuce is used in salad.",
+"marathiSentence": "लेट्यूस सॅलडमध्ये वापरतात."
+},
+{
+"id": "dog",
+"word": "dog",
+"marathi": "कुत्रा",
+"emoji": "🐕",
+"category": "animals",
+"syllables": [
+"dog"
+],
+"sentence": "The dog barks.",
+"marathiSentence": "कुत्रा भुंकतो."
+},
+{
+"id": "cat",
+"word": "cat",
+"marathi": "मांजर",
+"emoji": "🐈",
+"category": "animals",
+"syllables": [
+"cat"
+],
+"sentence": "The cat drinks milk.",
+"marathiSentence": "मांजर दूध पिते."
+},
+{
+"id": "cow",
+"word": "cow",
+"marathi": "गाय",
+"emoji": "🐄",
+"category": "animals",
+"syllables": [
+"cow"
+],
+"sentence": "The cow gives milk.",
+"marathiSentence": "गाय दूध देते."
+},
+{
+"id": "buffalo",
+"word": "buffalo",
+"marathi": "म्हैस",
+"emoji": "🐃",
+"category": "animals",
+"syllables": [
+"buf",
+"fa",
+"lo"
+],
+"sentence": "The buffalo is black.",
+"marathiSentence": "म्हैस काळी आहे."
+},
+{
+"id": "goat",
+"word": "goat",
+"marathi": "बकरी",
+"emoji": "🐐",
+"category": "animals",
+"syllables": [
+"goat"
+],
+"sentence": "The goat eats grass.",
+"marathiSentence": "बकरी गवत खाते."
+},
+{
+"id": "sheep",
+"word": "sheep",
+"marathi": "मेंढी",
+"emoji": "🐑",
+"category": "animals",
+"syllables": [
+"sheep"
+],
+"sentence": "The sheep has soft wool.",
+"marathiSentence": "मेंढीला मऊ लोकर असते."
+},
+{
+"id": "horse",
+"word": "horse",
+"marathi": "घोडा",
+"emoji": "🐎",
+"category": "animals",
+"syllables": [
+"horse"
+],
+"sentence": "The horse runs fast.",
+"marathiSentence": "घोडा वेगाने धावतो."
+},
+{
+"id": "donkey",
+"word": "donkey",
+"marathi": "गाढव",
+"emoji": "🫏",
+"category": "animals",
+"syllables": [
+"don",
+"key"
+],
+"sentence": "The donkey carries a load.",
+"marathiSentence": "गाढव ओझे वाहते."
+},
+{
+"id": "elephant",
+"word": "elephant",
+"marathi": "हत्ती",
+"emoji": "🐘",
+"category": "animals",
+"syllables": [
+"el",
+"e",
+"phant"
+],
+"sentence": "The elephant is big.",
+"marathiSentence": "हत्ती मोठा आहे."
+},
+{
+"id": "lion",
+"word": "lion",
+"marathi": "सिंह",
+"emoji": "🦁",
+"category": "animals",
+"syllables": [
+"li",
+"on"
+],
+"sentence": "The lion roars.",
+"marathiSentence": "सिंह गर्जना करतो."
+},
+{
+"id": "tiger",
+"word": "tiger",
+"marathi": "वाघ",
+"emoji": "🐅",
+"category": "animals",
+"syllables": [
+"ti",
+"ger"
+],
+"sentence": "The tiger has stripes.",
+"marathiSentence": "वाघाच्या अंगावर पट्टे असतात."
+},
+{
+"id": "monkey",
+"word": "monkey",
+"marathi": "माकड",
+"emoji": "🐒",
+"category": "animals",
+"syllables": [
+"mon",
+"key"
+],
+"sentence": "The monkey climbs the tree.",
+"marathiSentence": "माकड झाडावर चढते."
+},
+{
+"id": "bear",
+"word": "bear",
+"marathi": "अस्वल",
+"emoji": "🐻",
+"category": "animals",
+"syllables": [
+"bear"
+],
+"sentence": "The bear is strong.",
+"marathiSentence": "अस्वल ताकदवान आहे."
+},
+{
+"id": "deer",
+"word": "deer",
+"marathi": "हरीण",
+"emoji": "🦌",
+"category": "animals",
+"syllables": [
+"deer"
+],
+"sentence": "The deer runs in the forest.",
+"marathiSentence": "हरीण जंगलात धावते."
+},
+{
+"id": "fox",
+"word": "fox",
+"marathi": "कोल्हा",
+"emoji": "🦊",
+"category": "animals",
+"syllables": [
+"fox"
+],
+"sentence": "The fox is clever.",
+"marathiSentence": "कोल्हा हुशार आहे."
+},
+{
+"id": "wolf",
+"word": "wolf",
+"marathi": "लांडगा",
+"emoji": "🐺",
+"category": "animals",
+"syllables": [
+"wolf"
+],
+"sentence": "The wolf howls at night.",
+"marathiSentence": "लांडगा रात्री ओरडतो."
+},
+{
+"id": "rabbit",
+"word": "rabbit",
+"marathi": "ससा",
+"emoji": "🐇",
+"category": "animals",
+"syllables": [
+"rab",
+"bit"
+],
+"sentence": "The rabbit has long ears.",
+"marathiSentence": "सशाला लांब कान असतात."
+},
+{
+"id": "mouse",
+"word": "mouse",
+"marathi": "उंदीर",
+"emoji": "🐁",
+"category": "animals",
+"syllables": [
+"mouse"
+],
+"sentence": "The mouse is tiny.",
+"marathiSentence": "उंदीर खूप लहान आहे."
+},
+{
+"id": "squirrel",
+"word": "squirrel",
+"marathi": "खार",
+"emoji": "🐿️",
+"category": "animals",
+"syllables": [
+"squir",
+"rel"
+],
+"sentence": "The squirrel eats nuts.",
+"marathiSentence": "खार दाणे खाते."
+},
+{
+"id": "camel",
+"word": "camel",
+"marathi": "उंट",
+"emoji": "🐫",
+"category": "animals",
+"syllables": [
+"cam",
+"el"
+],
+"sentence": "The camel lives in the desert.",
+"marathiSentence": "उंट वाळवंटात राहतो."
+},
+{
+"id": "giraffe",
+"word": "giraffe",
+"marathi": "जिराफ",
+"emoji": "🦒",
+"category": "animals",
+"syllables": [
+"gi",
+"raffe"
+],
+"sentence": "The giraffe has a long neck.",
+"marathiSentence": "जिराफची मान लांब असते."
+},
+{
+"id": "zebra",
+"word": "zebra",
+"marathi": "झेब्रा",
+"emoji": "🦓",
+"category": "animals",
+"syllables": [
+"ze",
+"bra"
+],
+"sentence": "The zebra has black and white stripes.",
+"marathiSentence": "झेब्र्याच्या अंगावर काळे-पांढरे पट्टे असतात."
+},
+{
+"id": "frog",
+"word": "frog",
+"marathi": "बेडूक",
+"emoji": "🐸",
+"category": "animals",
+"syllables": [
+"frog"
+],
+"sentence": "The frog jumps.",
+"marathiSentence": "बेडूक उडी मारतो."
+},
+{
+"id": "snake",
+"word": "snake",
+"marathi": "साप",
+"emoji": "🐍",
+"category": "animals",
+"syllables": [
+"snake"
+],
+"sentence": "The snake has no legs.",
+"marathiSentence": "सापाला पाय नसतात."
+},
+{
+"id": "tortoise",
+"word": "tortoise",
+"marathi": "कासव",
+"emoji": "🐢",
+"category": "animals",
+"syllables": [
+"tor",
+"toise"
+],
+"sentence": "The tortoise walks slowly.",
+"marathiSentence": "कासव हळू चालते."
+},
+{
+"id": "fish",
+"word": "fish",
+"marathi": "मासा",
+"emoji": "🐟",
+"category": "animals",
+"syllables": [
+"fish"
+],
+"sentence": "The fish swims in water.",
+"marathiSentence": "मासा पाण्यात पोहतो."
+},
+{
+"id": "ant",
+"word": "ant",
+"marathi": "मुंगी",
+"emoji": "🐜",
+"category": "animals",
+"syllables": [
+"ant"
+],
+"sentence": "The ant works hard.",
+"marathiSentence": "मुंगी खूप मेहनत करते."
+},
+{
+"id": "butterfly",
+"word": "butterfly",
+"marathi": "फुलपाखरू",
+"emoji": "🦋",
+"category": "animals",
+"syllables": [
+"but",
+"ter",
+"fly"
+],
+"sentence": "The butterfly is colourful.",
+"marathiSentence": "फुलपाखरू रंगीबेरंगी आहे."
+},
+{
+"id": "pig",
+"word": "pig",
+"marathi": "डुक्कर",
+"emoji": "🐖",
+"category": "animals",
+"syllables": [
+"pig"
+],
+"sentence": "The pig likes mud.",
+"marathiSentence": "डुकराला चिखल आवडतो."
+},
+{
+"id": "crocodile",
+"word": "crocodile",
+"marathi": "मगर",
+"emoji": "🐊",
+"category": "animals",
+"syllables": [
+"croc",
+"o",
+"dile"
+],
+"sentence": "The crocodile has sharp teeth.",
+"marathiSentence": "मगरीचे दात धारदार असतात."
+},
+{
+"id": "crow",
+"word": "crow",
+"marathi": "कावळा",
+"emoji": "🐦‍⬛",
+"category": "birds",
+"syllables": [
+"crow"
+],
+"sentence": "The crow is black.",
+"marathiSentence": "कावळा काळा आहे."
+},
+{
+"id": "sparrow",
+"word": "sparrow",
+"marathi": "चिमणी",
+"emoji": "🐦",
+"category": "birds",
+"syllables": [
+"spar",
+"row"
+],
+"sentence": "The sparrow is small.",
+"marathiSentence": "चिमणी लहान आहे."
+},
+{
+"id": "parrot",
+"word": "parrot",
+"marathi": "पोपट",
+"emoji": "🦜",
+"category": "birds",
+"syllables": [
+"par",
+"rot"
+],
+"sentence": "The parrot is green.",
+"marathiSentence": "पोपट हिरवा आहे."
+},
+{
+"id": "peacock",
+"word": "peacock",
+"marathi": "मोर",
+"emoji": "🦚",
+"category": "birds",
+"syllables": [
+"pea",
+"cock"
+],
+"sentence": "The peacock dances in the rain.",
+"marathiSentence": "मोर पावसात नाचतो."
+},
+{
+"id": "pigeon",
+"word": "pigeon",
+"marathi": "कबूतर",
+"emoji": "🕊️",
+"category": "birds",
+"syllables": [
+"pi",
+"geon"
+],
+"sentence": "The pigeon sits on the roof.",
+"marathiSentence": "कबूतर छतावर बसते."
+},
+{
+"id": "owl",
+"word": "owl",
+"marathi": "घुबड",
+"emoji": "🦉",
+"category": "birds",
+"syllables": [
+"owl"
+],
+"sentence": "The owl wakes up at night.",
+"marathiSentence": "घुबड रात्री जागे असते."
+},
+{
+"id": "eagle",
+"word": "eagle",
+"marathi": "गरुड",
+"emoji": "🦅",
+"category": "birds",
+"syllables": [
+"ea",
+"gle"
+],
+"sentence": "The eagle flies high.",
+"marathiSentence": "गरुड उंच उडतो."
+},
+{
+"id": "hen",
+"word": "hen",
+"marathi": "कोंबडी",
+"emoji": "🐔",
+"category": "birds",
+"syllables": [
+"hen"
+],
+"sentence": "The hen lays eggs.",
+"marathiSentence": "कोंबडी अंडी घालते."
+},
+{
+"id": "duck",
+"word": "duck",
+"marathi": "बदक",
+"emoji": "🦆",
+"category": "birds",
+"syllables": [
+"duck"
+],
+"sentence": "The duck swims in the pond.",
+"marathiSentence": "बदक तलावात पोहते."
+},
+{
+"id": "swan",
+"word": "swan",
+"marathi": "हंस",
+"emoji": "🦢",
+"category": "birds",
+"syllables": [
+"swan"
+],
+"sentence": "The swan is white.",
+"marathiSentence": "हंस पांढरा आहे."
+},
+{
+"id": "cuckoo",
+"word": "cuckoo",
+"marathi": "कोकिळा",
+"emoji": "🐦",
+"category": "birds",
+"syllables": [
+"cuck",
+"oo"
+],
+"sentence": "The cuckoo sings sweetly.",
+"marathiSentence": "कोकिळा गोड गाते."
+},
+{
+"id": "kingfisher",
+"word": "kingfisher",
+"marathi": "खंड्या",
+"emoji": "🐦",
+"category": "birds",
+"syllables": [
+"king",
+"fish",
+"er"
+],
+"sentence": "The kingfisher catches fish.",
+"marathiSentence": "खंड्या मासे पकडतो."
+},
+{
+"id": "woodpecker",
+"word": "woodpecker",
+"marathi": "सुतारपक्षी",
+"emoji": "🐦",
+"category": "birds",
+"syllables": [
+"wood",
+"peck",
+"er"
+],
+"sentence": "The woodpecker taps the tree.",
+"marathiSentence": "सुतारपक्षी झाडावर टकटक करतो."
+},
+{
+"id": "flamingo",
+"word": "flamingo",
+"marathi": "रोहित पक्षी",
+"emoji": "🦩",
+"category": "birds",
+"syllables": [
+"fla",
+"min",
+"go"
+],
+"sentence": "The flamingo is pink.",
+"marathiSentence": "रोहित पक्षी गुलाबी असतो."
+},
+{
+"id": "ostrich",
+"word": "ostrich",
+"marathi": "शहामृग",
+"emoji": "🐦",
+"category": "birds",
+"syllables": [
+"os",
+"trich"
+],
+"sentence": "The ostrich cannot fly.",
+"marathiSentence": "शहामृग उडू शकत नाही."
+},
+{
+"id": "penguin",
+"word": "penguin",
+"marathi": "पेंग्विन",
+"emoji": "🐧",
+"category": "birds",
+"syllables": [
+"pen",
+"guin"
+],
+"sentence": "The penguin lives in the cold.",
+"marathiSentence": "पेंग्विन थंड प्रदेशात राहतो."
+},
+{
+"id": "vulture",
+"word": "vulture",
+"marathi": "गिधाड",
+"emoji": "🦅",
+"category": "birds",
+"syllables": [
+"vul",
+"ture"
+],
+"sentence": "The vulture has big wings.",
+"marathiSentence": "गिधाडाचे पंख मोठे असतात."
+},
+{
+"id": "rooster",
+"word": "rooster",
+"marathi": "कोंबडा",
+"emoji": "🐓",
+"category": "birds",
+"syllables": [
+"roos",
+"ter"
+],
+"sentence": "The rooster wakes us up.",
+"marathiSentence": "कोंबडा आपल्याला उठवतो."
+},
+{
+"id": "nest",
+"word": "nest",
+"marathi": "घरटे",
+"emoji": "🪺",
+"category": "birds",
+"syllables": [
+"nest"
+],
+"sentence": "The bird lives in a nest.",
+"marathiSentence": "पक्षी घरट्यात राहतो."
+},
+{
+"id": "feather",
+"word": "feather",
+"marathi": "पीस",
+"emoji": "🪶",
+"category": "birds",
+"syllables": [
+"feath",
+"er"
+],
+"sentence": "The feather is light.",
+"marathiSentence": "पीस हलके असते."
+},
+{
+"id": "wing",
+"word": "wing",
+"marathi": "पंख",
+"emoji": "🪽",
+"category": "birds",
+"syllables": [
+"wing"
+],
+"sentence": "A bird has two wings.",
+"marathiSentence": "पक्ष्याला दोन पंख असतात."
+},
+{
+"id": "beak",
+"word": "beak",
+"marathi": "चोच",
+"emoji": "🐤",
+"category": "birds",
+"syllables": [
+"beak"
+],
+"sentence": "The bird has a sharp beak.",
+"marathiSentence": "पक्ष्याची चोच धारदार असते."
+},
+{
+"id": "egg",
+"word": "egg",
+"marathi": "अंडे",
+"emoji": "🥚",
+"category": "birds",
+"syllables": [
+"egg"
+],
+"sentence": "The egg is white.",
+"marathiSentence": "अंडे पांढरे आहे."
+},
+{
+"id": "red",
+"word": "red",
+"marathi": "लाल",
+"emoji": "🟥",
+"category": "colours",
+"syllables": [
+"red"
+],
+"sentence": "The rose is red.",
+"marathiSentence": "गुलाब लाल आहे."
+},
+{
+"id": "blue",
+"word": "blue",
+"marathi": "निळा",
+"emoji": "🟦",
+"category": "colours",
+"syllables": [
+"blue"
+],
+"sentence": "The sky is blue.",
+"marathiSentence": "आकाश निळे आहे."
+},
+{
+"id": "green",
+"word": "green",
+"marathi": "हिरवा",
+"emoji": "🟩",
+"category": "colours",
+"syllables": [
+"green"
+],
+"sentence": "The leaf is green.",
+"marathiSentence": "पान हिरवे आहे."
+},
+{
+"id": "yellow",
+"word": "yellow",
+"marathi": "पिवळा",
+"emoji": "🟨",
+"category": "colours",
+"syllables": [
+"yel",
+"low"
+],
+"sentence": "The sun is yellow.",
+"marathiSentence": "सूर्य पिवळा आहे."
+},
+{
+"id": "orange_colour",
+"word": "orange",
+"marathi": "केशरी",
+"emoji": "🟧",
+"category": "colours",
+"syllables": [
+"or",
+"ange"
+],
+"sentence": "My kite is orange.",
+"marathiSentence": "माझा पतंग केशरी आहे."
+},
+{
+"id": "purple",
+"word": "purple",
+"marathi": "जांभळा",
+"emoji": "🟪",
+"category": "colours",
+"syllables": [
+"pur",
+"ple"
+],
+"sentence": "The grapes are purple.",
+"marathiSentence": "द्राक्षे जांभळी आहेत."
+},
+{
+"id": "pink",
+"word": "pink",
+"marathi": "गुलाबी",
+"emoji": "🌸",
+"category": "colours",
+"syllables": [
+"pink"
+],
+"sentence": "Her dress is pink.",
+"marathiSentence": "तिचा ड्रेस गुलाबी आहे."
+},
+{
+"id": "black",
+"word": "black",
+"marathi": "काळा",
+"emoji": "⬛",
+"category": "colours",
+"syllables": [
+"black"
+],
+"sentence": "The crow is black.",
+"marathiSentence": "कावळा काळा आहे."
+},
+{
+"id": "white",
+"word": "white",
+"marathi": "पांढरा",
+"emoji": "⬜",
+"category": "colours",
+"syllables": [
+"white"
+],
+"sentence": "Milk is white.",
+"marathiSentence": "दूध पांढरे आहे."
+},
+{
+"id": "brown",
+"word": "brown",
+"marathi": "तपकिरी",
+"emoji": "🟫",
+"category": "colours",
+"syllables": [
+"brown"
+],
+"sentence": "The tree trunk is brown.",
+"marathiSentence": "झाडाचे खोड तपकिरी आहे."
+},
+{
+"id": "grey",
+"word": "grey",
+"marathi": "राखाडी",
+"emoji": "🩶",
+"category": "colours",
+"syllables": [
+"grey"
+],
+"sentence": "The elephant is grey.",
+"marathiSentence": "हत्ती राखाडी आहे."
+},
+{
+"id": "golden",
+"word": "golden",
+"marathi": "सोनेरी",
+"emoji": "⭐",
+"category": "colours",
+"syllables": [
+"gold",
+"en"
+],
+"sentence": "The star is golden.",
+"marathiSentence": "तारा सोनेरी आहे."
+},
+{
+"id": "silver",
+"word": "silver",
+"marathi": "चंदेरी",
+"emoji": "🥈",
+"category": "colours",
+"syllables": [
+"sil",
+"ver"
+],
+"sentence": "The spoon is silver.",
+"marathiSentence": "चमचा चंदेरी आहे."
+},
+{
+"id": "rainbow",
+"word": "rainbow",
+"marathi": "इंद्रधनुष्य",
+"emoji": "🌈",
+"category": "colours",
+"syllables": [
+"rain",
+"bow"
+],
+"sentence": "A rainbow has seven colours.",
+"marathiSentence": "इंद्रधनुष्यात सात रंग असतात."
+},
+{
+"id": "colourful",
+"word": "colourful",
+"marathi": "रंगीबेरंगी",
+"emoji": "🎨",
+"category": "colours",
+"syllables": [
+"col",
+"our",
+"ful"
+],
+"sentence": "The kite is colourful.",
+"marathiSentence": "पतंग रंगीबेरंगी आहे."
+},
+{
+"id": "dark",
+"word": "dark",
+"marathi": "गडद",
+"emoji": "🌑",
+"category": "colours",
+"syllables": [
+"dark"
+],
+"sentence": "The night is dark.",
+"marathiSentence": "रात्र अंधारी आहे."
+},
+{
+"id": "light_colour",
+"word": "light",
+"marathi": "फिकट",
+"emoji": "🩵",
+"category": "colours",
+"syllables": [
+"light"
+],
+"sentence": "My shirt is light blue.",
+"marathiSentence": "माझा शर्ट फिकट निळा आहे."
+},
+{
+"id": "circle",
+"word": "circle",
+"marathi": "वर्तुळ",
+"emoji": "⚪",
+"category": "shapes",
+"syllables": [
+"cir",
+"cle"
+],
+"sentence": "The wheel is a circle.",
+"marathiSentence": "चाक वर्तुळाकार आहे."
+},
+{
+"id": "square",
+"word": "square",
+"marathi": "चौरस",
+"emoji": "🟩",
+"category": "shapes",
+"syllables": [
+"square"
+],
+"sentence": "The box is a square.",
+"marathiSentence": "डबा चौरस आहे."
+},
+{
+"id": "triangle",
+"word": "triangle",
+"marathi": "त्रिकोण",
+"emoji": "🔺",
+"category": "shapes",
+"syllables": [
+"tri",
+"an",
+"gle"
+],
+"sentence": "A triangle has three sides.",
+"marathiSentence": "त्रिकोणाला तीन बाजू असतात."
+},
+{
+"id": "rectangle",
+"word": "rectangle",
+"marathi": "आयत",
+"emoji": "▭",
+"category": "shapes",
+"syllables": [
+"rec",
+"tan",
+"gle"
+],
+"sentence": "The door is a rectangle.",
+"marathiSentence": "दार आयताकृती आहे."
+},
+{
+"id": "star_shape",
+"word": "star",
+"marathi": "तारा",
+"emoji": "⭐",
+"category": "shapes",
+"syllables": [
+"star"
+],
+"sentence": "Draw a star.",
+"marathiSentence": "एक तारा काढा."
+},
+{
+"id": "heart",
+"word": "heart",
+"marathi": "हृदयाकृती",
+"emoji": "❤️",
+"category": "shapes",
+"syllables": [
+"heart"
+],
+"sentence": "I drew a red heart.",
+"marathiSentence": "मी लाल हृदयाकृती काढली."
+},
+{
+"id": "oval",
+"word": "oval",
+"marathi": "अंडाकृती",
+"emoji": "🥚",
+"category": "shapes",
+"syllables": [
+"o",
+"val"
+],
+"sentence": "An egg is oval.",
+"marathiSentence": "अंडे अंडाकृती असते."
+},
+{
+"id": "diamond",
+"word": "diamond",
+"marathi": "समभुज चौकोन",
+"emoji": "🔷",
+"category": "shapes",
+"syllables": [
+"di",
+"a",
+"mond"
+],
+"sentence": "The kite looks like a diamond.",
+"marathiSentence": "पतंग समभुज चौकोनासारखा दिसतो."
+},
+{
+"id": "line",
+"word": "line",
+"marathi": "रेषा",
+"emoji": "➖",
+"category": "shapes",
+"syllables": [
+"line"
+],
+"sentence": "Draw a straight line.",
+"marathiSentence": "एक सरळ रेषा काढा."
+},
+{
+"id": "cube",
+"word": "cube",
+"marathi": "घन",
+"emoji": "🧊",
+"category": "shapes",
+"syllables": [
+"cube"
+],
+"sentence": "The ice is a cube.",
+"marathiSentence": "बर्फाचा तुकडा घनाकार आहे."
+},
+{
+"id": "sphere",
+"word": "sphere",
+"marathi": "गोल",
+"emoji": "🏀",
+"category": "shapes",
+"syllables": [
+"sphere"
+],
+"sentence": "A ball is a sphere.",
+"marathiSentence": "चेंडू गोलाकार असतो."
+},
+{
+"id": "cone",
+"word": "cone",
+"marathi": "शंकू",
+"emoji": "🍦",
+"category": "shapes",
+"syllables": [
+"cone"
+],
+"sentence": "The ice cream is in a cone.",
+"marathiSentence": "आईस्क्रीम शंकूमध्ये आहे."
+},
+{
+"id": "semicircle",
+"word": "semicircle",
+"marathi": "अर्धवर्तुळ",
+"emoji": "🌗",
+"category": "shapes",
+"syllables": [
+"sem",
+"i",
+"cir",
+"cle"
+],
+"sentence": "Half a circle is a semicircle.",
+"marathiSentence": "वर्तुळाचा अर्धा भाग म्हणजे अर्धवर्तुळ."
+},
+{
+"id": "crescent",
+"word": "crescent",
+"marathi": "चंद्रकोर",
+"emoji": "🌙",
+"category": "shapes",
+"syllables": [
+"cres",
+"cent"
+],
+"sentence": "The moon looks like a crescent.",
+"marathiSentence": "चंद्र चंद्रकोरीसारखा दिसतो."
+},
+{
+"id": "one",
+"word": "one",
+"marathi": "एक",
+"emoji": "1️⃣",
+"category": "numbers",
+"syllables": [
+"one"
+],
+"sentence": "I have one nose.",
+"marathiSentence": "मला एक नाक आहे."
+},
+{
+"id": "two",
+"word": "two",
+"marathi": "दोन",
+"emoji": "2️⃣",
+"category": "numbers",
+"syllables": [
+"two"
+],
+"sentence": "I have two eyes.",
+"marathiSentence": "मला दोन डोळे आहेत."
+},
+{
+"id": "three",
+"word": "three",
+"marathi": "तीन",
+"emoji": "3️⃣",
+"category": "numbers",
+"syllables": [
+"three"
+],
+"sentence": "A triangle has three sides.",
+"marathiSentence": "त्रिकोणाला तीन बाजू असतात."
+},
+{
+"id": "four",
+"word": "four",
+"marathi": "चार",
+"emoji": "4️⃣",
+"category": "numbers",
+"syllables": [
+"four"
+],
+"sentence": "A cow has four legs.",
+"marathiSentence": "गायीला चार पाय असतात."
+},
+{
+"id": "five",
+"word": "five",
+"marathi": "पाच",
+"emoji": "5️⃣",
+"category": "numbers",
+"syllables": [
+"five"
+],
+"sentence": "I have five fingers on one hand.",
+"marathiSentence": "माझ्या एका हाताला पाच बोटे आहेत."
+},
+{
+"id": "six",
+"word": "six",
+"marathi": "सहा",
+"emoji": "6️⃣",
+"category": "numbers",
+"syllables": [
+"six"
+],
+"sentence": "An ant has six legs.",
+"marathiSentence": "मुंगीला सहा पाय असतात."
+},
+{
+"id": "seven",
+"word": "seven",
+"marathi": "सात",
+"emoji": "7️⃣",
+"category": "numbers",
+"syllables": [
+"sev",
+"en"
+],
+"sentence": "A week has seven days.",
+"marathiSentence": "आठवड्यात सात दिवस असतात."
+},
+{
+"id": "eight",
+"word": "eight",
+"marathi": "आठ",
+"emoji": "8️⃣",
+"category": "numbers",
+"syllables": [
+"eight"
+],
+"sentence": "I am eight years old.",
+"marathiSentence": "मी आठ वर्षांचा आहे."
+},
+{
+"id": "nine",
+"word": "nine",
+"marathi": "नऊ",
+"emoji": "9️⃣",
+"category": "numbers",
+"syllables": [
+"nine"
+],
+"sentence": "There are nine balls.",
+"marathiSentence": "नऊ चेंडू आहेत."
+},
+{
+"id": "ten",
+"word": "ten",
+"marathi": "दहा",
+"emoji": "🔟",
+"category": "numbers",
+"syllables": [
+"ten"
+],
+"sentence": "I have ten toes.",
+"marathiSentence": "मला पायाची दहा बोटे आहेत."
+},
+{
+"id": "eleven",
+"word": "eleven",
+"marathi": "अकरा",
+"emoji": "🔢",
+"category": "numbers",
+"syllables": [
+"e",
+"lev",
+"en"
+],
+"sentence": "A cricket team has eleven players.",
+"marathiSentence": "क्रिकेट संघात अकरा खेळाडू असतात."
+},
+{
+"id": "twelve",
+"word": "twelve",
+"marathi": "बारा",
+"emoji": "🕛",
+"category": "numbers",
+"syllables": [
+"twelve"
+],
+"sentence": "A year has twelve months.",
+"marathiSentence": "वर्षात बारा महिने असतात."
+},
+{
+"id": "twenty",
+"word": "twenty",
+"marathi": "वीस",
+"emoji": "🔢",
+"category": "numbers",
+"syllables": [
+"twen",
+"ty"
+],
+"sentence": "I can count to twenty.",
+"marathiSentence": "मी वीसपर्यंत मोजू शकतो."
+},
+{
+"id": "fifty",
+"word": "fifty",
+"marathi": "पन्नास",
+"emoji": "🔢",
+"category": "numbers",
+"syllables": [
+"fif",
+"ty"
+],
+"sentence": "There are fifty mangoes.",
+"marathiSentence": "पन्नास आंबे आहेत."
+},
+{
+"id": "hundred",
+"word": "hundred",
+"marathi": "शंभर",
+"emoji": "💯",
+"category": "numbers",
+"syllables": [
+"hun",
+"dred"
+],
+"sentence": "I got one hundred stars.",
+"marathiSentence": "मला शंभर तारे मिळाले."
+},
+{
+"id": "first",
+"word": "first",
+"marathi": "पहिला",
+"emoji": "🥇",
+"category": "numbers",
+"syllables": [
+"first"
+],
+"sentence": "I came first in the race.",
+"marathiSentence": "मी शर्यतीत पहिला आलो."
+},
+{
+"id": "second",
+"word": "second",
+"marathi": "दुसरा",
+"emoji": "🥈",
+"category": "numbers",
+"syllables": [
+"sec",
+"ond"
+],
+"sentence": "Monday is the second day.",
+"marathiSentence": "सोमवार हा दुसरा दिवस आहे."
+},
+{
+"id": "zero",
+"word": "zero",
+"marathi": "शून्य",
+"emoji": "0️⃣",
+"category": "numbers",
+"syllables": [
+"ze",
+"ro"
+],
+"sentence": "Zero means nothing.",
+"marathiSentence": "शून्य म्हणजे काहीच नाही."
+},
+{
+"id": "mother",
+"word": "mother",
+"marathi": "आई",
+"emoji": "👩",
+"category": "family",
+"syllables": [
+"moth",
+"er"
+],
+"sentence": "My mother cooks food.",
+"marathiSentence": "माझी आई स्वयंपाक करते."
+},
+{
+"id": "father",
+"word": "father",
+"marathi": "वडील",
+"emoji": "👨",
+"category": "family",
+"syllables": [
+"fa",
+"ther"
+],
+"sentence": "My father goes to the office.",
+"marathiSentence": "माझे वडील ऑफिसला जातात."
+},
+{
+"id": "brother",
+"word": "brother",
+"marathi": "भाऊ",
+"emoji": "👦",
+"category": "family",
+"syllables": [
+"broth",
+"er"
+],
+"sentence": "My brother plays cricket.",
+"marathiSentence": "माझा भाऊ क्रिकेट खेळतो."
+},
+{
+"id": "sister",
+"word": "sister",
+"marathi": "बहीण",
+"emoji": "👧",
+"category": "family",
+"syllables": [
+"sis",
+"ter"
+],
+"sentence": "My sister sings songs.",
+"marathiSentence": "माझी बहीण गाणी गाते."
+},
+{
+"id": "grandfather",
+"word": "grandfather",
+"marathi": "आजोबा",
+"emoji": "👴",
+"category": "family",
+"syllables": [
+"grand",
+"fa",
+"ther"
+],
+"sentence": "My grandfather reads the newspaper.",
+"marathiSentence": "माझे आजोबा वर्तमानपत्र वाचतात."
+},
+{
+"id": "grandmother",
+"word": "grandmother",
+"marathi": "आजी",
+"emoji": "👵",
+"category": "family",
+"syllables": [
+"grand",
+"moth",
+"er"
+],
+"sentence": "My grandmother tells stories.",
+"marathiSentence": "माझी आजी गोष्टी सांगते."
+},
+{
+"id": "uncle",
+"word": "uncle",
+"marathi": "काका",
+"emoji": "🧔",
+"category": "family",
+"syllables": [
+"un",
+"cle"
+],
+"sentence": "My uncle lives in Mumbai.",
+"marathiSentence": "माझे काका मुंबईत राहतात."
+},
+{
+"id": "aunt",
+"word": "aunt",
+"marathi": "काकू",
+"emoji": "👩",
+"category": "family",
+"syllables": [
+"aunt"
+],
+"sentence": "My aunt makes laddoos.",
+"marathiSentence": "माझी काकू लाडू बनवते."
+},
+{
+"id": "baby",
+"word": "baby",
+"marathi": "बाळ",
+"emoji": "👶",
+"category": "family",
+"syllables": [
+"ba",
+"by"
+],
+"sentence": "The baby is sleeping.",
+"marathiSentence": "बाळ झोपले आहे."
+},
+{
+"id": "son",
+"word": "son",
+"marathi": "मुलगा",
+"emoji": "👦",
+"category": "family",
+"syllables": [
+"son"
+],
+"sentence": "He is a son.",
+"marathiSentence": "तो मुलगा आहे."
+},
+{
+"id": "daughter",
+"word": "daughter",
+"marathi": "मुलगी",
+"emoji": "👧",
+"category": "family",
+"syllables": [
+"daugh",
+"ter"
+],
+"sentence": "She is a daughter.",
+"marathiSentence": "ती मुलगी आहे."
+},
+{
+"id": "cousin",
+"word": "cousin",
+"marathi": "चुलत भावंड",
+"emoji": "🧒",
+"category": "family",
+"syllables": [
+"cous",
+"in"
+],
+"sentence": "My cousin visits us.",
+"marathiSentence": "माझे चुलत भावंड आम्हाला भेटायला येते."
+},
+{
+"id": "family",
+"word": "family",
+"marathi": "कुटुंब",
+"emoji": "👨‍👩‍👧",
+"category": "family",
+"syllables": [
+"fam",
+"i",
+"ly"
+],
+"sentence": "I love my family.",
+"marathiSentence": "माझे माझ्या कुटुंबावर प्रेम आहे."
+},
+{
+"id": "parents",
+"word": "parents",
+"marathi": "आई-वडील",
+"emoji": "👫",
+"category": "family",
+"syllables": [
+"par",
+"ents"
+],
+"sentence": "My parents help me.",
+"marathiSentence": "माझे आई-वडील मला मदत करतात."
+},
+{
+"id": "friend",
+"word": "friend",
+"marathi": "मित्र",
+"emoji": "🧑‍🤝‍🧑",
+"category": "family",
+"syllables": [
+"friend"
+],
+"sentence": "Rohan is my friend.",
+"marathiSentence": "रोहन माझा मित्र आहे."
+},
+{
+"id": "mama",
+"word": "mama",
+"marathi": "मामा",
+"emoji": "🧔",
+"category": "family",
+"syllables": [
+"ma",
+"ma"
+],
+"sentence": "My mama gave me a gift.",
+"marathiSentence": "माझ्या मामाने मला भेट दिली."
+},
+{
+"id": "head",
+"word": "head",
+"marathi": "डोके",
+"emoji": "🙂",
+"category": "body",
+"syllables": [
+"head"
+],
+"sentence": "I wear a cap on my head.",
+"marathiSentence": "मी डोक्यावर टोपी घालतो."
+},
+{
+"id": "hair",
+"word": "hair",
+"marathi": "केस",
+"emoji": "💇",
+"category": "body",
+"syllables": [
+"hair"
+],
+"sentence": "My hair is black.",
+"marathiSentence": "माझे केस काळे आहेत."
+},
+{
+"id": "eye",
+"word": "eye",
+"marathi": "डोळा",
+"emoji": "👁️",
+"category": "body",
+"syllables": [
+"eye"
+],
+"sentence": "I see with my eyes.",
+"marathiSentence": "मी डोळ्यांनी पाहतो."
+},
+{
+"id": "ear",
+"word": "ear",
+"marathi": "कान",
+"emoji": "👂",
+"category": "body",
+"syllables": [
+"ear"
+],
+"sentence": "I hear with my ears.",
+"marathiSentence": "मी कानांनी ऐकतो."
+},
+{
+"id": "nose",
+"word": "nose",
+"marathi": "नाक",
+"emoji": "👃",
+"category": "body",
+"syllables": [
+"nose"
+],
+"sentence": "I smell with my nose.",
+"marathiSentence": "मी नाकाने वास घेतो."
+},
+{
+"id": "mouth",
+"word": "mouth",
+"marathi": "तोंड",
+"emoji": "👄",
+"category": "body",
+"syllables": [
+"mouth"
+],
+"sentence": "I eat with my mouth.",
+"marathiSentence": "मी तोंडाने खातो."
+},
+{
+"id": "tooth",
+"word": "tooth",
+"marathi": "दात",
+"emoji": "🦷",
+"category": "body",
+"syllables": [
+"tooth"
+],
+"sentence": "I brush my teeth.",
+"marathiSentence": "मी दात घासतो."
+},
+{
+"id": "tongue",
+"word": "tongue",
+"marathi": "जीभ",
+"emoji": "👅",
+"category": "body",
+"syllables": [
+"tongue"
+],
+"sentence": "I taste with my tongue.",
+"marathiSentence": "मी जिभेने चव घेतो."
+},
+{
+"id": "face",
+"word": "face",
+"marathi": "चेहरा",
+"emoji": "😊",
+"category": "body",
+"syllables": [
+"face"
+],
+"sentence": "Wash your face.",
+"marathiSentence": "तुझा चेहरा धू."
+},
+{
+"id": "neck",
+"word": "neck",
+"marathi": "मान",
+"emoji": "🦒",
+"category": "body",
+"syllables": [
+"neck"
+],
+"sentence": "The giraffe has a long neck.",
+"marathiSentence": "जिराफची मान लांब असते."
+},
+{
+"id": "shoulder",
+"word": "shoulder",
+"marathi": "खांदा",
+"emoji": "💪",
+"category": "body",
+"syllables": [
+"shoul",
+"der"
+],
+"sentence": "I carry my bag on my shoulder.",
+"marathiSentence": "मी खांद्यावर दप्तर घेतो."
+},
+{
+"id": "arm",
+"word": "arm",
+"marathi": "हात (बाहू)",
+"emoji": "💪",
+"category": "body",
+"syllables": [
+"arm"
+],
+"sentence": "I have two arms.",
+"marathiSentence": "मला दोन बाहू आहेत."
+},
+{
+"id": "hand",
+"word": "hand",
+"marathi": "हात",
+"emoji": "✋",
+"category": "body",
+"syllables": [
+"hand"
+],
+"sentence": "Raise your hand.",
+"marathiSentence": "तुझा हात वर कर."
+},
+{
+"id": "finger",
+"word": "finger",
+"marathi": "बोट",
+"emoji": "☝️",
+"category": "body",
+"syllables": [
+"fin",
+"ger"
+],
+"sentence": "I point with my finger.",
+"marathiSentence": "मी बोटाने दाखवतो."
+},
+{
+"id": "nail",
+"word": "nail",
+"marathi": "नख",
+"emoji": "💅",
+"category": "body",
+"syllables": [
+"nail"
+],
+"sentence": "Cut your nails.",
+"marathiSentence": "तुझी नखे कापा."
+},
+{
+"id": "leg",
+"word": "leg",
+"marathi": "पाय",
+"emoji": "🦵",
+"category": "body",
+"syllables": [
+"leg"
+],
+"sentence": "I stand on my legs.",
+"marathiSentence": "मी पायांवर उभा राहतो."
+},
+{
+"id": "foot",
+"word": "foot",
+"marathi": "पाऊल",
+"emoji": "🦶",
+"category": "body",
+"syllables": [
+"foot"
+],
+"sentence": "I kick the ball with my foot.",
+"marathiSentence": "मी पायाने चेंडूला लाथ मारतो."
+},
+{
+"id": "knee",
+"word": "knee",
+"marathi": "गुडघा",
+"emoji": "🦵",
+"category": "body",
+"syllables": [
+"knee"
+],
+"sentence": "I hurt my knee.",
+"marathiSentence": "मला गुडघ्याला लागले."
+},
+{
+"id": "stomach",
+"word": "stomach",
+"marathi": "पोट",
+"emoji": "🫃",
+"category": "body",
+"syllables": [
+"stom",
+"ach"
+],
+"sentence": "My stomach is full.",
+"marathiSentence": "माझे पोट भरले आहे."
+},
+{
+"id": "back",
+"word": "back",
+"marathi": "पाठ",
+"emoji": "🧍",
+"category": "body",
+"syllables": [
+"back"
+],
+"sentence": "Sit with a straight back.",
+"marathiSentence": "पाठ सरळ ठेवून बस."
+},
+{
+"id": "heart_organ",
+"word": "heart",
+"marathi": "हृदय",
+"emoji": "🫀",
+"category": "body",
+"syllables": [
+"heart"
+],
+"sentence": "My heart beats.",
+"marathiSentence": "माझे हृदय धडधडते."
+},
+{
+"id": "lips",
+"word": "lips",
+"marathi": "ओठ",
+"emoji": "👄",
+"category": "body",
+"syllables": [
+"lips"
+],
+"sentence": "I smile with my lips.",
+"marathiSentence": "मी ओठांनी हसतो."
+},
+{
+"id": "cheek",
+"word": "cheek",
+"marathi": "गाल",
+"emoji": "☺️",
+"category": "body",
+"syllables": [
+"cheek"
+],
+"sentence": "Her cheeks are pink.",
+"marathiSentence": "तिचे गाल गुलाबी आहेत."
+},
+{
+"id": "chin",
+"word": "chin",
+"marathi": "हनुवटी",
+"emoji": "🙂",
+"category": "body",
+"syllables": [
+"chin"
+],
+"sentence": "My chin is below my mouth.",
+"marathiSentence": "माझी हनुवटी तोंडाच्या खाली आहे."
+},
+{
+"id": "thumb",
+"word": "thumb",
+"marathi": "अंगठा",
+"emoji": "👍",
+"category": "body",
+"syllables": [
+"thumb"
+],
+"sentence": "Show me your thumb.",
+"marathiSentence": "मला तुझा अंगठा दाखव."
+},
+{
+"id": "book",
+"word": "book",
+"marathi": "पुस्तक",
+"emoji": "📘",
+"category": "school",
+"syllables": [
+"book"
+],
+"sentence": "I read a book.",
+"marathiSentence": "मी पुस्तक वाचतो."
+},
+{
+"id": "notebook",
+"word": "notebook",
+"marathi": "वही",
+"emoji": "📓",
+"category": "school",
+"syllables": [
+"note",
+"book"
+],
+"sentence": "I write in my notebook.",
+"marathiSentence": "मी वहीत लिहितो."
+},
+{
+"id": "pencil",
+"word": "pencil",
+"marathi": "पेन्सिल",
+"emoji": "✏️",
+"category": "school",
+"syllables": [
+"pen",
+"cil"
+],
+"sentence": "I write with a pencil.",
+"marathiSentence": "मी पेन्सिलने लिहितो."
+},
+{
+"id": "pen",
+"word": "pen",
+"marathi": "पेन",
+"emoji": "🖊️",
+"category": "school",
+"syllables": [
+"pen"
+],
+"sentence": "My pen is blue.",
+"marathiSentence": "माझे पेन निळे आहे."
+},
+{
+"id": "eraser",
+"word": "eraser",
+"marathi": "खोडरबर",
+"emoji": "🧽",
+"category": "school",
+"syllables": [
+"e",
+"ras",
+"er"
+],
+"sentence": "I use an eraser to rub out mistakes.",
+"marathiSentence": "चुका पुसण्यासाठी मी खोडरबर वापरतो."
+},
+{
+"id": "sharpener",
+"word": "sharpener",
+"marathi": "टोकयंत्र",
+"emoji": "✏️",
+"category": "school",
+"syllables": [
+"sharp",
+"en",
+"er"
+],
+"sentence": "I sharpen my pencil with a sharpener.",
+"marathiSentence": "मी टोकयंत्राने पेन्सिलला टोक काढतो."
+},
+{
+"id": "ruler",
+"word": "ruler",
+"marathi": "पट्टी",
+"emoji": "📏",
+"category": "school",
+"syllables": [
+"rul",
+"er"
+],
+"sentence": "I draw lines with a ruler.",
+"marathiSentence": "मी पट्टीने रेषा काढतो."
+},
+{
+"id": "bag",
+"word": "bag",
+"marathi": "दप्तर",
+"emoji": "🎒",
+"category": "school",
+"syllables": [
+"bag"
+],
+"sentence": "My school bag is heavy.",
+"marathiSentence": "माझे दप्तर जड आहे."
+},
+{
+"id": "crayon",
+"word": "crayon",
+"marathi": "रंगीत खडू",
+"emoji": "🖍️",
+"category": "school",
+"syllables": [
+"cray",
+"on"
+],
+"sentence": "I colour with crayons.",
+"marathiSentence": "मी रंगीत खडूंनी रंग भरतो."
+},
+{
+"id": "chalk",
+"word": "chalk",
+"marathi": "खडू",
+"emoji": "🖍️",
+"category": "school",
+"syllables": [
+"chalk"
+],
+"sentence": "The teacher writes with chalk.",
+"marathiSentence": "शिक्षक खडूने लिहितात."
+},
+{
+"id": "blackboard",
+"word": "blackboard",
+"marathi": "फळा",
+"emoji": "🧑‍🏫",
+"category": "school",
+"syllables": [
+"black",
+"board"
+],
+"sentence": "Look at the blackboard.",
+"marathiSentence": "फळ्याकडे बघ."
+},
+{
+"id": "desk",
+"word": "desk",
+"marathi": "बाक",
+"emoji": "🪑",
+"category": "school",
+"syllables": [
+"desk"
+],
+"sentence": "I sit at my desk.",
+"marathiSentence": "मी माझ्या बाकावर बसतो."
+},
+{
+"id": "teacher",
+"word": "teacher",
+"marathi": "शिक्षक",
+"emoji": "🧑‍🏫",
+"category": "school",
+"syllables": [
+"teach",
+"er"
+],
+"sentence": "My teacher is kind.",
+"marathiSentence": "माझे शिक्षक दयाळू आहेत."
+},
+{
+"id": "student",
+"word": "student",
+"marathi": "विद्यार्थी",
+"emoji": "🧒",
+"category": "school",
+"syllables": [
+"stu",
+"dent"
+],
+"sentence": "I am a student.",
+"marathiSentence": "मी विद्यार्थी आहे."
+},
+{
+"id": "classroom",
+"word": "classroom",
+"marathi": "वर्ग",
+"emoji": "🏫",
+"category": "school",
+"syllables": [
+"class",
+"room"
+],
+"sentence": "Our classroom is clean.",
+"marathiSentence": "आमचा वर्ग स्वच्छ आहे."
+},
+{
+"id": "school",
+"word": "school",
+"marathi": "शाळा",
+"emoji": "🏫",
+"category": "school",
+"syllables": [
+"school"
+],
+"sentence": "I go to school.",
+"marathiSentence": "मी शाळेत जातो."
+},
+{
+"id": "lunch_box",
+"word": "lunch box",
+"marathi": "डबा",
+"emoji": "🍱",
+"category": "school",
+"syllables": [
+"lunch box"
+],
+"sentence": "My lunch box has chapati.",
+"marathiSentence": "माझ्या डब्यात चपाती आहे."
+},
+{
+"id": "water_bottle",
+"word": "water bottle",
+"marathi": "पाण्याची बाटली",
+"emoji": "🧴",
+"category": "school",
+"syllables": [
+"wa",
+"ter bot",
+"tle"
+],
+"sentence": "Fill your water bottle.",
+"marathiSentence": "तुझी पाण्याची बाटली भर."
+},
+{
+"id": "scissors",
+"word": "scissors",
+"marathi": "कात्री",
+"emoji": "✂️",
+"category": "school",
+"syllables": [
+"scis",
+"sors"
+],
+"sentence": "Use scissors carefully.",
+"marathiSentence": "कात्री काळजीपूर्वक वापर."
+},
+{
+"id": "glue",
+"word": "glue",
+"marathi": "गोंद",
+"emoji": "🧴",
+"category": "school",
+"syllables": [
+"glue"
+],
+"sentence": "Stick the paper with glue.",
+"marathiSentence": "गोंदाने कागद चिकटव."
+},
+{
+"id": "paper",
+"word": "paper",
+"marathi": "कागद",
+"emoji": "📄",
+"category": "school",
+"syllables": [
+"pa",
+"per"
+],
+"sentence": "Fold the paper.",
+"marathiSentence": "कागदाची घडी कर."
+},
+{
+"id": "library",
+"word": "library",
+"marathi": "ग्रंथालय",
+"emoji": "📚",
+"category": "school",
+"syllables": [
+"li",
+"brar",
+"y"
+],
+"sentence": "We read books in the library.",
+"marathiSentence": "आम्ही ग्रंथालयात पुस्तके वाचतो."
+},
+{
+"id": "playground",
+"word": "playground",
+"marathi": "मैदान",
+"emoji": "🛝",
+"category": "school",
+"syllables": [
+"play",
+"ground"
+],
+"sentence": "We play on the playground.",
+"marathiSentence": "आम्ही मैदानावर खेळतो."
+},
+{
+"id": "bell",
+"word": "bell",
+"marathi": "घंटा",
+"emoji": "🔔",
+"category": "school",
+"syllables": [
+"bell"
+],
+"sentence": "The school bell rings.",
+"marathiSentence": "शाळेची घंटा वाजते."
+},
+{
+"id": "uniform",
+"word": "uniform",
+"marathi": "गणवेश",
+"emoji": "👕",
+"category": "school",
+"syllables": [
+"u",
+"ni",
+"form"
+],
+"sentence": "I wear my school uniform.",
+"marathiSentence": "मी शाळेचा गणवेश घालतो."
+},
+{
+"id": "homework",
+"word": "homework",
+"marathi": "गृहपाठ",
+"emoji": "📝",
+"category": "school",
+"syllables": [
+"home",
+"work"
+],
+"sentence": "I finish my homework.",
+"marathiSentence": "मी माझा गृहपाठ पूर्ण करतो."
+},
+{
+"id": "house",
+"word": "house",
+"marathi": "घर",
+"emoji": "🏠",
+"category": "household",
+"syllables": [
+"house"
+],
+"sentence": "This is my house.",
+"marathiSentence": "हे माझे घर आहे."
+},
+{
+"id": "door",
+"word": "door",
+"marathi": "दार",
+"emoji": "🚪",
+"category": "household",
+"syllables": [
+"door"
+],
+"sentence": "Close the door.",
+"marathiSentence": "दार बंद कर."
+},
+{
+"id": "window",
+"word": "window",
+"marathi": "खिडकी",
+"emoji": "🪟",
+"category": "household",
+"syllables": [
+"win",
+"dow"
+],
+"sentence": "Open the window.",
+"marathiSentence": "खिडकी उघड."
+},
+{
+"id": "table",
+"word": "table",
+"marathi": "टेबल",
+"emoji": "🪑",
+"category": "household",
+"syllables": [
+"ta",
+"ble"
+],
+"sentence": "The book is on the table.",
+"marathiSentence": "पुस्तक टेबलावर आहे."
+},
+{
+"id": "chair",
+"word": "chair",
+"marathi": "खुर्ची",
+"emoji": "🪑",
+"category": "household",
+"syllables": [
+"chair"
+],
+"sentence": "Sit on the chair.",
+"marathiSentence": "खुर्चीवर बस."
+},
+{
+"id": "bed",
+"word": "bed",
+"marathi": "पलंग",
+"emoji": "🛏️",
+"category": "household",
+"syllables": [
+"bed"
+],
+"sentence": "I sleep on my bed.",
+"marathiSentence": "मी माझ्या पलंगावर झोपतो."
+},
+{
+"id": "fan",
+"word": "fan",
+"marathi": "पंखा",
+"emoji": "🪭",
+"category": "household",
+"syllables": [
+"fan"
+],
+"sentence": "Switch on the fan.",
+"marathiSentence": "पंखा चालू कर."
+},
+{
+"id": "lamp",
+"word": "lamp",
+"marathi": "दिवा",
+"emoji": "🪔",
+"category": "household",
+"syllables": [
+"lamp"
+],
+"sentence": "Light the lamp.",
+"marathiSentence": "दिवा लाव."
+},
+{
+"id": "clock",
+"word": "clock",
+"marathi": "घड्याळ",
+"emoji": "🕰️",
+"category": "household",
+"syllables": [
+"clock"
+],
+"sentence": "The clock shows the time.",
+"marathiSentence": "घड्याळ वेळ दाखवते."
+},
+{
+"id": "mirror",
+"word": "mirror",
+"marathi": "आरसा",
+"emoji": "🪞",
+"category": "household",
+"syllables": [
+"mir",
+"ror"
+],
+"sentence": "I look in the mirror.",
+"marathiSentence": "मी आरशात बघतो."
+},
+{
+"id": "cup",
+"word": "cup",
+"marathi": "कप",
+"emoji": "☕",
+"category": "household",
+"syllables": [
+"cup"
+],
+"sentence": "Father drinks tea in a cup.",
+"marathiSentence": "वडील कपातून चहा पितात."
+},
+{
+"id": "plate",
+"word": "plate",
+"marathi": "ताट",
+"emoji": "🍽️",
+"category": "household",
+"syllables": [
+"plate"
+],
+"sentence": "Put the food on the plate.",
+"marathiSentence": "ताटात जेवण वाढ."
+},
+{
+"id": "spoon",
+"word": "spoon",
+"marathi": "चमचा",
+"emoji": "🥄",
+"category": "household",
+"syllables": [
+"spoon"
+],
+"sentence": "I eat rice with a spoon.",
+"marathiSentence": "मी चमच्याने भात खातो."
+},
+{
+"id": "glass",
+"word": "glass",
+"marathi": "पेला",
+"emoji": "🥛",
+"category": "household",
+"syllables": [
+"glass"
+],
+"sentence": "Drink a glass of water.",
+"marathiSentence": "एक पेला पाणी पी."
+},
+{
+"id": "bucket",
+"word": "bucket",
+"marathi": "बादली",
+"emoji": "🪣",
+"category": "household",
+"syllables": [
+"buck",
+"et"
+],
+"sentence": "The bucket is full of water.",
+"marathiSentence": "बादली पाण्याने भरली आहे."
+},
+{
+"id": "broom",
+"word": "broom",
+"marathi": "झाडू",
+"emoji": "🧹",
+"category": "household",
+"syllables": [
+"broom"
+],
+"sentence": "Sweep the floor with a broom.",
+"marathiSentence": "झाडूने जमीन झाड."
+},
+{
+"id": "key",
+"word": "key",
+"marathi": "किल्ली",
+"emoji": "🔑",
+"category": "household",
+"syllables": [
+"key"
+],
+"sentence": "This key opens the door.",
+"marathiSentence": "ही किल्ली दार उघडते."
+},
+{
+"id": "umbrella",
+"word": "umbrella",
+"marathi": "छत्री",
+"emoji": "☂️",
+"category": "household",
+"syllables": [
+"um",
+"brel",
+"la"
+],
+"sentence": "Take an umbrella in the rain.",
+"marathiSentence": "पावसात छत्री घे."
+},
+{
+"id": "soap",
+"word": "soap",
+"marathi": "साबण",
+"emoji": "🧼",
+"category": "household",
+"syllables": [
+"soap"
+],
+"sentence": "Wash your hands with soap.",
+"marathiSentence": "साबणाने हात धू."
+},
+{
+"id": "towel",
+"word": "towel",
+"marathi": "टॉवेल",
+"emoji": "🧻",
+"category": "household",
+"syllables": [
+"tow",
+"el"
+],
+"sentence": "Dry your face with a towel.",
+"marathiSentence": "टॉवेलने चेहरा पूस."
+},
+{
+"id": "pillow",
+"word": "pillow",
+"marathi": "उशी",
+"emoji": "🛌",
+"category": "household",
+"syllables": [
+"pil",
+"low"
+],
+"sentence": "My pillow is soft.",
+"marathiSentence": "माझी उशी मऊ आहे."
+},
+{
+"id": "television",
+"word": "television",
+"marathi": "दूरदर्शन",
+"emoji": "📺",
+"category": "household",
+"syllables": [
+"tel",
+"e",
+"vi",
+"sion"
+],
+"sentence": "We watch television together.",
+"marathiSentence": "आम्ही एकत्र दूरदर्शन पाहतो."
+},
+{
+"id": "phone",
+"word": "phone",
+"marathi": "फोन",
+"emoji": "📱",
+"category": "household",
+"syllables": [
+"phone"
+],
+"sentence": "Mother is talking on the phone.",
+"marathiSentence": "आई फोनवर बोलत आहे."
+},
+{
+"id": "kitchen",
+"word": "kitchen",
+"marathi": "स्वयंपाकघर",
+"emoji": "🍳",
+"category": "household",
+"syllables": [
+"kitch",
+"en"
+],
+"sentence": "Mother is in the kitchen.",
+"marathiSentence": "आई स्वयंपाकघरात आहे."
+},
+{
+"id": "toothbrush",
+"word": "toothbrush",
+"marathi": "टूथब्रश",
+"emoji": "🪥",
+"category": "household",
+"syllables": [
+"tooth",
+"brush"
+],
+"sentence": "I brush my teeth with a toothbrush.",
+"marathiSentence": "मी टूथब्रशने दात घासतो."
+},
+{
+"id": "comb",
+"word": "comb",
+"marathi": "कंगवा",
+"emoji": "🪮",
+"category": "household",
+"syllables": [
+"comb"
+],
+"sentence": "I comb my hair.",
+"marathiSentence": "मी कंगव्याने केस विंचरतो."
+},
+{
+"id": "basket",
+"word": "basket",
+"marathi": "टोपली",
+"emoji": "🧺",
+"category": "household",
+"syllables": [
+"bas",
+"ket"
+],
+"sentence": "The basket has fruits.",
+"marathiSentence": "टोपलीत फळे आहेत."
+},
+{
+"id": "pot",
+"word": "pot",
+"marathi": "भांडे",
+"emoji": "🍲",
+"category": "household",
+"syllables": [
+"pot"
+],
+"sentence": "The dal is in the pot.",
+"marathiSentence": "भांड्यात डाळ आहे."
+},
+{
+"id": "water",
+"word": "water",
+"marathi": "पाणी",
+"emoji": "💧",
+"category": "food",
+"syllables": [
+"wa",
+"ter"
+],
+"sentence": "Drink clean water.",
+"marathiSentence": "स्वच्छ पाणी प्या."
+},
+{
+"id": "milk",
+"word": "milk",
+"marathi": "दूध",
+"emoji": "🥛",
+"category": "food",
+"syllables": [
+"milk"
+],
+"sentence": "I drink milk every day.",
+"marathiSentence": "मी रोज दूध पितो."
+},
+{
+"id": "tea",
+"word": "tea",
+"marathi": "चहा",
+"emoji": "🍵",
+"category": "food",
+"syllables": [
+"tea"
+],
+"sentence": "Grandfather likes tea.",
+"marathiSentence": "आजोबांना चहा आवडतो."
+},
+{
+"id": "rice",
+"word": "rice",
+"marathi": "भात",
+"emoji": "🍚",
+"category": "food",
+"syllables": [
+"rice"
+],
+"sentence": "We eat rice and dal.",
+"marathiSentence": "आम्ही वरण-भात खातो."
+},
+{
+"id": "chapati",
+"word": "chapati",
+"marathi": "चपाती",
+"emoji": "🫓",
+"category": "food",
+"syllables": [
+"cha",
+"pa",
+"ti"
+],
+"sentence": "Mother makes soft chapatis.",
+"marathiSentence": "आई मऊ चपात्या बनवते."
+},
+{
+"id": "bread",
+"word": "bread",
+"marathi": "ब्रेड",
+"emoji": "🍞",
+"category": "food",
+"syllables": [
+"bread"
+],
+"sentence": "I eat bread and butter.",
+"marathiSentence": "मी ब्रेड आणि लोणी खातो."
+},
+{
+"id": "butter",
+"word": "butter",
+"marathi": "लोणी",
+"emoji": "🧈",
+"category": "food",
+"syllables": [
+"but",
+"ter"
+],
+"sentence": "Butter is soft.",
+"marathiSentence": "लोणी मऊ असते."
+},
+{
+"id": "curd",
+"word": "curd",
+"marathi": "दही",
+"emoji": "🥣",
+"category": "food",
+"syllables": [
+"curd"
+],
+"sentence": "Curd is cool.",
+"marathiSentence": "दही थंड असते."
+},
+{
+"id": "dal",
+"word": "dal",
+"marathi": "वरण",
+"emoji": "🍲",
+"category": "food",
+"syllables": [
+"dal"
+],
+"sentence": "Dal is yellow.",
+"marathiSentence": "वरण पिवळे असते."
+},
+{
+"id": "egg_food",
+"word": "egg",
+"marathi": "अंडे",
+"emoji": "🍳",
+"category": "food",
+"syllables": [
+"egg"
+],
+"sentence": "I eat a boiled egg.",
+"marathiSentence": "मी उकडलेले अंडे खातो."
+},
+{
+"id": "sugar",
+"word": "sugar",
+"marathi": "साखर",
+"emoji": "🍬",
+"category": "food",
+"syllables": [
+"sug",
+"ar"
+],
+"sentence": "Sugar is sweet.",
+"marathiSentence": "साखर गोड असते."
+},
+{
+"id": "salt",
+"word": "salt",
+"marathi": "मीठ",
+"emoji": "🧂",
+"category": "food",
+"syllables": [
+"salt"
+],
+"sentence": "Add a little salt.",
+"marathiSentence": "थोडे मीठ घाला."
+},
+{
+"id": "juice",
+"word": "juice",
+"marathi": "रस",
+"emoji": "🧃",
+"category": "food",
+"syllables": [
+"juice"
+],
+"sentence": "I like mango juice.",
+"marathiSentence": "मला आंब्याचा रस आवडतो."
+},
+{
+"id": "biscuit",
+"word": "biscuit",
+"marathi": "बिस्किट",
+"emoji": "🍪",
+"category": "food",
+"syllables": [
+"bis",
+"cuit"
+],
+"sentence": "I eat a biscuit with milk.",
+"marathiSentence": "मी दुधासोबत बिस्किट खातो."
+},
+{
+"id": "cake",
+"word": "cake",
+"marathi": "केक",
+"emoji": "🎂",
+"category": "food",
+"syllables": [
+"cake"
+],
+"sentence": "We cut a cake on my birthday.",
+"marathiSentence": "माझ्या वाढदिवशी आम्ही केक कापतो."
+},
+{
+"id": "ice_cream",
+"word": "ice cream",
+"marathi": "आईस्क्रीम",
+"emoji": "🍦",
+"category": "food",
+"syllables": [
+"ice cream"
+],
+"sentence": "Ice cream is cold.",
+"marathiSentence": "आईस्क्रीम थंड असते."
+},
+{
+"id": "laddoo",
+"word": "laddoo",
+"marathi": "लाडू",
+"emoji": "🟠",
+"category": "food",
+"syllables": [
+"lad",
+"doo"
+],
+"sentence": "Grandmother makes laddoos for Diwali.",
+"marathiSentence": "आजी दिवाळीसाठी लाडू बनवते."
+},
+{
+"id": "poha",
+"word": "poha",
+"marathi": "पोहे",
+"emoji": "🍛",
+"category": "food",
+"syllables": [
+"po",
+"ha"
+],
+"sentence": "We eat poha for breakfast.",
+"marathiSentence": "आम्ही नाश्त्याला पोहे खातो."
+},
+{
+"id": "idli",
+"word": "idli",
+"marathi": "इडली",
+"emoji": "🍘",
+"category": "food",
+"syllables": [
+"id",
+"li"
+],
+"sentence": "Idli is soft and white.",
+"marathiSentence": "इडली मऊ आणि पांढरी असते."
+},
+{
+"id": "honey",
+"word": "honey",
+"marathi": "मध",
+"emoji": "🍯",
+"category": "food",
+"syllables": [
+"hon",
+"ey"
+],
+"sentence": "Bees make honey.",
+"marathiSentence": "मधमाश्या मध बनवतात."
+},
+{
+"id": "sandwich",
+"word": "sandwich",
+"marathi": "सँडविच",
+"emoji": "🥪",
+"category": "food",
+"syllables": [
+"sand",
+"wich"
+],
+"sentence": "I have a sandwich in my lunch box.",
+"marathiSentence": "माझ्या डब्यात सँडविच आहे."
+},
+{
+"id": "soup",
+"word": "soup",
+"marathi": "सूप",
+"emoji": "🥣",
+"category": "food",
+"syllables": [
+"soup"
+],
+"sentence": "The soup is hot.",
+"marathiSentence": "सूप गरम आहे."
+},
+{
+"id": "breakfast",
+"word": "breakfast",
+"marathi": "नाश्ता",
+"emoji": "🥞",
+"category": "food",
+"syllables": [
+"break",
+"fast"
+],
+"sentence": "I eat breakfast at eight.",
+"marathiSentence": "मी आठ वाजता नाश्ता करतो."
+},
+{
+"id": "lunch",
+"word": "lunch",
+"marathi": "दुपारचे जेवण",
+"emoji": "🍱",
+"category": "food",
+"syllables": [
+"lunch"
+],
+"sentence": "We eat lunch at one.",
+"marathiSentence": "आम्ही एक वाजता दुपारचे जेवण करतो."
+},
+{
+"id": "dinner",
+"word": "dinner",
+"marathi": "रात्रीचे जेवण",
+"emoji": "🍛",
+"category": "food",
+"syllables": [
+"din",
+"ner"
+],
+"sentence": "We eat dinner together.",
+"marathiSentence": "आम्ही एकत्र रात्रीचे जेवण करतो."
+},
+{
+"id": "shirt",
+"word": "shirt",
+"marathi": "शर्ट",
+"emoji": "👕",
+"category": "clothes",
+"syllables": [
+"shirt"
+],
+"sentence": "My shirt is white.",
+"marathiSentence": "माझा शर्ट पांढरा आहे."
+},
+{
+"id": "pants",
+"word": "pants",
+"marathi": "पॅन्ट",
+"emoji": "👖",
+"category": "clothes",
+"syllables": [
+"pants"
+],
+"sentence": "He wears blue pants.",
+"marathiSentence": "तो निळी पॅन्ट घालतो."
+},
+{
+"id": "dress",
+"word": "dress",
+"marathi": "फ्रॉक",
+"emoji": "👗",
+"category": "clothes",
+"syllables": [
+"dress"
+],
+"sentence": "She wears a pretty dress.",
+"marathiSentence": "ती सुंदर फ्रॉक घालते."
+},
+{
+"id": "cap",
+"word": "cap",
+"marathi": "टोपी",
+"emoji": "🧢",
+"category": "clothes",
+"syllables": [
+"cap"
+],
+"sentence": "I wear a cap in the sun.",
+"marathiSentence": "उन्हात मी टोपी घालतो."
+},
+{
+"id": "shoes",
+"word": "shoes",
+"marathi": "बूट",
+"emoji": "👟",
+"category": "clothes",
+"syllables": [
+"shoes"
+],
+"sentence": "My shoes are black.",
+"marathiSentence": "माझे बूट काळे आहेत."
+},
+{
+"id": "socks",
+"word": "socks",
+"marathi": "मोजे",
+"emoji": "🧦",
+"category": "clothes",
+"syllables": [
+"socks"
+],
+"sentence": "I wear socks with shoes.",
+"marathiSentence": "मी बुटांसोबत मोजे घालतो."
+},
+{
+"id": "sweater",
+"word": "sweater",
+"marathi": "स्वेटर",
+"emoji": "🧥",
+"category": "clothes",
+"syllables": [
+"sweat",
+"er"
+],
+"sentence": "Wear a sweater in winter.",
+"marathiSentence": "हिवाळ्यात स्वेटर घाल."
+},
+{
+"id": "saree",
+"word": "saree",
+"marathi": "साडी",
+"emoji": "🥻",
+"category": "clothes",
+"syllables": [
+"sa",
+"ree"
+],
+"sentence": "My mother wears a saree.",
+"marathiSentence": "माझी आई साडी नेसते."
+},
+{
+"id": "kurta",
+"word": "kurta",
+"marathi": "कुर्ता",
+"emoji": "👔",
+"category": "clothes",
+"syllables": [
+"kur",
+"ta"
+],
+"sentence": "Father wears a kurta on festivals.",
+"marathiSentence": "सणाला वडील कुर्ता घालतात."
+},
+{
+"id": "raincoat",
+"word": "raincoat",
+"marathi": "रेनकोट",
+"emoji": "🧥",
+"category": "clothes",
+"syllables": [
+"rain",
+"coat"
+],
+"sentence": "I wear a raincoat in the rain.",
+"marathiSentence": "पावसात मी रेनकोट घालतो."
+},
+{
+"id": "slippers",
+"word": "slippers",
+"marathi": "चपला",
+"emoji": "🩴",
+"category": "clothes",
+"syllables": [
+"slip",
+"pers"
+],
+"sentence": "I wear slippers at home.",
+"marathiSentence": "मी घरी चपला घालतो."
+},
+{
+"id": "gloves",
+"word": "gloves",
+"marathi": "हातमोजे",
+"emoji": "🧤",
+"category": "clothes",
+"syllables": [
+"gloves"
+],
+"sentence": "Gloves keep hands warm.",
+"marathiSentence": "हातमोजे हात उबदार ठेवतात."
+},
+{
+"id": "scarf",
+"word": "scarf",
+"marathi": "स्कार्फ",
+"emoji": "🧣",
+"category": "clothes",
+"syllables": [
+"scarf"
+],
+"sentence": "Grandmother knits a scarf.",
+"marathiSentence": "आजी स्कार्फ विणते."
+},
+{
+"id": "shorts",
+"word": "shorts",
+"marathi": "हाफ पॅन्ट",
+"emoji": "🩳",
+"category": "clothes",
+"syllables": [
+"shorts"
+],
+"sentence": "I wear shorts to play.",
+"marathiSentence": "खेळायला मी हाफ पॅन्ट घालतो."
+},
+{
+"id": "belt",
+"word": "belt",
+"marathi": "पट्टा",
+"emoji": "🪢",
+"category": "clothes",
+"syllables": [
+"belt"
+],
+"sentence": "My belt is brown.",
+"marathiSentence": "माझा पट्टा तपकिरी आहे."
+},
+{
+"id": "button",
+"word": "button",
+"marathi": "बटण",
+"emoji": "🔘",
+"category": "clothes",
+"syllables": [
+"but",
+"ton"
+],
+"sentence": "My shirt has five buttons.",
+"marathiSentence": "माझ्या शर्टला पाच बटणे आहेत."
+},
+{
+"id": "pocket",
+"word": "pocket",
+"marathi": "खिसा",
+"emoji": "👖",
+"category": "clothes",
+"syllables": [
+"pock",
+"et"
+],
+"sentence": "I keep a coin in my pocket.",
+"marathiSentence": "मी खिशात नाणे ठेवतो."
+},
+{
+"id": "glasses",
+"word": "glasses",
+"marathi": "चष्मा",
+"emoji": "👓",
+"category": "clothes",
+"syllables": [
+"glass",
+"es"
+],
+"sentence": "Grandfather wears glasses.",
+"marathiSentence": "आजोबा चष्मा घालतात."
+},
+{
+"id": "watch",
+"word": "watch",
+"marathi": "घड्याळ (मनगटी)",
+"emoji": "⌚",
+"category": "clothes",
+"syllables": [
+"watch"
+],
+"sentence": "My watch shows the time.",
+"marathiSentence": "माझे घड्याळ वेळ दाखवते."
+},
+{
+"id": "bus",
+"word": "bus",
+"marathi": "बस",
+"emoji": "🚌",
+"category": "transport",
+"syllables": [
+"bus"
+],
+"sentence": "I go to school by bus.",
+"marathiSentence": "मी बसने शाळेत जातो."
+},
+{
+"id": "car",
+"word": "car",
+"marathi": "गाडी",
+"emoji": "🚗",
+"category": "transport",
+"syllables": [
+"car"
+],
+"sentence": "Our car is red.",
+"marathiSentence": "आमची गाडी लाल आहे."
+},
+{
+"id": "bicycle",
+"word": "bicycle",
+"marathi": "सायकल",
+"emoji": "🚲",
+"category": "transport",
+"syllables": [
+"bi",
+"cy",
+"cle"
+],
+"sentence": "I ride my bicycle.",
+"marathiSentence": "मी माझी सायकल चालवतो."
+},
+{
+"id": "train",
+"word": "train",
+"marathi": "आगगाडी",
+"emoji": "🚆",
+"category": "transport",
+"syllables": [
+"train"
+],
+"sentence": "The train is long.",
+"marathiSentence": "आगगाडी लांब असते."
+},
+{
+"id": "aeroplane",
+"word": "aeroplane",
+"marathi": "विमान",
+"emoji": "✈️",
+"category": "transport",
+"syllables": [
+"aer",
+"o",
+"plane"
+],
+"sentence": "The aeroplane flies in the sky.",
+"marathiSentence": "विमान आकाशात उडते."
+},
+{
+"id": "ship",
+"word": "ship",
+"marathi": "जहाज",
+"emoji": "🚢",
+"category": "transport",
+"syllables": [
+"ship"
+],
+"sentence": "The ship sails on the sea.",
+"marathiSentence": "जहाज समुद्रात चालते."
+},
+{
+"id": "boat",
+"word": "boat",
+"marathi": "होडी",
+"emoji": "⛵",
+"category": "transport",
+"syllables": [
+"boat"
+],
+"sentence": "The boat is on the river.",
+"marathiSentence": "होडी नदीवर आहे."
+},
+{
+"id": "auto_rickshaw",
+"word": "auto rickshaw",
+"marathi": "रिक्षा",
+"emoji": "🛺",
+"category": "transport",
+"syllables": [
+"au",
+"to rick",
+"shaw"
+],
+"sentence": "We go to the market in an auto rickshaw.",
+"marathiSentence": "आम्ही रिक्षाने बाजारात जातो."
+},
+{
+"id": "scooter",
+"word": "scooter",
+"marathi": "स्कूटर",
+"emoji": "🛵",
+"category": "transport",
+"syllables": [
+"scoot",
+"er"
+],
+"sentence": "Father rides a scooter.",
+"marathiSentence": "वडील स्कूटर चालवतात."
+},
+{
+"id": "truck",
+"word": "truck",
+"marathi": "ट्रक",
+"emoji": "🚚",
+"category": "transport",
+"syllables": [
+"truck"
+],
+"sentence": "The truck carries vegetables.",
+"marathiSentence": "ट्रक भाज्या वाहून नेतो."
+},
+{
+"id": "bullock_cart",
+"word": "bullock cart",
+"marathi": "बैलगाडी",
+"emoji": "🐂",
+"category": "transport",
+"syllables": [
+"bul",
+"lock cart"
+],
+"sentence": "The farmer has a bullock cart.",
+"marathiSentence": "शेतकऱ्याकडे बैलगाडी आहे."
+},
+{
+"id": "helicopter",
+"word": "helicopter",
+"marathi": "हेलिकॉप्टर",
+"emoji": "🚁",
+"category": "transport",
+"syllables": [
+"hel",
+"i",
+"cop",
+"ter"
+],
+"sentence": "A helicopter can fly up straight.",
+"marathiSentence": "हेलिकॉप्टर सरळ वर उडू शकते."
+},
+{
+"id": "ambulance",
+"word": "ambulance",
+"marathi": "रुग्णवाहिका",
+"emoji": "🚑",
+"category": "transport",
+"syllables": [
+"am",
+"bu",
+"lance"
+],
+"sentence": "The ambulance takes people to hospital.",
+"marathiSentence": "रुग्णवाहिका लोकांना रुग्णालयात नेते."
+},
+{
+"id": "fire_engine",
+"word": "fire engine",
+"marathi": "अग्निशमन गाडी",
+"emoji": "🚒",
+"category": "transport",
+"syllables": [
+"fire en",
+"gine"
+],
+"sentence": "The fire engine is red.",
+"marathiSentence": "अग्निशमन गाडी लाल असते."
+},
+{
+"id": "motorbike",
+"word": "motorbike",
+"marathi": "मोटरसायकल",
+"emoji": "🏍️",
+"category": "transport",
+"syllables": [
+"mo",
+"tor",
+"bike"
+],
+"sentence": "Uncle rides a motorbike.",
+"marathiSentence": "काका मोटरसायकल चालवतात."
+},
+{
+"id": "road",
+"word": "road",
+"marathi": "रस्ता",
+"emoji": "🛣️",
+"category": "transport",
+"syllables": [
+"road"
+],
+"sentence": "Cross the road carefully.",
+"marathiSentence": "रस्ता काळजीपूर्वक ओलांड."
+},
+{
+"id": "station",
+"word": "station",
+"marathi": "स्थानक",
+"emoji": "🚉",
+"category": "transport",
+"syllables": [
+"sta",
+"tion"
+],
+"sentence": "We wait at the station.",
+"marathiSentence": "आम्ही स्थानकावर वाट पाहतो."
+},
+{
+"id": "traffic_light",
+"word": "traffic light",
+"marathi": "सिग्नल",
+"emoji": "🚦",
+"category": "transport",
+"syllables": [
+"traf",
+"fic light"
+],
+"sentence": "Stop at the red light.",
+"marathiSentence": "लाल दिव्याला थांब."
+},
+{
+"id": "wheel",
+"word": "wheel",
+"marathi": "चाक",
+"emoji": "🛞",
+"category": "transport",
+"syllables": [
+"wheel"
+],
+"sentence": "A bicycle has two wheels.",
+"marathiSentence": "सायकलला दोन चाके असतात."
+},
+{
+"id": "rocket",
+"word": "rocket",
+"marathi": "अग्निबाण",
+"emoji": "🚀",
+"category": "transport",
+"syllables": [
+"rock",
+"et"
+],
+"sentence": "The rocket goes to space.",
+"marathiSentence": "अग्निबाण अंतराळात जातो."
+},
+{
+"id": "tree",
+"word": "tree",
+"marathi": "झाड",
+"emoji": "🌳",
+"category": "nature",
+"syllables": [
+"tree"
+],
+"sentence": "The tree is tall.",
+"marathiSentence": "झाड उंच आहे."
+},
+{
+"id": "flower",
+"word": "flower",
+"marathi": "फूल",
+"emoji": "🌼",
+"category": "nature",
+"syllables": [
+"flow",
+"er"
+],
+"sentence": "The flower smells nice.",
+"marathiSentence": "फुलाचा वास छान येतो."
+},
+{
+"id": "leaf",
+"word": "leaf",
+"marathi": "पान",
+"emoji": "🍃",
+"category": "nature",
+"syllables": [
+"leaf"
+],
+"sentence": "The leaf is green.",
+"marathiSentence": "पान हिरवे आहे."
+},
+{
+"id": "grass",
+"word": "grass",
+"marathi": "गवत",
+"emoji": "🌱",
+"category": "nature",
+"syllables": [
+"grass"
+],
+"sentence": "The cow eats grass.",
+"marathiSentence": "गाय गवत खाते."
+},
+{
+"id": "sun",
+"word": "sun",
+"marathi": "सूर्य",
+"emoji": "☀️",
+"category": "nature",
+"syllables": [
+"sun"
+],
+"sentence": "The sun gives us light.",
+"marathiSentence": "सूर्य आपल्याला प्रकाश देतो."
+},
+{
+"id": "moon",
+"word": "moon",
+"marathi": "चंद्र",
+"emoji": "🌙",
+"category": "nature",
+"syllables": [
+"moon"
+],
+"sentence": "The moon shines at night.",
+"marathiSentence": "चंद्र रात्री चमकतो."
+},
+{
+"id": "star",
+"word": "star",
+"marathi": "तारा",
+"emoji": "⭐",
+"category": "nature",
+"syllables": [
+"star"
+],
+"sentence": "I see a star in the sky.",
+"marathiSentence": "मला आकाशात एक तारा दिसतो."
+},
+{
+"id": "sky",
+"word": "sky",
+"marathi": "आकाश",
+"emoji": "🌌",
+"category": "nature",
+"syllables": [
+"sky"
+],
+"sentence": "The sky is blue.",
+"marathiSentence": "आकाश निळे आहे."
+},
+{
+"id": "river",
+"word": "river",
+"marathi": "नदी",
+"emoji": "🏞️",
+"category": "nature",
+"syllables": [
+"riv",
+"er"
+],
+"sentence": "The river flows.",
+"marathiSentence": "नदी वाहते."
+},
+{
+"id": "mountain",
+"word": "mountain",
+"marathi": "पर्वत",
+"emoji": "⛰️",
+"category": "nature",
+"syllables": [
+"moun",
+"tain"
+],
+"sentence": "The mountain is high.",
+"marathiSentence": "पर्वत उंच आहे."
+},
+{
+"id": "hill",
+"word": "hill",
+"marathi": "टेकडी",
+"emoji": "⛰️",
+"category": "nature",
+"syllables": [
+"hill"
+],
+"sentence": "We climb the hill.",
+"marathiSentence": "आम्ही टेकडी चढतो."
+},
+{
+"id": "sea",
+"word": "sea",
+"marathi": "समुद्र",
+"emoji": "🌊",
+"category": "nature",
+"syllables": [
+"sea"
+],
+"sentence": "The sea is very big.",
+"marathiSentence": "समुद्र खूप मोठा आहे."
+},
+{
+"id": "sand",
+"word": "sand",
+"marathi": "वाळू",
+"emoji": "🏖️",
+"category": "nature",
+"syllables": [
+"sand"
+],
+"sentence": "We play in the sand.",
+"marathiSentence": "आम्ही वाळूत खेळतो."
+},
+{
+"id": "stone",
+"word": "stone",
+"marathi": "दगड",
+"emoji": "🪨",
+"category": "nature",
+"syllables": [
+"stone"
+],
+"sentence": "The stone is hard.",
+"marathiSentence": "दगड कठीण आहे."
+},
+{
+"id": "forest",
+"word": "forest",
+"marathi": "जंगल",
+"emoji": "🌲",
+"category": "nature",
+"syllables": [
+"for",
+"est"
+],
+"sentence": "Animals live in the forest.",
+"marathiSentence": "प्राणी जंगलात राहतात."
+},
+{
+"id": "garden",
+"word": "garden",
+"marathi": "बाग",
+"emoji": "🏡",
+"category": "nature",
+"syllables": [
+"gar",
+"den"
+],
+"sentence": "There are flowers in the garden.",
+"marathiSentence": "बागेत फुले आहेत."
+},
+{
+"id": "rose",
+"word": "rose",
+"marathi": "गुलाब",
+"emoji": "🌹",
+"category": "nature",
+"syllables": [
+"rose"
+],
+"sentence": "The rose is red.",
+"marathiSentence": "गुलाब लाल आहे."
+},
+{
+"id": "lotus",
+"word": "lotus",
+"marathi": "कमळ",
+"emoji": "🪷",
+"category": "nature",
+"syllables": [
+"lo",
+"tus"
+],
+"sentence": "The lotus grows in a pond.",
+"marathiSentence": "कमळ तलावात उगवते."
+},
+{
+"id": "pond",
+"word": "pond",
+"marathi": "तलाव",
+"emoji": "🦆",
+"category": "nature",
+"syllables": [
+"pond"
+],
+"sentence": "Ducks swim in the pond.",
+"marathiSentence": "बदके तलावात पोहतात."
+},
+{
+"id": "earth",
+"word": "earth",
+"marathi": "पृथ्वी",
+"emoji": "🌍",
+"category": "nature",
+"syllables": [
+"earth"
+],
+"sentence": "We live on the earth.",
+"marathiSentence": "आपण पृथ्वीवर राहतो."
+},
+{
+"id": "seed",
+"word": "seed",
+"marathi": "बी",
+"emoji": "🌰",
+"category": "nature",
+"syllables": [
+"seed"
+],
+"sentence": "A plant grows from a seed.",
+"marathiSentence": "बीपासून रोप उगवते."
+},
+{
+"id": "plant",
+"word": "plant",
+"marathi": "रोप",
+"emoji": "🪴",
+"category": "nature",
+"syllables": [
+"plant"
+],
+"sentence": "Water the plant every day.",
+"marathiSentence": "रोज रोपाला पाणी घाल."
+},
+{
+"id": "root",
+"word": "root",
+"marathi": "मूळ",
+"emoji": "🌱",
+"category": "nature",
+"syllables": [
+"root"
+],
+"sentence": "Roots are under the ground.",
+"marathiSentence": "मुळे जमिनीखाली असतात."
+},
+{
+"id": "fire",
+"word": "fire",
+"marathi": "आग",
+"emoji": "🔥",
+"category": "nature",
+"syllables": [
+"fire"
+],
+"sentence": "Fire is hot.",
+"marathiSentence": "आग गरम असते."
+},
+{
+"id": "rain",
+"word": "rain",
+"marathi": "पाऊस",
+"emoji": "🌧️",
+"category": "weather",
+"syllables": [
+"rain"
+],
+"sentence": "I like the rain.",
+"marathiSentence": "मला पाऊस आवडतो."
+},
+{
+"id": "cloud",
+"word": "cloud",
+"marathi": "ढग",
+"emoji": "☁️",
+"category": "weather",
+"syllables": [
+"cloud"
+],
+"sentence": "The cloud is grey.",
+"marathiSentence": "ढग राखाडी आहे."
+},
+{
+"id": "wind",
+"word": "wind",
+"marathi": "वारा",
+"emoji": "🌬️",
+"category": "weather",
+"syllables": [
+"wind"
+],
+"sentence": "The wind is blowing.",
+"marathiSentence": "वारा वाहत आहे."
+},
+{
+"id": "storm",
+"word": "storm",
+"marathi": "वादळ",
+"emoji": "⛈️",
+"category": "weather",
+"syllables": [
+"storm"
+],
+"sentence": "Stay inside during a storm.",
+"marathiSentence": "वादळात घरातच राहा."
+},
+{
+"id": "thunder",
+"word": "thunder",
+"marathi": "गडगडाट",
+"emoji": "🌩️",
+"category": "weather",
+"syllables": [
+"thun",
+"der"
+],
+"sentence": "Thunder is loud.",
+"marathiSentence": "ढगांचा गडगडाट मोठा असतो."
+},
+{
+"id": "lightning",
+"word": "lightning",
+"marathi": "वीज",
+"emoji": "⚡",
+"category": "weather",
+"syllables": [
+"light",
+"ning"
+],
+"sentence": "Lightning flashes in the sky.",
+"marathiSentence": "आकाशात वीज चमकते."
+},
+{
+"id": "hot",
+"word": "hot",
+"marathi": "गरम",
+"emoji": "🥵",
+"category": "weather",
+"syllables": [
+"hot"
+],
+"sentence": "Summer is hot.",
+"marathiSentence": "उन्हाळा गरम असतो."
+},
+{
+"id": "cold",
+"word": "cold",
+"marathi": "थंड",
+"emoji": "🥶",
+"category": "weather",
+"syllables": [
+"cold"
+],
+"sentence": "Ice is cold.",
+"marathiSentence": "बर्फ थंड असतो."
+},
+{
+"id": "sunny",
+"word": "sunny",
+"marathi": "ऊन असलेला",
+"emoji": "🌞",
+"category": "weather",
+"syllables": [
+"sun",
+"ny"
+],
+"sentence": "Today is a sunny day.",
+"marathiSentence": "आज ऊन आहे."
+},
+{
+"id": "rainy",
+"word": "rainy",
+"marathi": "पावसाळी",
+"emoji": "🌧️",
+"category": "weather",
+"syllables": [
+"rain",
+"y"
+],
+"sentence": "It is a rainy day.",
+"marathiSentence": "आज पावसाळी दिवस आहे."
+},
+{
+"id": "cloudy",
+"word": "cloudy",
+"marathi": "ढगाळ",
+"emoji": "🌥️",
+"category": "weather",
+"syllables": [
+"cloud",
+"y"
+],
+"sentence": "The sky is cloudy.",
+"marathiSentence": "आकाश ढगाळ आहे."
+},
+{
+"id": "windy",
+"word": "windy",
+"marathi": "वाऱ्याचा",
+"emoji": "🍃",
+"category": "weather",
+"syllables": [
+"wind",
+"y"
+],
+"sentence": "It is windy today.",
+"marathiSentence": "आज खूप वारा आहे."
+},
+{
+"id": "summer",
+"word": "summer",
+"marathi": "उन्हाळा",
+"emoji": "🏖️",
+"category": "weather",
+"syllables": [
+"sum",
+"mer"
+],
+"sentence": "We eat mangoes in summer.",
+"marathiSentence": "आम्ही उन्हाळ्यात आंबे खातो."
+},
+{
+"id": "winter",
+"word": "winter",
+"marathi": "हिवाळा",
+"emoji": "❄️",
+"category": "weather",
+"syllables": [
+"win",
+"ter"
+],
+"sentence": "Winter is cold.",
+"marathiSentence": "हिवाळा थंड असतो."
+},
+{
+"id": "monsoon",
+"word": "monsoon",
+"marathi": "पावसाळा",
+"emoji": "☔",
+"category": "weather",
+"syllables": [
+"mon",
+"soon"
+],
+"sentence": "It rains a lot in the monsoon.",
+"marathiSentence": "पावसाळ्यात खूप पाऊस पडतो."
+},
+{
+"id": "snow",
+"word": "snow",
+"marathi": "बर्फ",
+"emoji": "☃️",
+"category": "weather",
+"syllables": [
+"snow"
+],
+"sentence": "Snow is white and cold.",
+"marathiSentence": "बर्फ पांढरा आणि थंड असतो."
+},
+{
+"id": "fog",
+"word": "fog",
+"marathi": "धुके",
+"emoji": "🌫️",
+"category": "weather",
+"syllables": [
+"fog"
+],
+"sentence": "There is fog in the morning.",
+"marathiSentence": "सकाळी धुके आहे."
+},
+{
+"id": "weather",
+"word": "weather",
+"marathi": "हवामान",
+"emoji": "🌦️",
+"category": "weather",
+"syllables": [
+"weath",
+"er"
+],
+"sentence": "The weather is nice today.",
+"marathiSentence": "आज हवामान छान आहे."
+},
+{
+"id": "run",
+"word": "run",
+"marathi": "धावणे",
+"emoji": "🏃",
+"category": "actions",
+"syllables": [
+"run"
+],
+"sentence": "I run in the park.",
+"marathiSentence": "मी बागेत धावतो."
+},
+{
+"id": "walk",
+"word": "walk",
+"marathi": "चालणे",
+"emoji": "🚶",
+"category": "actions",
+"syllables": [
+"walk"
+],
+"sentence": "We walk to school.",
+"marathiSentence": "आम्ही चालत शाळेत जातो."
+},
+{
+"id": "jump",
+"word": "jump",
+"marathi": "उडी मारणे",
+"emoji": "🦘",
+"category": "actions",
+"syllables": [
+"jump"
+],
+"sentence": "The frog can jump.",
+"marathiSentence": "बेडूक उडी मारू शकतो."
+},
+{
+"id": "eat",
+"word": "eat",
+"marathi": "खाणे",
+"emoji": "🍽️",
+"category": "actions",
+"syllables": [
+"eat"
+],
+"sentence": "I eat an apple.",
+"marathiSentence": "मी सफरचंद खातो."
+},
+{
+"id": "drink",
+"word": "drink",
+"marathi": "पिणे",
+"emoji": "🥤",
+"category": "actions",
+"syllables": [
+"drink"
+],
+"sentence": "I drink water.",
+"marathiSentence": "मी पाणी पितो."
+},
+{
+"id": "sleep",
+"word": "sleep",
+"marathi": "झोपणे",
+"emoji": "😴",
+"category": "actions",
+"syllables": [
+"sleep"
+],
+"sentence": "I sleep at night.",
+"marathiSentence": "मी रात्री झोपतो."
+},
+{
+"id": "read",
+"word": "read",
+"marathi": "वाचणे",
+"emoji": "📖",
+"category": "actions",
+"syllables": [
+"read"
+],
+"sentence": "I read a story.",
+"marathiSentence": "मी एक गोष्ट वाचतो."
+},
+{
+"id": "write",
+"word": "write",
+"marathi": "लिहिणे",
+"emoji": "✍️",
+"category": "actions",
+"syllables": [
+"write"
+],
+"sentence": "I write my name.",
+"marathiSentence": "मी माझे नाव लिहितो."
+},
+{
+"id": "sing",
+"word": "sing",
+"marathi": "गाणे म्हणणे",
+"emoji": "🎤",
+"category": "actions",
+"syllables": [
+"sing"
+],
+"sentence": "She sings a song.",
+"marathiSentence": "ती गाणे म्हणते."
+},
+{
+"id": "dance",
+"word": "dance",
+"marathi": "नाचणे",
+"emoji": "💃",
+"category": "actions",
+"syllables": [
+"dance"
+],
+"sentence": "We dance at the party.",
+"marathiSentence": "आम्ही पार्टीत नाचतो."
+},
+{
+"id": "play",
+"word": "play",
+"marathi": "खेळणे",
+"emoji": "⚽",
+"category": "actions",
+"syllables": [
+"play"
+],
+"sentence": "We play football.",
+"marathiSentence": "आम्ही फुटबॉल खेळतो."
+},
+{
+"id": "swim",
+"word": "swim",
+"marathi": "पोहणे",
+"emoji": "🏊",
+"category": "actions",
+"syllables": [
+"swim"
+],
+"sentence": "Fish swim in water.",
+"marathiSentence": "मासे पाण्यात पोहतात."
+},
+{
+"id": "climb",
+"word": "climb",
+"marathi": "चढणे",
+"emoji": "🧗",
+"category": "actions",
+"syllables": [
+"climb"
+],
+"sentence": "The monkey climbs a tree.",
+"marathiSentence": "माकड झाडावर चढते."
+},
+{
+"id": "sit",
+"word": "sit",
+"marathi": "बसणे",
+"emoji": "🪑",
+"category": "actions",
+"syllables": [
+"sit"
+],
+"sentence": "Please sit down.",
+"marathiSentence": "कृपया खाली बसा."
+},
+{
+"id": "stand",
+"word": "stand",
+"marathi": "उभे राहणे",
+"emoji": "🧍",
+"category": "actions",
+"syllables": [
+"stand"
+],
+"sentence": "Stand in a line.",
+"marathiSentence": "ओळीत उभे राहा."
+},
+{
+"id": "cry",
+"word": "cry",
+"marathi": "रडणे",
+"emoji": "😢",
+"category": "actions",
+"syllables": [
+"cry"
+],
+"sentence": "The baby cries.",
+"marathiSentence": "बाळ रडते."
+},
+{
+"id": "laugh",
+"word": "laugh",
+"marathi": "हसणे",
+"emoji": "😂",
+"category": "actions",
+"syllables": [
+"laugh"
+],
+"sentence": "We laugh at the joke.",
+"marathiSentence": "आम्ही विनोदावर हसतो."
+},
+{
+"id": "cook",
+"word": "cook",
+"marathi": "स्वयंपाक करणे",
+"emoji": "🧑‍🍳",
+"category": "actions",
+"syllables": [
+"cook"
+],
+"sentence": "Father cooks on Sunday.",
+"marathiSentence": "वडील रविवारी स्वयंपाक करतात."
+},
+{
+"id": "wash",
+"word": "wash",
+"marathi": "धुणे",
+"emoji": "🧼",
+"category": "actions",
+"syllables": [
+"wash"
+],
+"sentence": "Wash your hands.",
+"marathiSentence": "हात धू."
+},
+{
+"id": "draw",
+"word": "draw",
+"marathi": "चित्र काढणे",
+"emoji": "🖍️",
+"category": "actions",
+"syllables": [
+"draw"
+],
+"sentence": "I draw a house.",
+"marathiSentence": "मी घराचे चित्र काढतो."
+},
+{
+"id": "fly",
+"word": "fly",
+"marathi": "उडणे",
+"emoji": "🪁",
+"category": "actions",
+"syllables": [
+"fly"
+],
+"sentence": "Birds fly in the sky.",
+"marathiSentence": "पक्षी आकाशात उडतात."
+},
+{
+"id": "throw",
+"word": "throw",
+"marathi": "फेकणे",
+"emoji": "🤾",
+"category": "actions",
+"syllables": [
+"throw"
+],
+"sentence": "Throw the ball to me.",
+"marathiSentence": "चेंडू माझ्याकडे फेक."
+},
+{
+"id": "catch",
+"word": "catch",
+"marathi": "झेलणे",
+"emoji": "🧤",
+"category": "actions",
+"syllables": [
+"catch"
+],
+"sentence": "Catch the ball.",
+"marathiSentence": "चेंडू झेल."
+},
+{
+"id": "open",
+"word": "open",
+"marathi": "उघडणे",
+"emoji": "📂",
+"category": "actions",
+"syllables": [
+"o",
+"pen"
+],
+"sentence": "Open your book.",
+"marathiSentence": "तुझे पुस्तक उघड."
+},
+{
+"id": "close",
+"word": "close",
+"marathi": "बंद करणे",
+"emoji": "📕",
+"category": "actions",
+"syllables": [
+"close"
+],
+"sentence": "Close the door.",
+"marathiSentence": "दार बंद कर."
+},
+{
+"id": "give",
+"word": "give",
+"marathi": "देणे",
+"emoji": "🎁",
+"category": "actions",
+"syllables": [
+"give"
+],
+"sentence": "Give me the pencil.",
+"marathiSentence": "मला पेन्सिल दे."
+},
+{
+"id": "take",
+"word": "take",
+"marathi": "घेणे",
+"emoji": "🤲",
+"category": "actions",
+"syllables": [
+"take"
+],
+"sentence": "Take an apple.",
+"marathiSentence": "एक सफरचंद घे."
+},
+{
+"id": "come",
+"word": "come",
+"marathi": "येणे",
+"emoji": "👋",
+"category": "actions",
+"syllables": [
+"come"
+],
+"sentence": "Come here.",
+"marathiSentence": "इकडे ये."
+},
+{
+"id": "go",
+"word": "go",
+"marathi": "जाणे",
+"emoji": "🚶",
+"category": "actions",
+"syllables": [
+"go"
+],
+"sentence": "Go to school.",
+"marathiSentence": "शाळेत जा."
+},
+{
+"id": "help",
+"word": "help",
+"marathi": "मदत करणे",
+"emoji": "🤝",
+"category": "actions",
+"syllables": [
+"help"
+],
+"sentence": "I help my mother.",
+"marathiSentence": "मी आईला मदत करतो."
+},
+{
+"id": "listen",
+"word": "listen",
+"marathi": "ऐकणे",
+"emoji": "👂",
+"category": "actions",
+"syllables": [
+"lis",
+"ten"
+],
+"sentence": "Listen to the teacher.",
+"marathiSentence": "शिक्षकांचे ऐक."
+},
+{
+"id": "speak",
+"word": "speak",
+"marathi": "बोलणे",
+"emoji": "🗣️",
+"category": "actions",
+"syllables": [
+"speak"
+],
+"sentence": "Speak slowly.",
+"marathiSentence": "हळू बोल."
+},
+{
+"id": "look",
+"word": "look",
+"marathi": "पाहणे",
+"emoji": "👀",
+"category": "actions",
+"syllables": [
+"look"
+],
+"sentence": "Look at the picture.",
+"marathiSentence": "चित्राकडे बघ."
+},
+{
+"id": "push",
+"word": "push",
+"marathi": "ढकलणे",
+"emoji": "🫸",
+"category": "actions",
+"syllables": [
+"push"
+],
+"sentence": "Push the door.",
+"marathiSentence": "दार ढकल."
+},
+{
+"id": "pull",
+"word": "pull",
+"marathi": "ओढणे",
+"emoji": "🪢",
+"category": "actions",
+"syllables": [
+"pull"
+],
+"sentence": "Pull the rope.",
+"marathiSentence": "दोरी ओढ."
+},
+{
+"id": "kick",
+"word": "kick",
+"marathi": "लाथ मारणे",
+"emoji": "⚽",
+"category": "actions",
+"syllables": [
+"kick"
+],
+"sentence": "Kick the ball.",
+"marathiSentence": "चेंडूला लाथ मार."
+},
+{
+"id": "happy",
+"word": "happy",
+"marathi": "आनंदी",
+"emoji": "😊",
+"category": "emotions",
+"syllables": [
+"hap",
+"py"
+],
+"sentence": "I am happy today.",
+"marathiSentence": "मी आज आनंदी आहे."
+},
+{
+"id": "sad",
+"word": "sad",
+"marathi": "दुःखी",
+"emoji": "😢",
+"category": "emotions",
+"syllables": [
+"sad"
+],
+"sentence": "The boy is sad.",
+"marathiSentence": "मुलगा दुःखी आहे."
+},
+{
+"id": "angry",
+"word": "angry",
+"marathi": "रागावलेला",
+"emoji": "😠",
+"category": "emotions",
+"syllables": [
+"an",
+"gry"
+],
+"sentence": "Do not be angry.",
+"marathiSentence": "रागावू नकोस."
+},
+{
+"id": "scared",
+"word": "scared",
+"marathi": "घाबरलेला",
+"emoji": "😨",
+"category": "emotions",
+"syllables": [
+"scared"
+],
+"sentence": "The cat is scared of the dog.",
+"marathiSentence": "मांजर कुत्र्याला घाबरते."
+},
+{
+"id": "surprised",
+"word": "surprised",
+"marathi": "आश्चर्यचकित",
+"emoji": "😲",
+"category": "emotions",
+"syllables": [
+"sur",
+"prised"
+],
+"sentence": "I am surprised by the gift.",
+"marathiSentence": "भेटवस्तू पाहून मी आश्चर्यचकित झालो."
+},
+{
+"id": "tired",
+"word": "tired",
+"marathi": "थकलेला",
+"emoji": "😩",
+"category": "emotions",
+"syllables": [
+"tired"
+],
+"sentence": "I am tired after playing.",
+"marathiSentence": "खेळून मी थकलो आहे."
+},
+{
+"id": "hungry",
+"word": "hungry",
+"marathi": "भुकेलेला",
+"emoji": "😋",
+"category": "emotions",
+"syllables": [
+"hun",
+"gry"
+],
+"sentence": "I am hungry.",
+"marathiSentence": "मला भूक लागली आहे."
+},
+{
+"id": "thirsty",
+"word": "thirsty",
+"marathi": "तहानलेला",
+"emoji": "🥵",
+"category": "emotions",
+"syllables": [
+"thirs",
+"ty"
+],
+"sentence": "I am thirsty. Give me water.",
+"marathiSentence": "मला तहान लागली आहे. मला पाणी दे."
+},
+{
+"id": "sleepy",
+"word": "sleepy",
+"marathi": "झोपाळू",
+"emoji": "😪",
+"category": "emotions",
+"syllables": [
+"sleep",
+"y"
+],
+"sentence": "The baby is sleepy.",
+"marathiSentence": "बाळाला झोप आली आहे."
+},
+{
+"id": "excited",
+"word": "excited",
+"marathi": "उत्साही",
+"emoji": "🤩",
+"category": "emotions",
+"syllables": [
+"ex",
+"cit",
+"ed"
+],
+"sentence": "I am excited about the trip.",
+"marathiSentence": "मी सहलीबद्दल उत्साही आहे."
+},
+{
+"id": "proud",
+"word": "proud",
+"marathi": "अभिमानी",
+"emoji": "😌",
+"category": "emotions",
+"syllables": [
+"proud"
+],
+"sentence": "My mother is proud of me.",
+"marathiSentence": "आईला माझा अभिमान आहे."
+},
+{
+"id": "shy",
+"word": "shy",
+"marathi": "लाजाळू",
+"emoji": "😳",
+"category": "emotions",
+"syllables": [
+"shy"
+],
+"sentence": "The new girl is shy.",
+"marathiSentence": "नवी मुलगी लाजाळू आहे."
+},
+{
+"id": "calm",
+"word": "calm",
+"marathi": "शांत",
+"emoji": "😌",
+"category": "emotions",
+"syllables": [
+"calm"
+],
+"sentence": "Stay calm and breathe.",
+"marathiSentence": "शांत राहा आणि श्वास घे."
+},
+{
+"id": "brave",
+"word": "brave",
+"marathi": "धाडसी",
+"emoji": "🦸",
+"category": "emotions",
+"syllables": [
+"brave"
+],
+"sentence": "The soldier is brave.",
+"marathiSentence": "सैनिक धाडसी आहे."
+},
+{
+"id": "kind",
+"word": "kind",
+"marathi": "दयाळू",
+"emoji": "🤗",
+"category": "emotions",
+"syllables": [
+"kind"
+],
+"sentence": "Be kind to animals.",
+"marathiSentence": "प्राण्यांशी दयाळूपणे वाग."
+},
+{
+"id": "bored",
+"word": "bored",
+"marathi": "कंटाळलेला",
+"emoji": "🥱",
+"category": "emotions",
+"syllables": [
+"bored"
+],
+"sentence": "I am bored at home.",
+"marathiSentence": "मला घरी कंटाळा आला आहे."
+},
+{
+"id": "worried",
+"word": "worried",
+"marathi": "काळजीत",
+"emoji": "😟",
+"category": "emotions",
+"syllables": [
+"wor",
+"ried"
+],
+"sentence": "Mother is worried about me.",
+"marathiSentence": "आईला माझी काळजी वाटते."
+},
+{
+"id": "love",
+"word": "love",
+"marathi": "प्रेम",
+"emoji": "❤️",
+"category": "emotions",
+"syllables": [
+"love"
+],
+"sentence": "I love my family.",
+"marathiSentence": "माझे माझ्या कुटुंबावर प्रेम आहे."
+},
+{
+"id": "smile",
+"word": "smile",
+"marathi": "हसू",
+"emoji": "😃",
+"category": "emotions",
+"syllables": [
+"smile"
+],
+"sentence": "She has a sweet smile.",
+"marathiSentence": "तिचे हसू गोड आहे."
+},
+{
+"id": "friendly",
+"word": "friendly",
+"marathi": "मैत्रीपूर्ण",
+"emoji": "🙂",
+"category": "emotions",
+"syllables": [
+"friend",
+"ly"
+],
+"sentence": "Our neighbour is friendly.",
+"marathiSentence": "आमचे शेजारी मैत्रीपूर्ण आहेत."
+},
+{
+"id": "big",
+"word": "big",
+"marathi": "मोठा",
+"emoji": "🐘",
+"category": "opposites",
+"syllables": [
+"big"
+],
+"sentence": "The elephant is big.",
+"marathiSentence": "हत्ती मोठा आहे."
+},
+{
+"id": "small",
+"word": "small",
+"marathi": "लहान",
+"emoji": "🐭",
+"category": "opposites",
+"syllables": [
+"small"
+],
+"sentence": "The mouse is small.",
+"marathiSentence": "उंदीर लहान आहे."
+},
+{
+"id": "tall",
+"word": "tall",
+"marathi": "उंच",
+"emoji": "🦒",
+"category": "opposites",
+"syllables": [
+"tall"
+],
+"sentence": "The giraffe is tall.",
+"marathiSentence": "जिराफ उंच आहे."
+},
+{
+"id": "short",
+"word": "short",
+"marathi": "बुटका",
+"emoji": "🐕",
+"category": "opposites",
+"syllables": [
+"short"
+],
+"sentence": "The puppy is short.",
+"marathiSentence": "पिल्लू बुटके आहे."
+},
+{
+"id": "fast",
+"word": "fast",
+"marathi": "वेगवान",
+"emoji": "🐇",
+"category": "opposites",
+"syllables": [
+"fast"
+],
+"sentence": "The rabbit is fast.",
+"marathiSentence": "ससा वेगवान आहे."
+},
+{
+"id": "slow",
+"word": "slow",
+"marathi": "हळू",
+"emoji": "🐢",
+"category": "opposites",
+"syllables": [
+"slow"
+],
+"sentence": "The tortoise is slow.",
+"marathiSentence": "कासव हळू आहे."
+},
+{
+"id": "up",
+"word": "up",
+"marathi": "वर",
+"emoji": "⬆️",
+"category": "opposites",
+"syllables": [
+"up"
+],
+"sentence": "The kite goes up.",
+"marathiSentence": "पतंग वर जातो."
+},
+{
+"id": "down",
+"word": "down",
+"marathi": "खाली",
+"emoji": "⬇️",
+"category": "opposites",
+"syllables": [
+"down"
+],
+"sentence": "The ball falls down.",
+"marathiSentence": "चेंडू खाली पडतो."
+},
+{
+"id": "in",
+"word": "in",
+"marathi": "आत",
+"emoji": "📥",
+"category": "opposites",
+"syllables": [
+"in"
+],
+"sentence": "The cat is in the box.",
+"marathiSentence": "मांजर खोक्यात आहे."
+},
+{
+"id": "out",
+"word": "out",
+"marathi": "बाहेर",
+"emoji": "📤",
+"category": "opposites",
+"syllables": [
+"out"
+],
+"sentence": "The dog is out of the house.",
+"marathiSentence": "कुत्रा घराबाहेर आहे."
+},
+{
+"id": "day",
+"word": "day",
+"marathi": "दिवस",
+"emoji": "🌞",
+"category": "opposites",
+"syllables": [
+"day"
+],
+"sentence": "We play in the day.",
+"marathiSentence": "आम्ही दिवसा खेळतो."
+},
+{
+"id": "night",
+"word": "night",
+"marathi": "रात्र",
+"emoji": "🌃",
+"category": "opposites",
+"syllables": [
+"night"
+],
+"sentence": "We sleep at night.",
+"marathiSentence": "आम्ही रात्री झोपतो."
+},
+{
+"id": "old",
+"word": "old",
+"marathi": "जुना",
+"emoji": "📜",
+"category": "opposites",
+"syllables": [
+"old"
+],
+"sentence": "This book is old.",
+"marathiSentence": "हे पुस्तक जुने आहे."
+},
+{
+"id": "new",
+"word": "new",
+"marathi": "नवीन",
+"emoji": "✨",
+"category": "opposites",
+"syllables": [
+"new"
+],
+"sentence": "I have a new bag.",
+"marathiSentence": "माझ्याकडे नवीन दप्तर आहे."
+},
+{
+"id": "clean",
+"word": "clean",
+"marathi": "स्वच्छ",
+"emoji": "🧼",
+"category": "opposites",
+"syllables": [
+"clean"
+],
+"sentence": "My room is clean.",
+"marathiSentence": "माझी खोली स्वच्छ आहे."
+},
+{
+"id": "dirty",
+"word": "dirty",
+"marathi": "घाणेरडा",
+"emoji": "💩",
+"category": "opposites",
+"syllables": [
+"dirt",
+"y"
+],
+"sentence": "My shoes are dirty.",
+"marathiSentence": "माझे बूट घाणेरडे आहेत."
+},
+{
+"id": "full",
+"word": "full",
+"marathi": "भरलेला",
+"emoji": "🥛",
+"category": "opposites",
+"syllables": [
+"full"
+],
+"sentence": "The glass is full.",
+"marathiSentence": "पेला भरलेला आहे."
+},
+{
+"id": "empty",
+"word": "empty",
+"marathi": "रिकामा",
+"emoji": "🫙",
+"category": "opposites",
+"syllables": [
+"emp",
+"ty"
+],
+"sentence": "The box is empty.",
+"marathiSentence": "डबा रिकामा आहे."
+},
+{
+"id": "heavy",
+"word": "heavy",
+"marathi": "जड",
+"emoji": "🏋️",
+"category": "opposites",
+"syllables": [
+"heav",
+"y"
+],
+"sentence": "The bag is heavy.",
+"marathiSentence": "दप्तर जड आहे."
+},
+{
+"id": "light_weight",
+"word": "light",
+"marathi": "हलका",
+"emoji": "🪶",
+"category": "opposites",
+"syllables": [
+"light"
+],
+"sentence": "A feather is light.",
+"marathiSentence": "पीस हलके असते."
+},
+{
+"id": "long",
+"word": "long",
+"marathi": "लांब",
+"emoji": "🐍",
+"category": "opposites",
+"syllables": [
+"long"
+],
+"sentence": "The snake is long.",
+"marathiSentence": "साप लांब आहे."
+},
+{
+"id": "wet",
+"word": "wet",
+"marathi": "ओला",
+"emoji": "💦",
+"category": "opposites",
+"syllables": [
+"wet"
+],
+"sentence": "My shirt is wet.",
+"marathiSentence": "माझा शर्ट ओला आहे."
+},
+{
+"id": "dry",
+"word": "dry",
+"marathi": "कोरडा",
+"emoji": "🏜️",
+"category": "opposites",
+"syllables": [
+"dry"
+],
+"sentence": "The towel is dry.",
+"marathiSentence": "टॉवेल कोरडा आहे."
+},
+{
+"id": "soft",
+"word": "soft",
+"marathi": "मऊ",
+"emoji": "🧸",
+"category": "opposites",
+"syllables": [
+"soft"
+],
+"sentence": "The teddy is soft.",
+"marathiSentence": "टेडी मऊ आहे."
+},
+{
+"id": "hard",
+"word": "hard",
+"marathi": "कठीण",
+"emoji": "🪨",
+"category": "opposites",
+"syllables": [
+"hard"
+],
+"sentence": "The stone is hard.",
+"marathiSentence": "दगड कठीण आहे."
+},
+{
+"id": "near",
+"word": "near",
+"marathi": "जवळ",
+"emoji": "📍",
+"category": "opposites",
+"syllables": [
+"near"
+],
+"sentence": "The school is near my house.",
+"marathiSentence": "शाळा माझ्या घराजवळ आहे."
+},
+{
+"id": "far",
+"word": "far",
+"marathi": "दूर",
+"emoji": "🔭",
+"category": "opposites",
+"syllables": [
+"far"
+],
+"sentence": "The moon is far away.",
+"marathiSentence": "चंद्र खूप दूर आहे."
+},
+{
+"id": "thick",
+"word": "thick",
+"marathi": "जाड",
+"emoji": "📚",
+"category": "opposites",
+"syllables": [
+"thick"
+],
+"sentence": "This book is thick.",
+"marathiSentence": "हे पुस्तक जाड आहे."
+},
+{
+"id": "thin",
+"word": "thin",
+"marathi": "पातळ",
+"emoji": "📄",
+"category": "opposites",
+"syllables": [
+"thin"
+],
+"sentence": "The paper is thin.",
+"marathiSentence": "कागद पातळ आहे."
+},
+{
+"id": "sweet",
+"word": "sweet",
+"marathi": "गोड",
+"emoji": "🍬",
+"category": "opposites",
+"syllables": [
+"sweet"
+],
+"sentence": "Sugar is sweet.",
+"marathiSentence": "साखर गोड असते."
+},
+{
+"id": "sour",
+"word": "sour",
+"marathi": "आंबट",
+"emoji": "🍋",
+"category": "opposites",
+"syllables": [
+"sour"
+],
+"sentence": "Lemon is sour.",
+"marathiSentence": "लिंबू आंबट असते."
+},
+{
+"id": "good",
+"word": "good",
+"marathi": "चांगला",
+"emoji": "👍",
+"category": "opposites",
+"syllables": [
+"good"
+],
+"sentence": "He is a good boy.",
+"marathiSentence": "तो चांगला मुलगा आहे."
+},
+{
+"id": "bad",
+"word": "bad",
+"marathi": "वाईट",
+"emoji": "👎",
+"category": "opposites",
+"syllables": [
+"bad"
+],
+"sentence": "Lying is bad.",
+"marathiSentence": "खोटे बोलणे वाईट आहे."
+},
+{
+"id": "rich",
+"word": "rich",
+"marathi": "श्रीमंत",
+"emoji": "💰",
+"category": "opposites",
+"syllables": [
+"rich"
+],
+"sentence": "The king is rich.",
+"marathiSentence": "राजा श्रीमंत आहे."
+},
+{
+"id": "poor",
+"word": "poor",
+"marathi": "गरीब",
+"emoji": "🪙",
+"category": "opposites",
+"syllables": [
+"poor"
+],
+"sentence": "We help poor people.",
+"marathiSentence": "आम्ही गरीब लोकांना मदत करतो."
+},
+{
+"id": "early",
+"word": "early",
+"marathi": "लवकर",
+"emoji": "🌅",
+"category": "opposites",
+"syllables": [
+"ear",
+"ly"
+],
+"sentence": "I wake up early.",
+"marathiSentence": "मी लवकर उठतो."
+},
+{
+"id": "late",
+"word": "late",
+"marathi": "उशिरा",
+"emoji": "🌙",
+"category": "opposites",
+"syllables": [
+"late"
+],
+"sentence": "Do not be late for school.",
+"marathiSentence": "शाळेत उशिरा जाऊ नकोस."
+},
+{
+"id": "young",
+"word": "young",
+"marathi": "तरुण",
+"emoji": "🧒",
+"category": "opposites",
+"syllables": [
+"young"
+],
+"sentence": "The puppy is young.",
+"marathiSentence": "पिल्लू लहान आहे."
+},
+{
+"id": "hello",
+"word": "hello",
+"marathi": "नमस्कार",
+"emoji": "👋",
+"category": "everyday",
+"syllables": [
+"hel",
+"lo"
+],
+"sentence": "Hello, how are you?",
+"marathiSentence": "नमस्कार, तू कसा आहेस?"
+},
+{
+"id": "goodbye",
+"word": "goodbye",
+"marathi": "निरोप",
+"emoji": "👋",
+"category": "everyday",
+"syllables": [
+"good",
+"bye"
+],
+"sentence": "Say goodbye to your friends.",
+"marathiSentence": "मित्रांचा निरोप घे."
+},
+{
+"id": "please",
+"word": "please",
+"marathi": "कृपया",
+"emoji": "🙏",
+"category": "everyday",
+"syllables": [
+"please"
+],
+"sentence": "Please give me water.",
+"marathiSentence": "कृपया मला पाणी द्या."
+},
+{
+"id": "thank_you",
+"word": "thank you",
+"marathi": "धन्यवाद",
+"emoji": "🙏",
+"category": "everyday",
+"syllables": [
+"thank you"
+],
+"sentence": "Thank you for the gift.",
+"marathiSentence": "भेटवस्तूबद्दल धन्यवाद."
+},
+{
+"id": "sorry",
+"word": "sorry",
+"marathi": "माफ करा",
+"emoji": "🙇",
+"category": "everyday",
+"syllables": [
+"sor",
+"ry"
+],
+"sentence": "I am sorry.",
+"marathiSentence": "मला माफ करा."
+},
+{
+"id": "yes",
+"word": "yes",
+"marathi": "हो",
+"emoji": "✅",
+"category": "everyday",
+"syllables": [
+"yes"
+],
+"sentence": "Yes, I can do it.",
+"marathiSentence": "हो, मी ते करू शकतो."
+},
+{
+"id": "no",
+"word": "no",
+"marathi": "नाही",
+"emoji": "❌",
+"category": "everyday",
+"syllables": [
+"no"
+],
+"sentence": "No, thank you.",
+"marathiSentence": "नाही, धन्यवाद."
+},
+{
+"id": "good_morning",
+"word": "good morning",
+"marathi": "सुप्रभात",
+"emoji": "🌅",
+"category": "everyday",
+"syllables": [
+"good morn",
+"ing"
+],
+"sentence": "Good morning, teacher!",
+"marathiSentence": "सुप्रभात, शिक्षक!"
+},
+{
+"id": "good_night",
+"word": "good night",
+"marathi": "शुभ रात्री",
+"emoji": "🌙",
+"category": "everyday",
+"syllables": [
+"good night"
+],
+"sentence": "Good night, mother!",
+"marathiSentence": "शुभ रात्री, आई!"
+},
+{
+"id": "welcome",
+"word": "welcome",
+"marathi": "स्वागत",
+"emoji": "🤗",
+"category": "everyday",
+"syllables": [
+"wel",
+"come"
+],
+"sentence": "Welcome to our home.",
+"marathiSentence": "आमच्या घरी तुमचे स्वागत आहे."
+},
+{
+"id": "name",
+"word": "name",
+"marathi": "नाव",
+"emoji": "🏷️",
+"category": "everyday",
+"syllables": [
+"name"
+],
+"sentence": "My name is Ayan.",
+"marathiSentence": "माझे नाव अयान आहे."
+},
+{
+"id": "today",
+"word": "today",
+"marathi": "आज",
+"emoji": "📅",
+"category": "everyday",
+"syllables": [
+"to",
+"day"
+],
+"sentence": "Today is Monday.",
+"marathiSentence": "आज सोमवार आहे."
+},
+{
+"id": "tomorrow",
+"word": "tomorrow",
+"marathi": "उद्या",
+"emoji": "📆",
+"category": "everyday",
+"syllables": [
+"to",
+"mor",
+"row"
+],
+"sentence": "Tomorrow is a holiday.",
+"marathiSentence": "उद्या सुट्टी आहे."
+},
+{
+"id": "yesterday",
+"word": "yesterday",
+"marathi": "काल",
+"emoji": "🗓️",
+"category": "everyday",
+"syllables": [
+"yes",
+"ter",
+"day"
+],
+"sentence": "Yesterday it rained.",
+"marathiSentence": "काल पाऊस पडला."
+},
+{
+"id": "morning",
+"word": "morning",
+"marathi": "सकाळ",
+"emoji": "🌄",
+"category": "everyday",
+"syllables": [
+"morn",
+"ing"
+],
+"sentence": "I wake up in the morning.",
+"marathiSentence": "मी सकाळी उठतो."
+},
+{
+"id": "evening",
+"word": "evening",
+"marathi": "संध्याकाळ",
+"emoji": "🌇",
+"category": "everyday",
+"syllables": [
+"eve",
+"ning"
+],
+"sentence": "We play in the evening.",
+"marathiSentence": "आम्ही संध्याकाळी खेळतो."
+},
+{
+"id": "week",
+"word": "week",
+"marathi": "आठवडा",
+"emoji": "📅",
+"category": "everyday",
+"syllables": [
+"week"
+],
+"sentence": "A week has seven days.",
+"marathiSentence": "आठवड्यात सात दिवस असतात."
+},
+{
+"id": "birthday",
+"word": "birthday",
+"marathi": "वाढदिवस",
+"emoji": "🎂",
+"category": "everyday",
+"syllables": [
+"birth",
+"day"
+],
+"sentence": "Today is my birthday.",
+"marathiSentence": "आज माझा वाढदिवस आहे."
+},
+{
+"id": "festival",
+"word": "festival",
+"marathi": "सण",
+"emoji": "🪔",
+"category": "everyday",
+"syllables": [
+"fes",
+"ti",
+"val"
+],
+"sentence": "Diwali is a festival of lights.",
+"marathiSentence": "दिवाळी हा दिव्यांचा सण आहे."
+},
+{
+"id": "gift",
+"word": "gift",
+"marathi": "भेटवस्तू",
+"emoji": "🎁",
+"category": "everyday",
+"syllables": [
+"gift"
+],
+"sentence": "I got a gift.",
+"marathiSentence": "मला एक भेटवस्तू मिळाली."
+},
+{
+"id": "toy",
+"word": "toy",
+"marathi": "खेळणे",
+"emoji": "🧸",
+"category": "everyday",
+"syllables": [
+"toy"
+],
+"sentence": "This is my toy.",
+"marathiSentence": "हे माझे खेळणे आहे."
+},
+{
+"id": "ball",
+"word": "ball",
+"marathi": "चेंडू",
+"emoji": "⚽",
+"category": "everyday",
+"syllables": [
+"ball"
+],
+"sentence": "Throw the ball.",
+"marathiSentence": "चेंडू फेक."
+},
+{
+"id": "kite",
+"word": "kite",
+"marathi": "पतंग",
+"emoji": "🪁",
+"category": "everyday",
+"syllables": [
+"kite"
+],
+"sentence": "We fly kites on Sankranti.",
+"marathiSentence": "संक्रांतीला आम्ही पतंग उडवतो."
+},
+{
+"id": "market",
+"word": "market",
+"marathi": "बाजार",
+"emoji": "🏪",
+"category": "everyday",
+"syllables": [
+"mar",
+"ket"
+],
+"sentence": "We buy vegetables at the market.",
+"marathiSentence": "आम्ही बाजारात भाज्या घेतो."
+},
+{
+"id": "hospital",
+"word": "hospital",
+"marathi": "रुग्णालय",
+"emoji": "🏥",
+"category": "everyday",
+"syllables": [
+"hos",
+"pi",
+"tal"
+],
+"sentence": "The doctor works in a hospital.",
+"marathiSentence": "डॉक्टर रुग्णालयात काम करतात."
+},
+{
+"id": "doctor",
+"word": "doctor",
+"marathi": "डॉक्टर",
+"emoji": "🧑‍⚕️",
+"category": "everyday",
+"syllables": [
+"doc",
+"tor"
+],
+"sentence": "The doctor helps sick people.",
+"marathiSentence": "डॉक्टर आजारी लोकांना मदत करतात."
+},
+{
+"id": "farmer",
+"word": "farmer",
+"marathi": "शेतकरी",
+"emoji": "🧑‍🌾",
+"category": "everyday",
+"syllables": [
+"farm",
+"er"
+],
+"sentence": "The farmer grows rice.",
+"marathiSentence": "शेतकरी भात पिकवतो."
+},
+{
+"id": "police",
+"word": "police",
+"marathi": "पोलीस",
+"emoji": "👮",
+"category": "everyday",
+"syllables": [
+"po",
+"lice"
+],
+"sentence": "The police keep us safe.",
+"marathiSentence": "पोलीस आपले रक्षण करतात."
+},
+{
+"id": "temple",
+"word": "temple",
+"marathi": "मंदिर",
+"emoji": "🛕",
+"category": "everyday",
+"syllables": [
+"tem",
+"ple"
+],
+"sentence": "We visit the temple.",
+"marathiSentence": "आम्ही मंदिरात जातो."
+},
+{
+"id": "park",
+"word": "park",
+"marathi": "उद्यान",
+"emoji": "🏞️",
+"category": "everyday",
+"syllables": [
+"park"
+],
+"sentence": "Children play in the park.",
+"marathiSentence": "मुले उद्यानात खेळतात."
+},
+{
+"id": "money",
+"word": "money",
+"marathi": "पैसे",
+"emoji": "💵",
+"category": "everyday",
+"syllables": [
+"mon",
+"ey"
+],
+"sentence": "Keep your money safe.",
+"marathiSentence": "तुझे पैसे सुरक्षित ठेव."
+},
+{
+"id": "time",
+"word": "time",
+"marathi": "वेळ",
+"emoji": "⏰",
+"category": "everyday",
+"syllables": [
+"time"
+],
+"sentence": "What time is it?",
+"marathiSentence": "किती वाजले?"
+},
+{
+"id": "monday",
+"word": "Monday",
+"marathi": "सोमवार",
+"emoji": "📅",
+"category": "everyday",
+"syllables": [
+"Mon",
+"day"
+],
+"sentence": "School starts on Monday.",
+"marathiSentence": "शाळा सोमवारी सुरू होते."
+},
+{
+"id": "sunday",
+"word": "Sunday",
+"marathi": "रविवार",
+"emoji": "📅",
+"category": "everyday",
+"syllables": [
+"Sun",
+"day"
+],
+"sentence": "Sunday is a holiday.",
+"marathiSentence": "रविवारी सुट्टी असते."
+},
+{
+"id": "bee",
+"word": "bee",
+"marathi": "मधमाशी",
+"emoji": "🐝",
+"category": "animals",
+"syllables": [
+"bee"
+],
+"sentence": "The bee makes honey.",
+"marathiSentence": "मधमाशी मध बनवते."
+},
+{
+"id": "spider",
+"word": "spider",
+"marathi": "कोळी",
+"emoji": "🕷️",
+"category": "animals",
+"syllables": [
+"spi",
+"der"
+],
+"sentence": "The spider makes a web.",
+"marathiSentence": "कोळी जाळे विणतो."
+},
+{
+"id": "snail",
+"word": "snail",
+"marathi": "गोगलगाय",
+"emoji": "🐌",
+"category": "animals",
+"syllables": [
+"snail"
+],
+"sentence": "The snail is very slow.",
+"marathiSentence": "गोगलगाय खूप हळू चालते."
+},
+{
+"id": "whale",
+"word": "whale",
+"marathi": "देवमासा",
+"emoji": "🐋",
+"category": "animals",
+"syllables": [
+"whale"
+],
+"sentence": "The whale lives in the sea.",
+"marathiSentence": "देवमासा समुद्रात राहतो."
+},
+{
+"id": "dolphin",
+"word": "dolphin",
+"marathi": "डॉल्फिन",
+"emoji": "🐬",
+"category": "animals",
+"syllables": [
+"dol",
+"phin"
+],
+"sentence": "The dolphin is smart.",
+"marathiSentence": "डॉल्फिन हुशार असतो."
+},
+{
+"id": "ox",
+"word": "ox",
+"marathi": "बैल",
+"emoji": "🐂",
+"category": "animals",
+"syllables": [
+"ox"
+],
+"sentence": "The ox helps the farmer.",
+"marathiSentence": "बैल शेतकऱ्याला मदत करतो."
+},
+{
+"id": "puppy",
+"word": "puppy",
+"marathi": "पिल्लू",
+"emoji": "🐶",
+"category": "animals",
+"syllables": [
+"pup",
+"py"
+],
+"sentence": "The puppy is playful.",
+"marathiSentence": "पिल्लू खेळकर आहे."
+},
+{
+"id": "kitten",
+"word": "kitten",
+"marathi": "मांजरीचे पिल्लू",
+"emoji": "🐱",
+"category": "animals",
+"syllables": [
+"kit",
+"ten"
+],
+"sentence": "The kitten is sleeping.",
+"marathiSentence": "मांजरीचे पिल्लू झोपले आहे."
+},
+{
+"id": "lizard",
+"word": "lizard",
+"marathi": "पाल",
+"emoji": "🦎",
+"category": "animals",
+"syllables": [
+"liz",
+"ard"
+],
+"sentence": "A lizard is on the wall.",
+"marathiSentence": "भिंतीवर पाल आहे."
+},
+{
+"id": "mosquito",
+"word": "mosquito",
+"marathi": "डास",
+"emoji": "🦟",
+"category": "animals",
+"syllables": [
+"mos",
+"qui",
+"to"
+],
+"sentence": "A mosquito bites.",
+"marathiSentence": "डास चावतो."
+},
+{
+"id": "crab",
+"word": "crab",
+"marathi": "खेकडा",
+"emoji": "🦀",
+"category": "animals",
+"syllables": [
+"crab"
+],
+"sentence": "The crab walks sideways.",
+"marathiSentence": "खेकडा तिरका चालतो."
+},
+{
+"id": "kangaroo",
+"word": "kangaroo",
+"marathi": "कांगारू",
+"emoji": "🦘",
+"category": "animals",
+"syllables": [
+"kan",
+"ga",
+"roo"
+],
+"sentence": "The kangaroo jumps high.",
+"marathiSentence": "कांगारू उंच उडी मारतो."
+},
+{
+"id": "panda",
+"word": "panda",
+"marathi": "पांडा",
+"emoji": "🐼",
+"category": "animals",
+"syllables": [
+"pan",
+"da"
+],
+"sentence": "The panda eats bamboo.",
+"marathiSentence": "पांडा बांबू खातो."
+},
+{
+"id": "map",
+"word": "map",
+"marathi": "नकाशा",
+"emoji": "🗺️",
+"category": "school",
+"syllables": [
+"map"
+],
+"sentence": "Look at the map of India.",
+"marathiSentence": "भारताचा नकाशा बघ."
+},
+{
+"id": "computer",
+"word": "computer",
+"marathi": "संगणक",
+"emoji": "💻",
+"category": "school",
+"syllables": [
+"com",
+"pu",
+"ter"
+],
+"sentence": "We learn on the computer.",
+"marathiSentence": "आम्ही संगणकावर शिकतो."
+},
+{
+"id": "picture",
+"word": "picture",
+"marathi": "चित्र",
+"emoji": "🖼️",
+"category": "school",
+"syllables": [
+"pic",
+"ture"
+],
+"sentence": "Draw a picture.",
+"marathiSentence": "एक चित्र काढ."
+},
+{
+"id": "word",
+"word": "word",
+"marathi": "शब्द",
+"emoji": "🔤",
+"category": "school",
+"syllables": [
+"word"
+],
+"sentence": "Read this word.",
+"marathiSentence": "हा शब्द वाच."
+},
+{
+"id": "letter",
+"word": "letter",
+"marathi": "अक्षर",
+"emoji": "🅰️",
+"category": "school",
+"syllables": [
+"let",
+"ter"
+],
+"sentence": "A is the first letter.",
+"marathiSentence": "A हे पहिले अक्षर आहे."
+},
+{
+"id": "story",
+"word": "story",
+"marathi": "गोष्ट",
+"emoji": "📖",
+"category": "school",
+"syllables": [
+"sto",
+"ry"
+],
+"sentence": "Tell me a story.",
+"marathiSentence": "मला एक गोष्ट सांग."
+},
+{
+"id": "question",
+"word": "question",
+"marathi": "प्रश्न",
+"emoji": "❓",
+"category": "school",
+"syllables": [
+"ques",
+"tion"
+],
+"sentence": "Ask a question.",
+"marathiSentence": "एक प्रश्न विचार."
+},
+{
+"id": "answer",
+"word": "answer",
+"marathi": "उत्तर",
+"emoji": "💡",
+"category": "school",
+"syllables": [
+"an",
+"swer"
+],
+"sentence": "I know the answer.",
+"marathiSentence": "मला उत्तर माहीत आहे."
+},
+{
+"id": "island",
+"word": "island",
+"marathi": "बेट",
+"emoji": "🏝️",
+"category": "nature",
+"syllables": [
+"is",
+"land"
+],
+"sentence": "An island has water all around.",
+"marathiSentence": "बेटाच्या चारही बाजूंनी पाणी असते."
+},
+{
+"id": "desert",
+"word": "desert",
+"marathi": "वाळवंट",
+"emoji": "🏜️",
+"category": "nature",
+"syllables": [
+"des",
+"ert"
+],
+"sentence": "A desert has a lot of sand.",
+"marathiSentence": "वाळवंटात खूप वाळू असते."
+},
+{
+"id": "waterfall",
+"word": "waterfall",
+"marathi": "धबधबा",
+"emoji": "💦",
+"category": "nature",
+"syllables": [
+"wa",
+"ter",
+"fall"
+],
+"sentence": "The waterfall is beautiful.",
+"marathiSentence": "धबधबा सुंदर आहे."
+},
+{
+"id": "sunflower",
+"word": "sunflower",
+"marathi": "सूर्यफूल",
+"emoji": "🌻",
+"category": "nature",
+"syllables": [
+"sun",
+"flow",
+"er"
+],
+"sentence": "The sunflower is yellow.",
+"marathiSentence": "सूर्यफूल पिवळे आहे."
+},
+{
+"id": "field",
+"word": "field",
+"marathi": "शेत",
+"emoji": "🌾",
+"category": "nature",
+"syllables": [
+"field"
+],
+"sentence": "The farmer works in the field.",
+"marathiSentence": "शेतकरी शेतात काम करतो."
+},
+{
+"id": "cave",
+"word": "cave",
+"marathi": "गुहा",
+"emoji": "🕳️",
+"category": "nature",
+"syllables": [
+"cave"
+],
+"sentence": "The bear lives in a cave.",
+"marathiSentence": "अस्वल गुहेत राहते."
+},
+{
+"id": "sofa",
+"word": "sofa",
+"marathi": "सोफा",
+"emoji": "🛋️",
+"category": "household",
+"syllables": [
+"so",
+"fa"
+],
+"sentence": "We sit on the sofa.",
+"marathiSentence": "आम्ही सोफ्यावर बसतो."
+},
+{
+"id": "roof",
+"word": "roof",
+"marathi": "छत",
+"emoji": "🏠",
+"category": "household",
+"syllables": [
+"roof"
+],
+"sentence": "The cat is on the roof.",
+"marathiSentence": "मांजर छतावर आहे."
+},
+{
+"id": "wall",
+"word": "wall",
+"marathi": "भिंत",
+"emoji": "🧱",
+"category": "household",
+"syllables": [
+"wall"
+],
+"sentence": "There is a clock on the wall.",
+"marathiSentence": "भिंतीवर घड्याळ आहे."
+},
+{
+"id": "box",
+"word": "box",
+"marathi": "खोके",
+"emoji": "📦",
+"category": "household",
+"syllables": [
+"box"
+],
+"sentence": "The toys are in the box.",
+"marathiSentence": "खेळणी खोक्यात आहेत."
+},
+{
+"id": "candle",
+"word": "candle",
+"marathi": "मेणबत्ती",
+"emoji": "🕯️",
+"category": "household",
+"syllables": [
+"can",
+"dle"
+],
+"sentence": "Light the candle.",
+"marathiSentence": "मेणबत्ती लाव."
+},
+{
+"id": "fridge",
+"word": "fridge",
+"marathi": "फ्रिज",
+"emoji": "🧊",
+"category": "household",
+"syllables": [
+"fridge"
+],
+"sentence": "Milk is in the fridge.",
+"marathiSentence": "दूध फ्रिजमध्ये आहे."
+},
+{
+"id": "pizza",
+"word": "pizza",
+"marathi": "पिझ्झा",
+"emoji": "🍕",
+"category": "food",
+"syllables": [
+"piz",
+"za"
+],
+"sentence": "We share a pizza.",
+"marathiSentence": "आम्ही पिझ्झा वाटून खातो."
+},
+{
+"id": "popcorn",
+"word": "popcorn",
+"marathi": "पॉपकॉर्न",
+"emoji": "🍿",
+"category": "food",
+"syllables": [
+"pop",
+"corn"
+],
+"sentence": "I eat popcorn at the movie.",
+"marathiSentence": "मी चित्रपट पाहताना पॉपकॉर्न खातो."
+},
+{
+"id": "chocolate",
+"word": "chocolate",
+"marathi": "चॉकलेट",
+"emoji": "🍫",
+"category": "food",
+"syllables": [
+"choc",
+"o",
+"late"
+],
+"sentence": "Chocolate is sweet.",
+"marathiSentence": "चॉकलेट गोड असते."
+},
+{
+"id": "jam",
+"word": "jam",
+"marathi": "जॅम",
+"emoji": "🍓",
+"category": "food",
+"syllables": [
+"jam"
+],
+"sentence": "I put jam on bread.",
+"marathiSentence": "मी ब्रेडवर जॅम लावतो."
+},
+{
+"id": "peanuts",
+"word": "peanuts",
+"marathi": "शेंगदाणे",
+"emoji": "🥜",
+"category": "food",
+"syllables": [
+"pea",
+"nuts"
+],
+"sentence": "Monkeys like peanuts.",
+"marathiSentence": "माकडांना शेंगदाणे आवडतात."
+}
+]
+}

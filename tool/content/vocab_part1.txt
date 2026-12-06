@@ -1,0 +1,175 @@
+# fruits|Fruits|फळे|🍎
+apple|सफरचंद|🍎|ap-ple|This is a red apple.|हे लाल सफरचंद आहे.
+banana|केळे|🍌|ba-na-na|The banana is yellow.|केळे पिवळे आहे.
+mango|आंबा|🥭|man-go|I like sweet mangoes.|मला गोड आंबे आवडतात.
+orange|संत्रे|🍊|or-ange|The orange is juicy.|संत्रे रसाळ आहे.
+grapes|द्राक्षे|🍇|grapes|Grapes are green.|द्राक्षे हिरवी आहेत.
+watermelon|कलिंगड|🍉|wa-ter-mel-on|The watermelon is big.|कलिंगड मोठे आहे.
+pineapple|अननस|🍍|pine-ap-ple|A pineapple has a crown.|अननसाला मुकुट असतो.
+strawberry|स्ट्रॉबेरी|🍓|straw-ber-ry|The strawberry is red.|स्ट्रॉबेरी लाल आहे.
+cherry|चेरी|🍒|cher-ry|The cherry is small.|चेरी लहान आहे.
+lemon|लिंबू|🍋|lem-on|The lemon is sour.|लिंबू आंबट आहे.
+coconut|नारळ|🥥|co-co-nut|A coconut is hard.|नारळ कडक असतो.
+pear|नासपती|🍐|pear|The pear is green.|नासपती हिरवी आहे.
+peach|पीच|🍑|peach|The peach is soft.|पीच मऊ आहे.
+kiwi|किवी|🥝|ki-wi|A kiwi is brown outside.|किवी बाहेरून तपकिरी असते.
+guava|पेरू|🍈|gua-va|I eat a guava.|मी पेरू खातो.
+papaya|पपई|🍈|pa-pa-ya|Papaya is good for health.|पपई आरोग्यासाठी चांगली आहे.
+pomegranate|डाळिंब|🍎|pom-e-gran-ate|A pomegranate has many seeds.|डाळिंबात खूप दाणे असतात.
+fig|अंजीर||fig|The fig is sweet.|अंजीर गोड आहे.
+chikoo|चिकू||chi-koo|Chikoo is brown.|चिकू तपकिरी आहे.
+jackfruit|फणस|🍈|jack-fruit|A jackfruit is very big.|फणस खूप मोठा असतो.
+custard apple|सीताफळ|🍏|cus-tard ap-ple|A custard apple is sweet.|सीताफळ गोड असते.
+blueberry|ब्लूबेरी|🫐|blue-ber-ry|Blueberries are tiny.|ब्लूबेरी खूप लहान असतात.
+melon|खरबूज|🍈|mel-on|The melon is round.|खरबूज गोल आहे.
+dates|खजूर|🌴|dates|Dates are sweet.|खजूर गोड असतात.
+# vegetables|Vegetables|भाज्या|🥕
+potato|बटाटा|🥔|po-ta-to|I like potato.|मला बटाटा आवडतो.
+tomato|टोमॅटो|🍅|to-ma-to|The tomato is red.|टोमॅटो लाल आहे.
+onion|कांदा|🧅|on-ion|Cutting an onion makes eyes water.|कांदा कापताना डोळ्यांत पाणी येते.
+carrot|गाजर|🥕|car-rot|The carrot is orange.|गाजर केशरी आहे.
+cabbage|कोबी|🥬|cab-bage|The cabbage is green.|कोबी हिरवा आहे.
+cauliflower|फुलकोबी|🥦|cau-li-flow-er|The cauliflower is white.|फुलकोबी पांढरा आहे.
+brinjal|वांगे|🍆|brin-jal|Brinjal is purple.|वांगे जांभळे आहे.
+peas|मटार|🫛|peas|Peas are small and green.|मटार लहान आणि हिरवे असतात.
+cucumber|काकडी|🥒|cu-cum-ber|The cucumber is cool.|काकडी थंड आहे.
+pumpkin|भोपळा|🎃|pump-kin|The pumpkin is round.|भोपळा गोल आहे.
+spinach|पालक|🥬|spin-ach|Spinach makes us strong.|पालक आपल्याला मजबूत बनवतो.
+garlic|लसूण|🧄|gar-lic|Garlic smells strong.|लसणाचा वास तीव्र असतो.
+ginger|आले|🫚|gin-ger|Mother puts ginger in tea.|आई चहात आले घालते.
+corn|मका|🌽|corn|Corn is yellow.|मका पिवळा आहे.
+chilli|मिरची|🌶️|chil-li|The chilli is hot.|मिरची तिखट आहे.
+capsicum|ढोबळी मिरची|🫑|cap-si-cum|The capsicum is green.|ढोबळी मिरची हिरवी आहे.
+beans|घेवडा|🫛|beans|We eat beans for lunch.|आम्ही जेवणात घेवडा खातो.
+radish|मुळा|🥕|rad-ish|The radish is white.|मुळा पांढरा आहे.
+beetroot|बीट|🫜|beet-root|Beetroot is dark red.|बीट गडद लाल असते.
+lady finger|भेंडी|🫛|la-dy fin-ger|I like lady finger.|मला भेंडी आवडते.
+mushroom|अळंबी|🍄|mush-room|A mushroom looks like an umbrella.|अळंबी छत्रीसारखी दिसते.
+sweet potato|रताळे|🍠|sweet po-ta-to|Sweet potato is sweet.|रताळे गोड असते.
+coriander|कोथिंबीर|🌿|co-ri-an-der|Coriander leaves are green.|कोथिंबिरीची पाने हिरवी असतात.
+broccoli|ब्रोकोली|🥦|broc-co-li|Broccoli looks like a small tree.|ब्रोकोली लहान झाडासारखी दिसते.
+lettuce|लेट्यूस|🥬|let-tuce|Lettuce is used in salad.|लेट्यूस सॅलडमध्ये वापरतात.
+# animals|Animals|प्राणी|🐘
+dog|कुत्रा|🐕|dog|The dog barks.|कुत्रा भुंकतो.
+cat|मांजर|🐈|cat|The cat drinks milk.|मांजर दूध पिते.
+cow|गाय|🐄|cow|The cow gives milk.|गाय दूध देते.
+buffalo|म्हैस|🐃|buf-fa-lo|The buffalo is black.|म्हैस काळी आहे.
+goat|बकरी|🐐|goat|The goat eats grass.|बकरी गवत खाते.
+sheep|मेंढी|🐑|sheep|The sheep has soft wool.|मेंढीला मऊ लोकर असते.
+horse|घोडा|🐎|horse|The horse runs fast.|घोडा वेगाने धावतो.
+donkey|गाढव|🫏|don-key|The donkey carries a load.|गाढव ओझे वाहते.
+elephant|हत्ती|🐘|el-e-phant|The elephant is big.|हत्ती मोठा आहे.
+lion|सिंह|🦁|li-on|The lion roars.|सिंह गर्जना करतो.
+tiger|वाघ|🐅|ti-ger|The tiger has stripes.|वाघाच्या अंगावर पट्टे असतात.
+monkey|माकड|🐒|mon-key|The monkey climbs the tree.|माकड झाडावर चढते.
+bear|अस्वल|🐻|bear|The bear is strong.|अस्वल ताकदवान आहे.
+deer|हरीण|🦌|deer|The deer runs in the forest.|हरीण जंगलात धावते.
+fox|कोल्हा|🦊|fox|The fox is clever.|कोल्हा हुशार आहे.
+wolf|लांडगा|🐺|wolf|The wolf howls at night.|लांडगा रात्री ओरडतो.
+rabbit|ससा|🐇|rab-bit|The rabbit has long ears.|सशाला लांब कान असतात.
+mouse|उंदीर|🐁|mouse|The mouse is tiny.|उंदीर खूप लहान आहे.
+squirrel|खार|🐿️|squir-rel|The squirrel eats nuts.|खार दाणे खाते.
+camel|उंट|🐫|cam-el|The camel lives in the desert.|उंट वाळवंटात राहतो.
+giraffe|जिराफ|🦒|gi-raffe|The giraffe has a long neck.|जिराफची मान लांब असते.
+zebra|झेब्रा|🦓|ze-bra|The zebra has black and white stripes.|झेब्र्याच्या अंगावर काळे-पांढरे पट्टे असतात.
+frog|बेडूक|🐸|frog|The frog jumps.|बेडूक उडी मारतो.
+snake|साप|🐍|snake|The snake has no legs.|सापाला पाय नसतात.
+tortoise|कासव|🐢|tor-toise|The tortoise walks slowly.|कासव हळू चालते.
+fish|मासा|🐟|fish|The fish swims in water.|मासा पाण्यात पोहतो.
+ant|मुंगी|🐜|ant|The ant works hard.|मुंगी खूप मेहनत करते.
+butterfly|फुलपाखरू|🦋|but-ter-fly|The butterfly is colourful.|फुलपाखरू रंगीबेरंगी आहे.
+pig|डुक्कर|🐖|pig|The pig likes mud.|डुकराला चिखल आवडतो.
+crocodile|मगर|🐊|croc-o-dile|The crocodile has sharp teeth.|मगरीचे दात धारदार असतात.
+# birds|Birds|पक्षी|🦜
+crow|कावळा|🐦‍⬛|crow|The crow is black.|कावळा काळा आहे.
+sparrow|चिमणी|🐦|spar-row|The sparrow is small.|चिमणी लहान आहे.
+parrot|पोपट|🦜|par-rot|The parrot is green.|पोपट हिरवा आहे.
+peacock|मोर|🦚|pea-cock|The peacock dances in the rain.|मोर पावसात नाचतो.
+pigeon|कबूतर|🕊️|pi-geon|The pigeon sits on the roof.|कबूतर छतावर बसते.
+owl|घुबड|🦉|owl|The owl wakes up at night.|घुबड रात्री जागे असते.
+eagle|गरुड|🦅|ea-gle|The eagle flies high.|गरुड उंच उडतो.
+hen|कोंबडी|🐔|hen|The hen lays eggs.|कोंबडी अंडी घालते.
+duck|बदक|🦆|duck|The duck swims in the pond.|बदक तलावात पोहते.
+swan|हंस|🦢|swan|The swan is white.|हंस पांढरा आहे.
+cuckoo|कोकिळा|🐦|cuck-oo|The cuckoo sings sweetly.|कोकिळा गोड गाते.
+kingfisher|खंड्या|🐦|king-fish-er|The kingfisher catches fish.|खंड्या मासे पकडतो.
+woodpecker|सुतारपक्षी|🐦|wood-peck-er|The woodpecker taps the tree.|सुतारपक्षी झाडावर टकटक करतो.
+flamingo|रोहित पक्षी|🦩|fla-min-go|The flamingo is pink.|रोहित पक्षी गुलाबी असतो.
+ostrich|शहामृग|🐦|os-trich|The ostrich cannot fly.|शहामृग उडू शकत नाही.
+penguin|पेंग्विन|🐧|pen-guin|The penguin lives in the cold.|पेंग्विन थंड प्रदेशात राहतो.
+vulture|गिधाड|🦅|vul-ture|The vulture has big wings.|गिधाडाचे पंख मोठे असतात.
+rooster|कोंबडा|🐓|roos-ter|The rooster wakes us up.|कोंबडा आपल्याला उठवतो.
+nest|घरटे|🪺|nest|The bird lives in a nest.|पक्षी घरट्यात राहतो.
+feather|पीस|🪶|feath-er|The feather is light.|पीस हलके असते.
+wing|पंख|🪽|wing|A bird has two wings.|पक्ष्याला दोन पंख असतात.
+beak|चोच|🐤|beak|The bird has a sharp beak.|पक्ष्याची चोच धारदार असते.
+egg|अंडे|🥚|egg|The egg is white.|अंडे पांढरे आहे.
+# colours|Colours|रंग|🎨
+red|लाल|🟥|red|The rose is red.|गुलाब लाल आहे.
+blue|निळा|🟦|blue|The sky is blue.|आकाश निळे आहे.
+green|हिरवा|🟩|green|The leaf is green.|पान हिरवे आहे.
+yellow|पिवळा|🟨|yel-low|The sun is yellow.|सूर्य पिवळा आहे.
+orange colour|केशरी|🟧|or-ange|My kite is orange.|माझा पतंग केशरी आहे.
+purple|जांभळा|🟪|pur-ple|The grapes are purple.|द्राक्षे जांभळी आहेत.
+pink|गुलाबी|🌸|pink|Her dress is pink.|तिचा ड्रेस गुलाबी आहे.
+black|काळा|⬛|black|The crow is black.|कावळा काळा आहे.
+white|पांढरा|⬜|white|Milk is white.|दूध पांढरे आहे.
+brown|तपकिरी|🟫|brown|The tree trunk is brown.|झाडाचे खोड तपकिरी आहे.
+grey|राखाडी|🩶|grey|The elephant is grey.|हत्ती राखाडी आहे.
+golden|सोनेरी|⭐|gold-en|The star is golden.|तारा सोनेरी आहे.
+silver|चंदेरी|🥈|sil-ver|The spoon is silver.|चमचा चंदेरी आहे.
+rainbow|इंद्रधनुष्य|🌈|rain-bow|A rainbow has seven colours.|इंद्रधनुष्यात सात रंग असतात.
+colourful|रंगीबेरंगी|🎨|col-our-ful|The kite is colourful.|पतंग रंगीबेरंगी आहे.
+dark|गडद|🌑|dark|The night is dark.|रात्र अंधारी आहे.
+light colour|फिकट|🩵|light|My shirt is light blue.|माझा शर्ट फिकट निळा आहे.
+# shapes|Shapes|आकार|🔷
+circle|वर्तुळ|⚪|cir-cle|The wheel is a circle.|चाक वर्तुळाकार आहे.
+square|चौरस|🟩|square|The box is a square.|डबा चौरस आहे.
+triangle|त्रिकोण|🔺|tri-an-gle|A triangle has three sides.|त्रिकोणाला तीन बाजू असतात.
+rectangle|आयत|▭|rec-tan-gle|The door is a rectangle.|दार आयताकृती आहे.
+star shape|तारा|⭐|star|Draw a star.|एक तारा काढा.
+heart|हृदयाकृती|❤️|heart|I drew a red heart.|मी लाल हृदयाकृती काढली.
+oval|अंडाकृती|🥚|o-val|An egg is oval.|अंडे अंडाकृती असते.
+diamond|समभुज चौकोन|🔷|di-a-mond|The kite looks like a diamond.|पतंग समभुज चौकोनासारखा दिसतो.
+line|रेषा|➖|line|Draw a straight line.|एक सरळ रेषा काढा.
+cube|घन|🧊|cube|The ice is a cube.|बर्फाचा तुकडा घनाकार आहे.
+sphere|गोल|🏀|sphere|A ball is a sphere.|चेंडू गोलाकार असतो.
+cone|शंकू|🍦|cone|The ice cream is in a cone.|आईस्क्रीम शंकूमध्ये आहे.
+semicircle|अर्धवर्तुळ|🌗|sem-i-cir-cle|Half a circle is a semicircle.|वर्तुळाचा अर्धा भाग म्हणजे अर्धवर्तुळ.
+crescent|चंद्रकोर|🌙|cres-cent|The moon looks like a crescent.|चंद्र चंद्रकोरीसारखा दिसतो.
+# numbers|Numbers|संख्या|🔢
+one|एक|1️⃣|one|I have one nose.|मला एक नाक आहे.
+two|दोन|2️⃣|two|I have two eyes.|मला दोन डोळे आहेत.
+three|तीन|3️⃣|three|A triangle has three sides.|त्रिकोणाला तीन बाजू असतात.
+four|चार|4️⃣|four|A cow has four legs.|गायीला चार पाय असतात.
+five|पाच|5️⃣|five|I have five fingers on one hand.|माझ्या एका हाताला पाच बोटे आहेत.
+six|सहा|6️⃣|six|An ant has six legs.|मुंगीला सहा पाय असतात.
+seven|सात|7️⃣|sev-en|A week has seven days.|आठवड्यात सात दिवस असतात.
+eight|आठ|8️⃣|eight|I am eight years old.|मी आठ वर्षांचा आहे.
+nine|नऊ|9️⃣|nine|There are nine balls.|नऊ चेंडू आहेत.
+ten|दहा|🔟|ten|I have ten toes.|मला पायाची दहा बोटे आहेत.
+eleven|अकरा|🔢|e-lev-en|A cricket team has eleven players.|क्रिकेट संघात अकरा खेळाडू असतात.
+twelve|बारा|🕛|twelve|A year has twelve months.|वर्षात बारा महिने असतात.
+twenty|वीस|🔢|twen-ty|I can count to twenty.|मी वीसपर्यंत मोजू शकतो.
+fifty|पन्नास|🔢|fif-ty|There are fifty mangoes.|पन्नास आंबे आहेत.
+hundred|शंभर|💯|hun-dred|I got one hundred stars.|मला शंभर तारे मिळाले.
+first|पहिला|🥇|first|I came first in the race.|मी शर्यतीत पहिला आलो.
+second|दुसरा|🥈|sec-ond|Monday is the second day.|सोमवार हा दुसरा दिवस आहे.
+zero|शून्य|0️⃣|ze-ro|Zero means nothing.|शून्य म्हणजे काहीच नाही.
+# family|Family members|कुटुंबातील सदस्य|👨‍👩‍👧
+mother|आई|👩|moth-er|My mother cooks food.|माझी आई स्वयंपाक करते.
+father|वडील|👨|fa-ther|My father goes to the office.|माझे वडील ऑफिसला जातात.
+brother|भाऊ|👦|broth-er|My brother plays cricket.|माझा भाऊ क्रिकेट खेळतो.
+sister|बहीण|👧|sis-ter|My sister sings songs.|माझी बहीण गाणी गाते.
+grandfather|आजोबा|👴|grand-fa-ther|My grandfather reads the newspaper.|माझे आजोबा वर्तमानपत्र वाचतात.
+grandmother|आजी|👵|grand-moth-er|My grandmother tells stories.|माझी आजी गोष्टी सांगते.
+uncle|काका|🧔|un-cle|My uncle lives in Mumbai.|माझे काका मुंबईत राहतात.
+aunt|काकू|👩|aunt|My aunt makes laddoos.|माझी काकू लाडू बनवते.
+baby|बाळ|👶|ba-by|The baby is sleeping.|बाळ झोपले आहे.
+son|मुलगा|👦|son|He is a son.|तो मुलगा आहे.
+daughter|मुलगी|👧|daugh-ter|She is a daughter.|ती मुलगी आहे.
+cousin|चुलत भावंड|🧒|cous-in|My cousin visits us.|माझे चुलत भावंड आम्हाला भेटायला येते.
+family|कुटुंब|👨‍👩‍👧|fam-i-ly|I love my family.|माझे माझ्या कुटुंबावर प्रेम आहे.
+parents|आई-वडील|👫|par-ents|My parents help me.|माझे आई-वडील मला मदत करतात.
+friend|मित्र|🧑‍🤝‍🧑|friend|Rohan is my friend.|रोहन माझा मित्र आहे.
+mama|मामा|🧔|ma-ma|My mama gave me a gift.|माझ्या मामाने मला भेट दिली.

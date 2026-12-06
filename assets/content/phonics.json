@@ -1,0 +1,1457 @@
+[
+{
+"level": 1,
+"title": "Alphabet sounds",
+"marathiTitle": "अक्षरांचे उच्चार",
+"intro": "Every letter has a name and a sound. The letter name of B is 'bee'. The letter sound of B is /b/, like in ball.",
+"marathiIntro": "प्रत्येक अक्षराला एक नाव आणि एक उच्चार (ध्वनी) असतो. B चे नाव 'बी' आहे, पण त्याचा ध्वनी /ब/ आहे, जसा ball मध्ये.",
+"sounds": [
+{
+"id": "l_a",
+"grapheme": "a",
+"ipa": "æ",
+"keyword": "apple",
+"emoji": "🍎",
+"marathiHint": ""
+},
+{
+"id": "l_b",
+"grapheme": "b",
+"ipa": "b",
+"keyword": "ball",
+"emoji": "⚽",
+"marathiHint": ""
+},
+{
+"id": "l_c",
+"grapheme": "c",
+"ipa": "k",
+"keyword": "cat",
+"emoji": "🐈",
+"marathiHint": ""
+},
+{
+"id": "l_d",
+"grapheme": "d",
+"ipa": "d",
+"keyword": "dog",
+"emoji": "🐕",
+"marathiHint": ""
+},
+{
+"id": "l_e",
+"grapheme": "e",
+"ipa": "ɛ",
+"keyword": "egg",
+"emoji": "🥚",
+"marathiHint": ""
+},
+{
+"id": "l_f",
+"grapheme": "f",
+"ipa": "f",
+"keyword": "fish",
+"emoji": "🐟",
+"marathiHint": ""
+},
+{
+"id": "l_g",
+"grapheme": "g",
+"ipa": "g",
+"keyword": "goat",
+"emoji": "🐐",
+"marathiHint": ""
+},
+{
+"id": "l_h",
+"grapheme": "h",
+"ipa": "h",
+"keyword": "hat",
+"emoji": "👒",
+"marathiHint": ""
+},
+{
+"id": "l_i",
+"grapheme": "i",
+"ipa": "ɪ",
+"keyword": "insect",
+"emoji": "🐞",
+"marathiHint": ""
+},
+{
+"id": "l_j",
+"grapheme": "j",
+"ipa": "dʒ",
+"keyword": "jam",
+"emoji": "🍓",
+"marathiHint": ""
+},
+{
+"id": "l_k",
+"grapheme": "k",
+"ipa": "k",
+"keyword": "kite",
+"emoji": "🪁",
+"marathiHint": ""
+},
+{
+"id": "l_l",
+"grapheme": "l",
+"ipa": "l",
+"keyword": "lion",
+"emoji": "🦁",
+"marathiHint": ""
+},
+{
+"id": "l_m",
+"grapheme": "m",
+"ipa": "m",
+"keyword": "moon",
+"emoji": "🌙",
+"marathiHint": ""
+},
+{
+"id": "l_n",
+"grapheme": "n",
+"ipa": "n",
+"keyword": "nest",
+"emoji": "🪺",
+"marathiHint": ""
+},
+{
+"id": "l_o",
+"grapheme": "o",
+"ipa": "ɒ",
+"keyword": "octopus",
+"emoji": "🐙",
+"marathiHint": ""
+},
+{
+"id": "l_p",
+"grapheme": "p",
+"ipa": "p",
+"keyword": "pen",
+"emoji": "🖊️",
+"marathiHint": ""
+},
+{
+"id": "l_q",
+"grapheme": "q",
+"ipa": "kw",
+"keyword": "queen",
+"emoji": "👸",
+"marathiHint": ""
+},
+{
+"id": "l_r",
+"grapheme": "r",
+"ipa": "r",
+"keyword": "rabbit",
+"emoji": "🐇",
+"marathiHint": ""
+},
+{
+"id": "l_s",
+"grapheme": "s",
+"ipa": "s",
+"keyword": "sun",
+"emoji": "☀️",
+"marathiHint": ""
+},
+{
+"id": "l_t",
+"grapheme": "t",
+"ipa": "t",
+"keyword": "tiger",
+"emoji": "🐅",
+"marathiHint": ""
+},
+{
+"id": "l_u",
+"grapheme": "u",
+"ipa": "ʌ",
+"keyword": "umbrella",
+"emoji": "☂️",
+"marathiHint": ""
+},
+{
+"id": "l_v",
+"grapheme": "v",
+"ipa": "v",
+"keyword": "van",
+"emoji": "🚐",
+"marathiHint": ""
+},
+{
+"id": "l_w",
+"grapheme": "w",
+"ipa": "w",
+"keyword": "watch",
+"emoji": "⌚",
+"marathiHint": ""
+},
+{
+"id": "l_x",
+"grapheme": "x",
+"ipa": "ks",
+"keyword": "box",
+"emoji": "📦",
+"marathiHint": ""
+},
+{
+"id": "l_y",
+"grapheme": "y",
+"ipa": "j",
+"keyword": "yak",
+"emoji": "🐂",
+"marathiHint": ""
+},
+{
+"id": "l_z",
+"grapheme": "z",
+"ipa": "z",
+"keyword": "zebra",
+"emoji": "🦓",
+"marathiHint": ""
+}
+],
+"words": [
+{
+"word": "apple",
+"emoji": "🍎",
+"segments": [
+"apple"
+]
+},
+{
+"word": "ball",
+"emoji": "⚽",
+"segments": [
+"ball"
+]
+},
+{
+"word": "cat",
+"emoji": "🐈",
+"segments": [
+"cat"
+]
+},
+{
+"word": "dog",
+"emoji": "🐕",
+"segments": [
+"dog"
+]
+},
+{
+"word": "egg",
+"emoji": "🥚",
+"segments": [
+"egg"
+]
+},
+{
+"word": "fish",
+"emoji": "🐟",
+"segments": [
+"fish"
+]
+},
+{
+"word": "goat",
+"emoji": "🐐",
+"segments": [
+"goat"
+]
+},
+{
+"word": "hat",
+"emoji": "👒",
+"segments": [
+"hat"
+]
+},
+{
+"word": "insect",
+"emoji": "🐞",
+"segments": [
+"insect"
+]
+},
+{
+"word": "jam",
+"emoji": "🍓",
+"segments": [
+"jam"
+]
+},
+{
+"word": "kite",
+"emoji": "🪁",
+"segments": [
+"kite"
+]
+},
+{
+"word": "lion",
+"emoji": "🦁",
+"segments": [
+"lion"
+]
+},
+{
+"word": "moon",
+"emoji": "🌙",
+"segments": [
+"moon"
+]
+},
+{
+"word": "nest",
+"emoji": "🪺",
+"segments": [
+"nest"
+]
+},
+{
+"word": "octopus",
+"emoji": "🐙",
+"segments": [
+"octopus"
+]
+},
+{
+"word": "pen",
+"emoji": "🖊️",
+"segments": [
+"pen"
+]
+},
+{
+"word": "queen",
+"emoji": "👸",
+"segments": [
+"queen"
+]
+},
+{
+"word": "rabbit",
+"emoji": "🐇",
+"segments": [
+"rabbit"
+]
+},
+{
+"word": "sun",
+"emoji": "☀️",
+"segments": [
+"sun"
+]
+},
+{
+"word": "tiger",
+"emoji": "🐅",
+"segments": [
+"tiger"
+]
+},
+{
+"word": "umbrella",
+"emoji": "☂️",
+"segments": [
+"umbrella"
+]
+},
+{
+"word": "van",
+"emoji": "🚐",
+"segments": [
+"van"
+]
+},
+{
+"word": "watch",
+"emoji": "⌚",
+"segments": [
+"watch"
+]
+},
+{
+"word": "box",
+"emoji": "📦",
+"segments": [
+"box"
+]
+},
+{
+"word": "yak",
+"emoji": "🐂",
+"segments": [
+"yak"
+]
+},
+{
+"word": "zebra",
+"emoji": "🦓",
+"segments": [
+"zebra"
+]
+}
+]
+},
+{
+"level": 2,
+"title": "Short vowel sounds",
+"marathiTitle": "ऱ्हस्व स्वर",
+"intro": "The five vowels are a, e, i, o, u. Each has a short sound.",
+"marathiIntro": "a, e, i, o, u हे पाच स्वर आहेत. प्रत्येकाचा एक छोटा (ऱ्हस्व) उच्चार असतो.",
+"sounds": [
+{
+"id": "v_a",
+"grapheme": "a",
+"ipa": "æ",
+"keyword": "cat",
+"emoji": "🐈",
+"marathiHint": "ॲ"
+},
+{
+"id": "v_e",
+"grapheme": "e",
+"ipa": "ɛ",
+"keyword": "bed",
+"emoji": "🛏️",
+"marathiHint": "ए"
+},
+{
+"id": "v_i",
+"grapheme": "i",
+"ipa": "ɪ",
+"keyword": "sit",
+"emoji": "🪑",
+"marathiHint": "इ"
+},
+{
+"id": "v_o",
+"grapheme": "o",
+"ipa": "ɒ",
+"keyword": "hot",
+"emoji": "🔥",
+"marathiHint": "ऑ"
+},
+{
+"id": "v_u",
+"grapheme": "u",
+"ipa": "ʌ",
+"keyword": "sun",
+"emoji": "☀️",
+"marathiHint": "अ"
+}
+],
+"words": [
+{
+"word": "cat",
+"emoji": "🐈",
+"segments": [
+"c",
+"a",
+"t"
+]
+},
+{
+"word": "bed",
+"emoji": "🛏️",
+"segments": [
+"b",
+"e",
+"d"
+]
+},
+{
+"word": "sit",
+"emoji": "🪑",
+"segments": [
+"s",
+"i",
+"t"
+]
+},
+{
+"word": "hot",
+"emoji": "🔥",
+"segments": [
+"h",
+"o",
+"t"
+]
+},
+{
+"word": "sun",
+"emoji": "☀️",
+"segments": [
+"s",
+"u",
+"n"
+]
+},
+{
+"word": "map",
+"emoji": "🗺️",
+"segments": [
+"m",
+"a",
+"p"
+]
+},
+{
+"word": "leg",
+"emoji": "🦵",
+"segments": [
+"l",
+"e",
+"g"
+]
+},
+{
+"word": "pig",
+"emoji": "🐖",
+"segments": [
+"p",
+"i",
+"g"
+]
+},
+{
+"word": "pot",
+"emoji": "🍲",
+"segments": [
+"p",
+"o",
+"t"
+]
+},
+{
+"word": "bus",
+"emoji": "🚌",
+"segments": [
+"b",
+"u",
+"s"
+]
+}
+]
+},
+{
+"level": 3,
+"title": "CVC words",
+"marathiTitle": "तीन ध्वनींचे शब्द",
+"intro": "CVC words have a consonant, a vowel and a consonant. Say each sound, then blend them: c - a - t, cat!",
+"marathiIntro": "CVC शब्दांमध्ये व्यंजन, स्वर आणि व्यंजन असे तीन ध्वनी असतात. प्रत्येक ध्वनी म्हणा आणि जोडा: c - a - t, cat!",
+"sounds": [],
+"families": [
+[
+"cat",
+"bat",
+"mat",
+"hat"
+],
+[
+"pen",
+"hen",
+"ten"
+],
+[
+"pin",
+"fin",
+"win"
+],
+[
+"dog",
+"log",
+"fog"
+],
+[
+"sun",
+"fun",
+"run"
+]
+],
+"words": [
+{
+"word": "cat",
+"emoji": "🐈",
+"segments": [
+"c",
+"a",
+"t"
+]
+},
+{
+"word": "bat",
+"emoji": "🦇",
+"segments": [
+"b",
+"a",
+"t"
+]
+},
+{
+"word": "mat",
+"emoji": "🧘",
+"segments": [
+"m",
+"a",
+"t"
+]
+},
+{
+"word": "hat",
+"emoji": "👒",
+"segments": [
+"h",
+"a",
+"t"
+]
+},
+{
+"word": "pen",
+"emoji": "🖊️",
+"segments": [
+"p",
+"e",
+"n"
+]
+},
+{
+"word": "hen",
+"emoji": "🐔",
+"segments": [
+"h",
+"e",
+"n"
+]
+},
+{
+"word": "ten",
+"emoji": "🔟",
+"segments": [
+"t",
+"e",
+"n"
+]
+},
+{
+"word": "pin",
+"emoji": "📌",
+"segments": [
+"p",
+"i",
+"n"
+]
+},
+{
+"word": "fin",
+"emoji": "🦈",
+"segments": [
+"f",
+"i",
+"n"
+]
+},
+{
+"word": "win",
+"emoji": "🏆",
+"segments": [
+"w",
+"i",
+"n"
+]
+},
+{
+"word": "dog",
+"emoji": "🐕",
+"segments": [
+"d",
+"o",
+"g"
+]
+},
+{
+"word": "log",
+"emoji": "🪵",
+"segments": [
+"l",
+"o",
+"g"
+]
+},
+{
+"word": "fog",
+"emoji": "🌫️",
+"segments": [
+"f",
+"o",
+"g"
+]
+},
+{
+"word": "sun",
+"emoji": "☀️",
+"segments": [
+"s",
+"u",
+"n"
+]
+},
+{
+"word": "fun",
+"emoji": "🎉",
+"segments": [
+"f",
+"u",
+"n"
+]
+},
+{
+"word": "run",
+"emoji": "🏃",
+"segments": [
+"r",
+"u",
+"n"
+]
+}
+]
+},
+{
+"level": 4,
+"title": "Consonant blends",
+"marathiTitle": "जोडव्यंजने",
+"intro": "In a blend, two consonants come together and we hear both sounds: b + l = bl, as in blue.",
+"marathiIntro": "जोडव्यंजनात दोन व्यंजने एकत्र येतात आणि दोन्हींचे ध्वनी ऐकू येतात: b + l = bl, जसे blue.",
+"sounds": [
+{
+"id": "b_bl",
+"grapheme": "bl",
+"ipa": "bl",
+"keyword": "blue",
+"emoji": "🔵",
+"marathiHint": ""
+},
+{
+"id": "b_cl",
+"grapheme": "cl",
+"ipa": "cl",
+"keyword": "clock",
+"emoji": "🕰️",
+"marathiHint": ""
+},
+{
+"id": "b_fl",
+"grapheme": "fl",
+"ipa": "fl",
+"keyword": "flag",
+"emoji": "🚩",
+"marathiHint": ""
+},
+{
+"id": "b_pl",
+"grapheme": "pl",
+"ipa": "pl",
+"keyword": "plane",
+"emoji": "✈️",
+"marathiHint": ""
+},
+{
+"id": "b_sl",
+"grapheme": "sl",
+"ipa": "sl",
+"keyword": "slide",
+"emoji": "🛝",
+"marathiHint": ""
+},
+{
+"id": "b_br",
+"grapheme": "br",
+"ipa": "br",
+"keyword": "bread",
+"emoji": "🍞",
+"marathiHint": ""
+},
+{
+"id": "b_cr",
+"grapheme": "cr",
+"ipa": "cr",
+"keyword": "crab",
+"emoji": "🦀",
+"marathiHint": ""
+},
+{
+"id": "b_dr",
+"grapheme": "dr",
+"ipa": "dr",
+"keyword": "drum",
+"emoji": "🥁",
+"marathiHint": ""
+},
+{
+"id": "b_fr",
+"grapheme": "fr",
+"ipa": "fr",
+"keyword": "frog",
+"emoji": "🐸",
+"marathiHint": ""
+},
+{
+"id": "b_gr",
+"grapheme": "gr",
+"ipa": "gr",
+"keyword": "grapes",
+"emoji": "🍇",
+"marathiHint": ""
+},
+{
+"id": "b_tr",
+"grapheme": "tr",
+"ipa": "tr",
+"keyword": "tree",
+"emoji": "🌳",
+"marathiHint": ""
+},
+{
+"id": "b_st",
+"grapheme": "st",
+"ipa": "st",
+"keyword": "star",
+"emoji": "⭐",
+"marathiHint": ""
+},
+{
+"id": "b_sp",
+"grapheme": "sp",
+"ipa": "sp",
+"keyword": "spoon",
+"emoji": "🥄",
+"marathiHint": ""
+},
+{
+"id": "b_sk",
+"grapheme": "sk",
+"ipa": "sk",
+"keyword": "skate",
+"emoji": "⛸️",
+"marathiHint": ""
+},
+{
+"id": "b_sm",
+"grapheme": "sm",
+"ipa": "sm",
+"keyword": "smile",
+"emoji": "😃",
+"marathiHint": ""
+},
+{
+"id": "b_sn",
+"grapheme": "sn",
+"ipa": "sn",
+"keyword": "snake",
+"emoji": "🐍",
+"marathiHint": ""
+}
+],
+"words": [
+{
+"word": "blue",
+"emoji": "🔵",
+"segments": [
+"b",
+"l",
+"ue"
+]
+},
+{
+"word": "clap",
+"emoji": "👏",
+"segments": [
+"c",
+"l",
+"a",
+"p"
+]
+},
+{
+"word": "flag",
+"emoji": "🚩",
+"segments": [
+"f",
+"l",
+"a",
+"g"
+]
+},
+{
+"word": "plum",
+"emoji": "🫐",
+"segments": [
+"p",
+"l",
+"u",
+"m"
+]
+},
+{
+"word": "slip",
+"emoji": "🩴",
+"segments": [
+"s",
+"l",
+"i",
+"p"
+]
+},
+{
+"word": "crab",
+"emoji": "🦀",
+"segments": [
+"c",
+"r",
+"a",
+"b"
+]
+},
+{
+"word": "drum",
+"emoji": "🥁",
+"segments": [
+"d",
+"r",
+"u",
+"m"
+]
+},
+{
+"word": "frog",
+"emoji": "🐸",
+"segments": [
+"f",
+"r",
+"o",
+"g"
+]
+},
+{
+"word": "grin",
+"emoji": "😁",
+"segments": [
+"g",
+"r",
+"i",
+"n"
+]
+},
+{
+"word": "trip",
+"emoji": "🧳",
+"segments": [
+"t",
+"r",
+"i",
+"p"
+]
+},
+{
+"word": "stop",
+"emoji": "🛑",
+"segments": [
+"s",
+"t",
+"o",
+"p"
+]
+},
+{
+"word": "spot",
+"emoji": "🔴",
+"segments": [
+"s",
+"p",
+"o",
+"t"
+]
+},
+{
+"word": "skip",
+"emoji": "🦘",
+"segments": [
+"s",
+"k",
+"i",
+"p"
+]
+},
+{
+"word": "snap",
+"emoji": "🫰",
+"segments": [
+"s",
+"n",
+"a",
+"p"
+]
+}
+]
+},
+{
+"level": 5,
+"title": "Digraphs",
+"marathiTitle": "दोन अक्षरे, एक ध्वनी",
+"intro": "A digraph is two letters that make one new sound: s + h = sh, as in ship.",
+"marathiIntro": "दोन अक्षरे मिळून एकच नवीन ध्वनी तयार होतो: s + h = sh (श), जसे ship.",
+"sounds": [
+{
+"id": "d_sh",
+"grapheme": "sh",
+"ipa": "ʃ",
+"keyword": "ship",
+"emoji": "🚢",
+"marathiHint": "श"
+},
+{
+"id": "d_ch",
+"grapheme": "ch",
+"ipa": "tʃ",
+"keyword": "chair",
+"emoji": "🪑",
+"marathiHint": "च"
+},
+{
+"id": "d_th",
+"grapheme": "th",
+"ipa": "θ",
+"keyword": "thumb",
+"emoji": "👍",
+"marathiHint": "थ़"
+},
+{
+"id": "d_ph",
+"grapheme": "ph",
+"ipa": "f",
+"keyword": "phone",
+"emoji": "📱",
+"marathiHint": "फ़"
+},
+{
+"id": "d_wh",
+"grapheme": "wh",
+"ipa": "w",
+"keyword": "whale",
+"emoji": "🐋",
+"marathiHint": "व"
+},
+{
+"id": "d_ck",
+"grapheme": "ck",
+"ipa": "k",
+"keyword": "duck",
+"emoji": "🦆",
+"marathiHint": "क"
+}
+],
+"words": [
+{
+"word": "ship",
+"emoji": "🚢",
+"segments": [
+"sh",
+"i",
+"p"
+]
+},
+{
+"word": "fish",
+"emoji": "🐟",
+"segments": [
+"f",
+"i",
+"sh"
+]
+},
+{
+"word": "chin",
+"emoji": "🙂",
+"segments": [
+"ch",
+"i",
+"n"
+]
+},
+{
+"word": "chip",
+"emoji": "🍟",
+"segments": [
+"ch",
+"i",
+"p"
+]
+},
+{
+"word": "thin",
+"emoji": "📄",
+"segments": [
+"th",
+"i",
+"n"
+]
+},
+{
+"word": "bath",
+"emoji": "🛁",
+"segments": [
+"b",
+"a",
+"th"
+]
+},
+{
+"word": "phone",
+"emoji": "📱",
+"segments": [
+"ph",
+"o",
+"ne"
+]
+},
+{
+"word": "whip",
+"emoji": "🪢",
+"segments": [
+"wh",
+"i",
+"p"
+]
+},
+{
+"word": "duck",
+"emoji": "🦆",
+"segments": [
+"d",
+"u",
+"ck"
+]
+},
+{
+"word": "sock",
+"emoji": "🧦",
+"segments": [
+"s",
+"o",
+"ck"
+]
+}
+]
+},
+{
+"level": 6,
+"title": "Long vowels and magic e",
+"marathiTitle": "दीर्घ स्वर आणि मॅजिक e",
+"intro": "A silent e at the end makes the vowel say its name: cap becomes cape, kit becomes kite.",
+"marathiIntro": "शब्दाच्या शेवटी न उच्चारलेला e आला की आधीचा स्वर त्याचे नाव म्हणतो: cap चे cape, kit चे kite होते.",
+"sounds": [
+{
+"id": "m_a",
+"grapheme": "a_e",
+"ipa": "eɪ",
+"keyword": "cake",
+"emoji": "🎂",
+"marathiHint": ""
+},
+{
+"id": "m_i",
+"grapheme": "i_e",
+"ipa": "aɪ",
+"keyword": "kite",
+"emoji": "🪁",
+"marathiHint": ""
+},
+{
+"id": "m_o",
+"grapheme": "o_e",
+"ipa": "oʊ",
+"keyword": "rose",
+"emoji": "🌹",
+"marathiHint": ""
+},
+{
+"id": "m_u",
+"grapheme": "u_e",
+"ipa": "juː",
+"keyword": "cube",
+"emoji": "🧊",
+"marathiHint": ""
+},
+{
+"id": "m_e",
+"grapheme": "e_e",
+"ipa": "iː",
+"keyword": "these",
+"emoji": "👉",
+"marathiHint": ""
+}
+],
+"pairs": [
+[
+"cap",
+"cape"
+],
+[
+"kit",
+"kite"
+],
+[
+"hop",
+"hope"
+],
+[
+"cub",
+"cube"
+],
+[
+"tap",
+"tape"
+],
+[
+"pin",
+"pine"
+]
+],
+"words": [
+{
+"word": "cake",
+"emoji": "🎂",
+"segments": [
+"c",
+"a_e",
+"k"
+]
+},
+{
+"word": "kite",
+"emoji": "🪁",
+"segments": [
+"k",
+"i_e",
+"t"
+]
+},
+{
+"word": "rose",
+"emoji": "🌹",
+"segments": [
+"r",
+"o_e",
+"s"
+]
+},
+{
+"word": "cube",
+"emoji": "🧊",
+"segments": [
+"c",
+"u_e",
+"b"
+]
+},
+{
+"word": "lake",
+"emoji": "🏞️",
+"segments": [
+"l",
+"a_e",
+"k"
+]
+},
+{
+"word": "bike",
+"emoji": "🚲",
+"segments": [
+"b",
+"i_e",
+"k"
+]
+},
+{
+"word": "bone",
+"emoji": "🦴",
+"segments": [
+"b",
+"o_e",
+"n"
+]
+},
+{
+"word": "tube",
+"emoji": "🧪",
+"segments": [
+"t",
+"u_e",
+"b"
+]
+}
+]
+},
+{
+"level": 7,
+"title": "Vowel teams and sight words",
+"marathiTitle": "स्वरजोड्या आणि सरावाचे शब्द",
+"intro": "When two vowels go walking, the first one often does the talking: rain, boat, seed. Sight words are words we learn to read by heart.",
+"marathiIntro": "दोन स्वर एकत्र आले की बहुधा पहिला स्वर त्याचे नाव म्हणतो: rain, boat, seed. सरावाचे (sight) शब्द आपण पाहताक्षणी ओळखायला शिकतो.",
+"sounds": [
+{
+"id": "t_ai",
+"grapheme": "ai",
+"ipa": "eɪ",
+"keyword": "rain",
+"emoji": "🌧️",
+"marathiHint": ""
+},
+{
+"id": "t_ee",
+"grapheme": "ee",
+"ipa": "iː",
+"keyword": "tree",
+"emoji": "🌳",
+"marathiHint": ""
+},
+{
+"id": "t_oa",
+"grapheme": "oa",
+"ipa": "oʊ",
+"keyword": "boat",
+"emoji": "⛵",
+"marathiHint": ""
+},
+{
+"id": "t_oo",
+"grapheme": "oo",
+"ipa": "uː",
+"keyword": "moon",
+"emoji": "🌙",
+"marathiHint": ""
+},
+{
+"id": "t_ea",
+"grapheme": "ea",
+"ipa": "iː",
+"keyword": "leaf",
+"emoji": "🍃",
+"marathiHint": ""
+}
+],
+"words": [
+{
+"word": "rain",
+"emoji": "🌧️",
+"segments": [
+"r",
+"ai",
+"n"
+]
+},
+{
+"word": "tree",
+"emoji": "🌳",
+"segments": [
+"t",
+"r",
+"ee"
+]
+},
+{
+"word": "boat",
+"emoji": "⛵",
+"segments": [
+"b",
+"oa",
+"t"
+]
+},
+{
+"word": "moon",
+"emoji": "🌙",
+"segments": [
+"m",
+"oo",
+"n"
+]
+},
+{
+"word": "leaf",
+"emoji": "🍃",
+"segments": [
+"l",
+"ea",
+"f"
+]
+},
+{
+"word": "seed",
+"emoji": "🌱",
+"segments": [
+"s",
+"ee",
+"d"
+]
+},
+{
+"word": "goat",
+"emoji": "🐐",
+"segments": [
+"g",
+"oa",
+"t"
+]
+},
+{
+"word": "food",
+"emoji": "🍛",
+"segments": [
+"f",
+"oo",
+"d"
+]
+}
+],
+"sightWords": [
+"the",
+"a",
+"is",
+"are",
+"was",
+"to",
+"said",
+"you",
+"we",
+"they",
+"he",
+"she",
+"my",
+"of",
+"have",
+"come",
+"here",
+"there",
+"what",
+"where",
+"one",
+"two",
+"look",
+"like",
+"said",
+"do",
+"go",
+"no",
+"so",
+"all"
+]
+}
+]

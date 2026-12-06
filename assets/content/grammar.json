@@ -1,0 +1,1147 @@
+[
+{
+"id": "nouns",
+"title": "Nouns",
+"marathiTitle": "नाम",
+"explanation": "A noun is the name of a person, place, animal or thing.",
+"marathiExplanation": "व्यक्ती, ठिकाण, प्राणी किंवा वस्तू यांच्या नावाला नाम असे म्हणतात.",
+"examples": [
+{
+"emoji": "👦",
+"text": "boy (person)"
+},
+{
+"emoji": "🏫",
+"text": "school (place)"
+},
+{
+"emoji": "🐕",
+"text": "dog (animal)"
+},
+{
+"emoji": "✏️",
+"text": "pencil (thing)"
+}
+],
+"exercise": [
+{
+"prompt": "Which word is a noun? ___",
+"options": [
+"run",
+"apple",
+"happy"
+],
+"answer": "apple"
+},
+{
+"prompt": "Which word is a noun? ___",
+"options": [
+"Pune",
+"jump",
+"big"
+],
+"answer": "Pune"
+},
+{
+"prompt": "Which word is a noun? ___",
+"options": [
+"teacher",
+"sing",
+"slow"
+],
+"answer": "teacher"
+},
+{
+"prompt": "Which word is a noun? ___",
+"options": [
+"soft",
+"quickly",
+"cat"
+],
+"answer": "cat"
+}
+],
+"summary": "Names of people, places, animals and things are nouns."
+},
+{
+"id": "pronouns",
+"title": "Pronouns",
+"marathiTitle": "सर्वनाम",
+"explanation": "A pronoun is a word we use in place of a noun. Examples: I, you, he, she, it, we, they.",
+"marathiExplanation": "नामाऐवजी वापरल्या जाणाऱ्या शब्दाला सर्वनाम म्हणतात. उदा. मी, तू, तो, ती, ते, आम्ही.",
+"examples": [
+{
+"emoji": "👦",
+"text": "Ravi is my friend. He is kind."
+},
+{
+"emoji": "👧",
+"text": "Meera sings. She sings well."
+},
+{
+"emoji": "🐕",
+"text": "The dog is hungry. It wants food."
+},
+{
+"emoji": "👫",
+"text": "Ravi and Meera play. They play together."
+}
+],
+"exercise": [
+{
+"prompt": "Riya is tall. ___ is my sister.",
+"options": [
+"He",
+"She",
+"It"
+],
+"answer": "She"
+},
+{
+"prompt": "Arjun likes mangoes. ___ eats them daily.",
+"options": [
+"He",
+"She",
+"They"
+],
+"answer": "He"
+},
+{
+"prompt": "The cat is black. ___ sleeps a lot.",
+"options": [
+"It",
+"He",
+"We"
+],
+"answer": "It"
+},
+{
+"prompt": "Sam and Ali are friends. ___ play cricket.",
+"options": [
+"He",
+"They",
+"It"
+],
+"answer": "They"
+}
+],
+"summary": "Pronouns take the place of nouns so we do not repeat names."
+},
+{
+"id": "verbs",
+"title": "Verbs",
+"marathiTitle": "क्रियापद",
+"explanation": "A verb is an action word. It tells us what someone does.",
+"marathiExplanation": "जो शब्द क्रिया दाखवतो त्याला क्रियापद म्हणतात. उदा. धावणे, खाणे, लिहिणे.",
+"examples": [
+{
+"emoji": "🏃",
+"text": "The boy runs."
+},
+{
+"emoji": "🍽️",
+"text": "We eat lunch."
+},
+{
+"emoji": "✍️",
+"text": "She writes a letter."
+},
+{
+"emoji": "🎤",
+"text": "They sing a song."
+}
+],
+"exercise": [
+{
+"prompt": "Which word is a verb? ___",
+"options": [
+"jump",
+"table",
+"red"
+],
+"answer": "jump"
+},
+{
+"prompt": "The bird ___ in the sky.",
+"options": [
+"flies",
+"blue",
+"nest"
+],
+"answer": "flies"
+},
+{
+"prompt": "I ___ my teeth every morning.",
+"options": [
+"brush",
+"happy",
+"bag"
+],
+"answer": "brush"
+},
+{
+"prompt": "Which word is a verb? ___",
+"options": [
+"swim",
+"pencil",
+"tall"
+],
+"answer": "swim"
+}
+],
+"summary": "Verbs are doing words."
+},
+{
+"id": "adjectives",
+"title": "Adjectives",
+"marathiTitle": "विशेषण",
+"explanation": "An adjective is a describing word. It tells us more about a noun: colour, size, shape or how it feels.",
+"marathiExplanation": "नामाबद्दल अधिक माहिती सांगणाऱ्या शब्दाला विशेषण म्हणतात. उदा. लाल, मोठा, गोड.",
+"examples": [
+{
+"emoji": "🍎",
+"text": "a red apple"
+},
+{
+"emoji": "🐘",
+"text": "a big elephant"
+},
+{
+"emoji": "🍬",
+"text": "a sweet laddoo"
+},
+{
+"emoji": "🧸",
+"text": "a soft teddy"
+}
+],
+"exercise": [
+{
+"prompt": "The ___ sun is bright.",
+"options": [
+"hot",
+"run",
+"sun"
+],
+"answer": "hot"
+},
+{
+"prompt": "Which word is an adjective? ___",
+"options": [
+"tall",
+"sit",
+"school"
+],
+"answer": "tall"
+},
+{
+"prompt": "I have a ___ ball.",
+"options": [
+"green",
+"eat",
+"quickly"
+],
+"answer": "green"
+},
+{
+"prompt": "The mouse is ___.",
+"options": [
+"small",
+"jump",
+"house"
+],
+"answer": "small"
+}
+],
+"summary": "Adjectives describe nouns."
+},
+{
+"id": "articles",
+"title": "Articles: a, an, the",
+"marathiTitle": "a, an, the चा वापर",
+"explanation": "Use 'a' before words that begin with a consonant sound. Use 'an' before words that begin with a vowel sound (a, e, i, o, u). Use 'the' for a particular thing.",
+"marathiExplanation": "मराठीत अशा शब्दांची गरज नसते. इंग्रजीत व्यंजनाच्या उच्चाराने सुरू होणाऱ्या शब्दाआधी 'a', स्वराच्या उच्चाराने (a, e, i, o, u) सुरू होणाऱ्या शब्दाआधी 'an' आणि ठराविक वस्तूसाठी 'the' वापरतात.",
+"examples": [
+{
+"emoji": "🍎",
+"text": "an apple"
+},
+{
+"emoji": "🍌",
+"text": "a banana"
+},
+{
+"emoji": "🦉",
+"text": "an owl"
+},
+{
+"emoji": "☀️",
+"text": "the sun"
+}
+],
+"exercise": [
+{
+"prompt": "This is ___ apple.",
+"options": [
+"a",
+"an",
+"the"
+],
+"answer": "an"
+},
+{
+"prompt": "I have ___ dog.",
+"options": [
+"a",
+"an",
+"the"
+],
+"answer": "a"
+},
+{
+"prompt": "___ sun is hot.",
+"options": [
+"A",
+"An",
+"The"
+],
+"answer": "The"
+},
+{
+"prompt": "She ate ___ egg.",
+"options": [
+"a",
+"an",
+"the"
+],
+"answer": "an"
+},
+{
+"prompt": "He has ___ umbrella.",
+"options": [
+"a",
+"an",
+"the"
+],
+"answer": "an"
+}
+],
+"summary": "a for consonant sounds, an for vowel sounds, the for a particular thing."
+},
+{
+"id": "plurals",
+"title": "Singular and Plural",
+"marathiTitle": "एकवचन आणि अनेकवचन",
+"explanation": "Singular means one. Plural means more than one. We usually add 's' to make a plural. Some words add 'es', like box - boxes.",
+"marathiExplanation": "एक वस्तू म्हणजे एकवचन आणि एकापेक्षा जास्त वस्तू म्हणजे अनेकवचन. इंग्रजीत साधारणपणे शब्दाला 's' जोडून अनेकवचन करतात.",
+"examples": [
+{
+"emoji": "🍎",
+"text": "one apple - two apples"
+},
+{
+"emoji": "📦",
+"text": "one box - three boxes"
+},
+{
+"emoji": "🐕",
+"text": "one dog - many dogs"
+},
+{
+"emoji": "👶",
+"text": "one baby - two babies"
+}
+],
+"exercise": [
+{
+"prompt": "One cat, two ___.",
+"options": [
+"cats",
+"cat",
+"cates"
+],
+"answer": "cats"
+},
+{
+"prompt": "One box, many ___.",
+"options": [
+"boxs",
+"boxes",
+"box"
+],
+"answer": "boxes"
+},
+{
+"prompt": "One pen, five ___.",
+"options": [
+"pen",
+"pens",
+"penes"
+],
+"answer": "pens"
+},
+{
+"prompt": "One bus, two ___.",
+"options": [
+"buses",
+"buss",
+"bus"
+],
+"answer": "buses"
+}
+],
+"summary": "Add s or es to show more than one."
+},
+{
+"id": "gender",
+"title": "Gender Words",
+"marathiTitle": "लिंग",
+"explanation": "Some words tell us if a person or animal is male or female. Example: boy - girl, king - queen.",
+"marathiExplanation": "काही शब्द पुरुष किंवा स्त्री आहे हे सांगतात. उदा. मुलगा - मुलगी, राजा - राणी.",
+"examples": [
+{
+"emoji": "👦",
+"text": "boy - girl 👧"
+},
+{
+"emoji": "🤴",
+"text": "king - queen 👸"
+},
+{
+"emoji": "👨",
+"text": "father - mother 👩"
+},
+{
+"emoji": "🐓",
+"text": "rooster - hen 🐔"
+}
+],
+"exercise": [
+{
+"prompt": "Boy is to girl as king is to ___.",
+"options": [
+"queen",
+"prince",
+"man"
+],
+"answer": "queen"
+},
+{
+"prompt": "Father is to mother as brother is to ___.",
+"options": [
+"sister",
+"uncle",
+"son"
+],
+"answer": "sister"
+},
+{
+"prompt": "The female of lion is ___.",
+"options": [
+"lioness",
+"tiger",
+"cub"
+],
+"answer": "lioness"
+},
+{
+"prompt": "Uncle is to aunt as man is to ___.",
+"options": [
+"woman",
+"boy",
+"king"
+],
+"answer": "woman"
+}
+],
+"summary": "Gender words come in pairs for male and female."
+},
+{
+"id": "opposites",
+"title": "Opposites",
+"marathiTitle": "विरुद्धार्थी शब्द",
+"explanation": "Opposites are words with completely different meanings, like big and small.",
+"marathiExplanation": "ज्या शब्दांचे अर्थ एकमेकांच्या उलट असतात त्यांना विरुद्धार्थी शब्द म्हणतात. उदा. मोठा - लहान.",
+"examples": [
+{
+"emoji": "🐘",
+"text": "big - small 🐭"
+},
+{
+"emoji": "☀️",
+"text": "day - night 🌙"
+},
+{
+"emoji": "🔥",
+"text": "hot - cold 🧊"
+},
+{
+"emoji": "🐇",
+"text": "fast - slow 🐢"
+}
+],
+"exercise": [
+{
+"prompt": "The opposite of up is ___.",
+"options": [
+"down",
+"top",
+"in"
+],
+"answer": "down"
+},
+{
+"prompt": "The opposite of happy is ___.",
+"options": [
+"sad",
+"glad",
+"good"
+],
+"answer": "sad"
+},
+{
+"prompt": "The opposite of open is ___.",
+"options": [
+"close",
+"door",
+"push"
+],
+"answer": "close"
+},
+{
+"prompt": "The opposite of tall is ___.",
+"options": [
+"short",
+"long",
+"big"
+],
+"answer": "short"
+}
+],
+"summary": "Opposites have opposite meanings."
+},
+{
+"id": "prepositions",
+"title": "Prepositions",
+"marathiTitle": "शब्दयोगी अव्यय",
+"explanation": "Prepositions tell us where something is: in, on, under, near, behind.",
+"marathiExplanation": "एखादी वस्तू कुठे आहे हे सांगणाऱ्या शब्दांना शब्दयोगी अव्यय म्हणतात. उदा. आत (in), वर (on), खाली (under).",
+"examples": [
+{
+"emoji": "📦",
+"text": "The cat is in the box."
+},
+{
+"emoji": "🛏️",
+"text": "The book is on the bed."
+},
+{
+"emoji": "🪑",
+"text": "The ball is under the chair."
+},
+{
+"emoji": "🌳",
+"text": "The dog is near the tree."
+}
+],
+"exercise": [
+{
+"prompt": "The fish is ___ the water.",
+"options": [
+"in",
+"on",
+"under"
+],
+"answer": "in"
+},
+{
+"prompt": "The cup is ___ the table.",
+"options": [
+"on",
+"in",
+"between"
+],
+"answer": "on"
+},
+{
+"prompt": "The cat is hiding ___ the bed.",
+"options": [
+"under",
+"on",
+"in"
+],
+"answer": "under"
+},
+{
+"prompt": "The school is ___ my house. I walk there.",
+"options": [
+"near",
+"under",
+"in"
+],
+"answer": "near"
+}
+],
+"summary": "Prepositions show position."
+},
+{
+"id": "is_am_are",
+"title": "Is, Am, Are",
+"marathiTitle": "is, am, are चा वापर",
+"explanation": "Use 'am' with I. Use 'is' with one person or thing (he, she, it). Use 'are' with you, we, they and many things.",
+"marathiExplanation": "'I' सोबत 'am', एका व्यक्ती किंवा वस्तूसोबत 'is' आणि 'you, we, they' किंवा अनेक वस्तूंसोबत 'are' वापरतात.",
+"examples": [
+{
+"emoji": "🙋",
+"text": "I am happy."
+},
+{
+"emoji": "👧",
+"text": "She is my sister."
+},
+{
+"emoji": "👫",
+"text": "They are friends."
+},
+{
+"emoji": "🍎",
+"text": "The apples are red."
+}
+],
+"exercise": [
+{
+"prompt": "I ___ eight years old.",
+"options": [
+"am",
+"is",
+"are"
+],
+"answer": "am"
+},
+{
+"prompt": "The dog ___ brown.",
+"options": [
+"is",
+"am",
+"are"
+],
+"answer": "is"
+},
+{
+"prompt": "We ___ in Grade 2.",
+"options": [
+"are",
+"is",
+"am"
+],
+"answer": "are"
+},
+{
+"prompt": "You ___ my best friend.",
+"options": [
+"are",
+"is",
+"am"
+],
+"answer": "are"
+}
+],
+"summary": "I am, he/she/it is, we/you/they are."
+},
+{
+"id": "has_have",
+"title": "Has and Have",
+"marathiTitle": "has आणि have",
+"explanation": "Use 'has' with he, she, it and one person. Use 'have' with I, you, we and they.",
+"marathiExplanation": "he, she, it किंवा एका व्यक्तीसोबत 'has' आणि I, you, we, they सोबत 'have' वापरतात. दोघांचा अर्थ 'कडे आहे' असा होतो.",
+"examples": [
+{
+"emoji": "👦",
+"text": "He has a bat."
+},
+{
+"emoji": "🙋",
+"text": "I have a ball."
+},
+{
+"emoji": "👧",
+"text": "She has long hair."
+},
+{
+"emoji": "👨‍👩‍👧",
+"text": "We have a car."
+}
+],
+"exercise": [
+{
+"prompt": "Riya ___ a red bag.",
+"options": [
+"has",
+"have"
+],
+"answer": "has"
+},
+{
+"prompt": "I ___ two pencils.",
+"options": [
+"have",
+"has"
+],
+"answer": "have"
+},
+{
+"prompt": "They ___ a big house.",
+"options": [
+"have",
+"has"
+],
+"answer": "have"
+},
+{
+"prompt": "The cat ___ a long tail.",
+"options": [
+"has",
+"have"
+],
+"answer": "has"
+}
+],
+"summary": "He/she/it has. I/you/we/they have."
+},
+{
+"id": "was_were",
+"title": "Was and Were",
+"marathiTitle": "was आणि were",
+"explanation": "'Was' and 'were' tell about the past. Use 'was' with I, he, she, it. Use 'were' with you, we and they.",
+"marathiExplanation": "was आणि were भूतकाळ दाखवतात. I, he, she, it सोबत 'was' आणि you, we, they सोबत 'were' वापरतात.",
+"examples": [
+{
+"emoji": "🙋",
+"text": "I was at home yesterday."
+},
+{
+"emoji": "🌧️",
+"text": "It was a rainy day."
+},
+{
+"emoji": "👫",
+"text": "They were at the park."
+},
+{
+"emoji": "🧒",
+"text": "We were happy."
+}
+],
+"exercise": [
+{
+"prompt": "Yesterday I ___ sick.",
+"options": [
+"was",
+"were"
+],
+"answer": "was"
+},
+{
+"prompt": "We ___ at the zoo last Sunday.",
+"options": [
+"were",
+"was"
+],
+"answer": "were"
+},
+{
+"prompt": "The weather ___ cold.",
+"options": [
+"was",
+"were"
+],
+"answer": "was"
+},
+{
+"prompt": "They ___ late for school.",
+"options": [
+"were",
+"was"
+],
+"answer": "were"
+}
+],
+"summary": "I/he/she/it was. You/we/they were."
+},
+{
+"id": "present_tense",
+"title": "Simple Present Tense",
+"marathiTitle": "साधा वर्तमानकाळ",
+"explanation": "We use the simple present tense for things we do every day. With he, she or it, we add 's' to the action word: He plays.",
+"marathiExplanation": "रोज घडणाऱ्या गोष्टी सांगण्यासाठी साधा वर्तमानकाळ वापरतात. he, she, it सोबत क्रियापदाला 's' लावतात. उदा. He plays.",
+"examples": [
+{
+"emoji": "🏏",
+"text": "I play cricket."
+},
+{
+"emoji": "🏏",
+"text": "He plays cricket."
+},
+{
+"emoji": "📖",
+"text": "She reads a book."
+},
+{
+"emoji": "🚌",
+"text": "We go to school."
+}
+],
+"exercise": [
+{
+"prompt": "She ___ milk every day.",
+"options": [
+"drinks",
+"drink"
+],
+"answer": "drinks"
+},
+{
+"prompt": "I ___ to school by bus.",
+"options": [
+"go",
+"goes"
+],
+"answer": "go"
+},
+{
+"prompt": "The dog ___ loudly.",
+"options": [
+"barks",
+"bark"
+],
+"answer": "barks"
+},
+{
+"prompt": "They ___ football.",
+"options": [
+"play",
+"plays"
+],
+"answer": "play"
+}
+],
+"summary": "Add s to the verb with he, she and it."
+},
+{
+"id": "past_tense",
+"title": "Basic Past Tense",
+"marathiTitle": "साधा भूतकाळ",
+"explanation": "We use the past tense for things that already happened. Many verbs add 'ed': play - played. Some change: go - went, eat - ate.",
+"marathiExplanation": "आधीच घडून गेलेल्या गोष्टी सांगण्यासाठी भूतकाळ वापरतात. बऱ्याच क्रियापदांना 'ed' लावतात. उदा. play - played. काही बदलतात: go - went.",
+"examples": [
+{
+"emoji": "⚽",
+"text": "Yesterday I played football."
+},
+{
+"emoji": "🚶",
+"text": "We walked to the park."
+},
+{
+"emoji": "🏫",
+"text": "She went to school."
+},
+{
+"emoji": "🍎",
+"text": "He ate an apple."
+}
+],
+"exercise": [
+{
+"prompt": "Yesterday I ___ with my friend.",
+"options": [
+"played",
+"play"
+],
+"answer": "played"
+},
+{
+"prompt": "Last week we ___ to the zoo.",
+"options": [
+"went",
+"go"
+],
+"answer": "went"
+},
+{
+"prompt": "She ___ a story last night.",
+"options": [
+"read",
+"reads"
+],
+"answer": "read"
+},
+{
+"prompt": "He ___ his lunch.",
+"options": [
+"ate",
+"eat"
+],
+"answer": "ate"
+}
+],
+"summary": "Past tense tells what already happened."
+},
+{
+"id": "capitals",
+"title": "Capital Letters",
+"marathiTitle": "कॅपिटल अक्षरे",
+"explanation": "Use a capital letter at the start of a sentence, for names of people and places, and for the word I.",
+"marathiExplanation": "वाक्याच्या सुरुवातीला, व्यक्ती व ठिकाणांच्या नावांसाठी आणि 'I' या शब्दासाठी कॅपिटल अक्षर वापरतात.",
+"examples": [
+{
+"emoji": "🔤",
+"text": "My name is Ayan."
+},
+{
+"emoji": "🏙️",
+"text": "I live in Pune."
+},
+{
+"emoji": "📅",
+"text": "Today is Monday."
+},
+{
+"emoji": "🙋",
+"text": "Riya and I are friends."
+}
+],
+"exercise": [
+{
+"prompt": "Which is correct? ___",
+"options": [
+"I live in Pune.",
+"i live in pune.",
+"I live in pune."
+],
+"answer": "I live in Pune."
+},
+{
+"prompt": "Which is correct? ___",
+"options": [
+"my dog is Bruno.",
+"My dog is Bruno.",
+"My dog is bruno."
+],
+"answer": "My dog is Bruno."
+},
+{
+"prompt": "Which word needs a capital letter? ___",
+"options": [
+"mumbai",
+"apple",
+"table"
+],
+"answer": "mumbai"
+},
+{
+"prompt": "Which is correct? ___",
+"options": [
+"Today is Sunday.",
+"today is sunday.",
+"today is Sunday."
+],
+"answer": "Today is Sunday."
+}
+],
+"summary": "Start sentences and names with capital letters."
+},
+{
+"id": "punctuation",
+"title": "Punctuation",
+"marathiTitle": "विरामचिन्हे",
+"explanation": "A full stop (.) ends a telling sentence. A question mark (?) ends a question. An exclamation mark (!) shows strong feeling.",
+"marathiExplanation": "विधान वाक्याच्या शेवटी पूर्णविराम (.), प्रश्नाच्या शेवटी प्रश्नचिन्ह (?) आणि तीव्र भावना दाखवण्यासाठी उद्गारचिन्ह (!) वापरतात.",
+"examples": [
+{
+"emoji": "⏺️",
+"text": "I like mangoes."
+},
+{
+"emoji": "❓",
+"text": "What is your name?"
+},
+{
+"emoji": "❗",
+"text": "Wow, a rainbow!"
+},
+{
+"emoji": "⏺️",
+"text": "The sky is blue."
+}
+],
+"exercise": [
+{
+"prompt": "What is your name___",
+"options": [
+"?",
+".",
+"!"
+],
+"answer": "?"
+},
+{
+"prompt": "I am eight years old___",
+"options": [
+".",
+"?",
+"!"
+],
+"answer": "."
+},
+{
+"prompt": "Wow, what a big cake___",
+"options": [
+"!",
+"?",
+"."
+],
+"answer": "!"
+},
+{
+"prompt": "Where do you live___",
+"options": [
+"?",
+".",
+"!"
+],
+"answer": "?"
+}
+],
+"summary": "Full stop, question mark and exclamation mark end sentences."
+},
+{
+"id": "question_words",
+"title": "Question Words",
+"marathiTitle": "प्रश्नार्थक शब्द",
+"explanation": "We use question words to ask questions: What, Where, Who, When, Why and How.",
+"marathiExplanation": "प्रश्न विचारण्यासाठी प्रश्नार्थक शब्द वापरतात: What (काय), Where (कुठे), Who (कोण), When (केव्हा), Why (का), How (कसे).",
+"examples": [
+{
+"emoji": "❓",
+"text": "What is this?"
+},
+{
+"emoji": "📍",
+"text": "Where is my bag?"
+},
+{
+"emoji": "🧑",
+"text": "Who is your teacher?"
+},
+{
+"emoji": "⏰",
+"text": "When is your birthday?"
+}
+],
+"exercise": [
+{
+"prompt": "___ is your name?",
+"options": [
+"What",
+"Where",
+"When"
+],
+"answer": "What"
+},
+{
+"prompt": "___ do you live?",
+"options": [
+"Where",
+"Who",
+"What"
+],
+"answer": "Where"
+},
+{
+"prompt": "___ is your best friend?",
+"options": [
+"Who",
+"Where",
+"When"
+],
+"answer": "Who"
+},
+{
+"prompt": "___ are you? I am fine.",
+"options": [
+"How",
+"Who",
+"Where"
+],
+"answer": "How"
+}
+],
+"summary": "Question words help us ask questions."
+},
+{
+"id": "sentences",
+"title": "Making Sentences",
+"marathiTitle": "वाक्यरचना",
+"explanation": "A sentence is a group of words that makes complete sense. It starts with a capital letter and ends with a full stop or question mark. In English, we usually say who, then the action, then the rest: I eat an apple.",
+"marathiExplanation": "पूर्ण अर्थ देणाऱ्या शब्दांच्या समूहाला वाक्य म्हणतात. इंग्रजीत क्रम असा असतो: कर्ता + क्रियापद + बाकी. उदा. I eat an apple (मी सफरचंद खातो).",
+"examples": [
+{
+"emoji": "🍎",
+"text": "I eat an apple."
+},
+{
+"emoji": "🐕",
+"text": "The dog runs fast."
+},
+{
+"emoji": "📖",
+"text": "She reads a book."
+},
+{
+"emoji": "⚽",
+"text": "We play football."
+}
+],
+"exercise": [
+{
+"prompt": "Choose the correct sentence. ___",
+"options": [
+"I like milk.",
+"Like milk I.",
+"Milk I like"
+],
+"answer": "I like milk."
+},
+{
+"prompt": "Choose the correct sentence. ___",
+"options": [
+"The cat is sleeping.",
+"Sleeping the cat is.",
+"Cat the sleeping is."
+],
+"answer": "The cat is sleeping."
+},
+{
+"prompt": "Choose the correct sentence. ___",
+"options": [
+"We go to school.",
+"School go we.",
+"Go we school to."
+],
+"answer": "We go to school."
+},
+{
+"prompt": "Choose the correct sentence. ___",
+"options": [
+"My name is Ayan.",
+"Name my is Ayan.",
+"Is Ayan my name."
+],
+"answer": "My name is Ayan."
+}
+],
+"summary": "A sentence has a doer and an action and makes complete sense."
+}
+]

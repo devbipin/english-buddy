@@ -1,0 +1,122 @@
+# clothes|Clothes|कपडे|👕
+shirt|शर्ट|👕|shirt|My shirt is white.|माझा शर्ट पांढरा आहे.
+pants|पॅन्ट|👖|pants|He wears blue pants.|तो निळी पॅन्ट घालतो.
+dress|फ्रॉक|👗|dress|She wears a pretty dress.|ती सुंदर फ्रॉक घालते.
+cap|टोपी|🧢|cap|I wear a cap in the sun.|उन्हात मी टोपी घालतो.
+shoes|बूट|👟|shoes|My shoes are black.|माझे बूट काळे आहेत.
+socks|मोजे|🧦|socks|I wear socks with shoes.|मी बुटांसोबत मोजे घालतो.
+sweater|स्वेटर|🧥|sweat-er|Wear a sweater in winter.|हिवाळ्यात स्वेटर घाल.
+saree|साडी|🥻|sa-ree|My mother wears a saree.|माझी आई साडी नेसते.
+kurta|कुर्ता|👔|kur-ta|Father wears a kurta on festivals.|सणाला वडील कुर्ता घालतात.
+raincoat|रेनकोट|🧥|rain-coat|I wear a raincoat in the rain.|पावसात मी रेनकोट घालतो.
+slippers|चपला|🩴|slip-pers|I wear slippers at home.|मी घरी चपला घालतो.
+gloves|हातमोजे|🧤|gloves|Gloves keep hands warm.|हातमोजे हात उबदार ठेवतात.
+scarf|स्कार्फ|🧣|scarf|Grandmother knits a scarf.|आजी स्कार्फ विणते.
+shorts|हाफ पॅन्ट|🩳|shorts|I wear shorts to play.|खेळायला मी हाफ पॅन्ट घालतो.
+belt|पट्टा|🪢|belt|My belt is brown.|माझा पट्टा तपकिरी आहे.
+button|बटण|🔘|but-ton|My shirt has five buttons.|माझ्या शर्टला पाच बटणे आहेत.
+pocket|खिसा|👖|pock-et|I keep a coin in my pocket.|मी खिशात नाणे ठेवतो.
+glasses|चष्मा|👓|glass-es|Grandfather wears glasses.|आजोबा चष्मा घालतात.
+watch|घड्याळ (मनगटी)|⌚|watch|My watch shows the time.|माझे घड्याळ वेळ दाखवते.
+# transport|Transport|वाहतूक|🚌
+bus|बस|🚌|bus|I go to school by bus.|मी बसने शाळेत जातो.
+car|गाडी|🚗|car|Our car is red.|आमची गाडी लाल आहे.
+bicycle|सायकल|🚲|bi-cy-cle|I ride my bicycle.|मी माझी सायकल चालवतो.
+train|आगगाडी|🚆|train|The train is long.|आगगाडी लांब असते.
+aeroplane|विमान|✈️|aer-o-plane|The aeroplane flies in the sky.|विमान आकाशात उडते.
+ship|जहाज|🚢|ship|The ship sails on the sea.|जहाज समुद्रात चालते.
+boat|होडी|⛵|boat|The boat is on the river.|होडी नदीवर आहे.
+auto rickshaw|रिक्षा|🛺|au-to rick-shaw|We go to the market in an auto rickshaw.|आम्ही रिक्षाने बाजारात जातो.
+scooter|स्कूटर|🛵|scoot-er|Father rides a scooter.|वडील स्कूटर चालवतात.
+truck|ट्रक|🚚|truck|The truck carries vegetables.|ट्रक भाज्या वाहून नेतो.
+bullock cart|बैलगाडी|🐂|bul-lock cart|The farmer has a bullock cart.|शेतकऱ्याकडे बैलगाडी आहे.
+helicopter|हेलिकॉप्टर|🚁|hel-i-cop-ter|A helicopter can fly up straight.|हेलिकॉप्टर सरळ वर उडू शकते.
+ambulance|रुग्णवाहिका|🚑|am-bu-lance|The ambulance takes people to hospital.|रुग्णवाहिका लोकांना रुग्णालयात नेते.
+fire engine|अग्निशमन गाडी|🚒|fire en-gine|The fire engine is red.|अग्निशमन गाडी लाल असते.
+motorbike|मोटरसायकल|🏍️|mo-tor-bike|Uncle rides a motorbike.|काका मोटरसायकल चालवतात.
+road|रस्ता|🛣️|road|Cross the road carefully.|रस्ता काळजीपूर्वक ओलांड.
+station|स्थानक|🚉|sta-tion|We wait at the station.|आम्ही स्थानकावर वाट पाहतो.
+traffic light|सिग्नल|🚦|traf-fic light|Stop at the red light.|लाल दिव्याला थांब.
+wheel|चाक|🛞|wheel|A bicycle has two wheels.|सायकलला दोन चाके असतात.
+rocket|अग्निबाण|🚀|rock-et|The rocket goes to space.|अग्निबाण अंतराळात जातो.
+# nature|Nature|निसर्ग|🌳
+tree|झाड|🌳|tree|The tree is tall.|झाड उंच आहे.
+flower|फूल|🌼|flow-er|The flower smells nice.|फुलाचा वास छान येतो.
+leaf|पान|🍃|leaf|The leaf is green.|पान हिरवे आहे.
+grass|गवत|🌱|grass|The cow eats grass.|गाय गवत खाते.
+sun|सूर्य|☀️|sun|The sun gives us light.|सूर्य आपल्याला प्रकाश देतो.
+moon|चंद्र|🌙|moon|The moon shines at night.|चंद्र रात्री चमकतो.
+star|तारा|⭐|star|I see a star in the sky.|मला आकाशात एक तारा दिसतो.
+sky|आकाश|🌌|sky|The sky is blue.|आकाश निळे आहे.
+river|नदी|🏞️|riv-er|The river flows.|नदी वाहते.
+mountain|पर्वत|⛰️|moun-tain|The mountain is high.|पर्वत उंच आहे.
+hill|टेकडी|⛰️|hill|We climb the hill.|आम्ही टेकडी चढतो.
+sea|समुद्र|🌊|sea|The sea is very big.|समुद्र खूप मोठा आहे.
+sand|वाळू|🏖️|sand|We play in the sand.|आम्ही वाळूत खेळतो.
+stone|दगड|🪨|stone|The stone is hard.|दगड कठीण आहे.
+forest|जंगल|🌲|for-est|Animals live in the forest.|प्राणी जंगलात राहतात.
+garden|बाग|🏡|gar-den|There are flowers in the garden.|बागेत फुले आहेत.
+rose|गुलाब|🌹|rose|The rose is red.|गुलाब लाल आहे.
+lotus|कमळ|🪷|lo-tus|The lotus grows in a pond.|कमळ तलावात उगवते.
+pond|तलाव|🦆|pond|Ducks swim in the pond.|बदके तलावात पोहतात.
+earth|पृथ्वी|🌍|earth|We live on the earth.|आपण पृथ्वीवर राहतो.
+seed|बी|🌰|seed|A plant grows from a seed.|बीपासून रोप उगवते.
+plant|रोप|🪴|plant|Water the plant every day.|रोज रोपाला पाणी घाल.
+root|मूळ|🌱|root|Roots are under the ground.|मुळे जमिनीखाली असतात.
+fire|आग|🔥|fire|Fire is hot.|आग गरम असते.
+# weather|Weather|हवामान|🌦️
+rain|पाऊस|🌧️|rain|I like the rain.|मला पाऊस आवडतो.
+cloud|ढग|☁️|cloud|The cloud is grey.|ढग राखाडी आहे.
+wind|वारा|🌬️|wind|The wind is blowing.|वारा वाहत आहे.
+storm|वादळ|⛈️|storm|Stay inside during a storm.|वादळात घरातच राहा.
+thunder|गडगडाट|🌩️|thun-der|Thunder is loud.|ढगांचा गडगडाट मोठा असतो.
+lightning|वीज|⚡|light-ning|Lightning flashes in the sky.|आकाशात वीज चमकते.
+hot|गरम|🥵|hot|Summer is hot.|उन्हाळा गरम असतो.
+cold|थंड|🥶|cold|Ice is cold.|बर्फ थंड असतो.
+sunny|ऊन असलेला|🌞|sun-ny|Today is a sunny day.|आज ऊन आहे.
+rainy|पावसाळी|🌧️|rain-y|It is a rainy day.|आज पावसाळी दिवस आहे.
+cloudy|ढगाळ|🌥️|cloud-y|The sky is cloudy.|आकाश ढगाळ आहे.
+windy|वाऱ्याचा|🍃|wind-y|It is windy today.|आज खूप वारा आहे.
+summer|उन्हाळा|🏖️|sum-mer|We eat mangoes in summer.|आम्ही उन्हाळ्यात आंबे खातो.
+winter|हिवाळा|❄️|win-ter|Winter is cold.|हिवाळा थंड असतो.
+monsoon|पावसाळा|☔|mon-soon|It rains a lot in the monsoon.|पावसाळ्यात खूप पाऊस पडतो.
+snow|बर्फ|☃️|snow|Snow is white and cold.|बर्फ पांढरा आणि थंड असतो.
+fog|धुके|🌫️|fog|There is fog in the morning.|सकाळी धुके आहे.
+weather|हवामान|🌦️|weath-er|The weather is nice today.|आज हवामान छान आहे.
+# actions|Action words|क्रियापदे|🏃
+run|धावणे|🏃|run|I run in the park.|मी बागेत धावतो.
+walk|चालणे|🚶|walk|We walk to school.|आम्ही चालत शाळेत जातो.
+jump|उडी मारणे|🦘|jump|The frog can jump.|बेडूक उडी मारू शकतो.
+eat|खाणे|🍽️|eat|I eat an apple.|मी सफरचंद खातो.
+drink|पिणे|🥤|drink|I drink water.|मी पाणी पितो.
+sleep|झोपणे|😴|sleep|I sleep at night.|मी रात्री झोपतो.
+read|वाचणे|📖|read|I read a story.|मी एक गोष्ट वाचतो.
+write|लिहिणे|✍️|write|I write my name.|मी माझे नाव लिहितो.
+sing|गाणे म्हणणे|🎤|sing|She sings a song.|ती गाणे म्हणते.
+dance|नाचणे|💃|dance|We dance at the party.|आम्ही पार्टीत नाचतो.
+play|खेळणे|⚽|play|We play football.|आम्ही फुटबॉल खेळतो.
+swim|पोहणे|🏊|swim|Fish swim in water.|मासे पाण्यात पोहतात.
+climb|चढणे|🧗|climb|The monkey climbs a tree.|माकड झाडावर चढते.
+sit|बसणे|🪑|sit|Please sit down.|कृपया खाली बसा.
+stand|उभे राहणे|🧍|stand|Stand in a line.|ओळीत उभे राहा.
+cry|रडणे|😢|cry|The baby cries.|बाळ रडते.
+laugh|हसणे|😂|laugh|We laugh at the joke.|आम्ही विनोदावर हसतो.
+cook|स्वयंपाक करणे|🧑‍🍳|cook|Father cooks on Sunday.|वडील रविवारी स्वयंपाक करतात.
+wash|धुणे|🧼|wash|Wash your hands.|हात धू.
+draw|चित्र काढणे|🖍️|draw|I draw a house.|मी घराचे चित्र काढतो.
+fly|उडणे|🪁|fly|Birds fly in the sky.|पक्षी आकाशात उडतात.
+throw|फेकणे|🤾|throw|Throw the ball to me.|चेंडू माझ्याकडे फेक.
+catch|झेलणे|🧤|catch|Catch the ball.|चेंडू झेल.
+open|उघडणे|📂|o-pen|Open your book.|तुझे पुस्तक उघड.
+close|बंद करणे|📕|close|Close the door.|दार बंद कर.
+give|देणे|🎁|give|Give me the pencil.|मला पेन्सिल दे.
+take|घेणे|🤲|take|Take an apple.|एक सफरचंद घे.
+come|येणे|👋|come|Come here.|इकडे ये.
+go|जाणे|🚶|go|Go to school.|शाळेत जा.
+help|मदत करणे|🤝|help|I help my mother.|मी आईला मदत करतो.
+listen|ऐकणे|👂|lis-ten|Listen to the teacher.|शिक्षकांचे ऐक.
+speak|बोलणे|🗣️|speak|Speak slowly.|हळू बोल.
+look|पाहणे|👀|look|Look at the picture.|चित्राकडे बघ.
+push|ढकलणे|🫸|push|Push the door.|दार ढकल.
+pull|ओढणे|🪢|pull|Pull the rope.|दोरी ओढ.
+kick|लाथ मारणे|⚽|kick|Kick the ball.|चेंडूला लाथ मार.

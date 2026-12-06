@@ -1,0 +1,108 @@
+# body|Body parts|शरीराचे अवयव|🖐️
+head|डोके|🙂|head|I wear a cap on my head.|मी डोक्यावर टोपी घालतो.
+hair|केस|💇|hair|My hair is black.|माझे केस काळे आहेत.
+eye|डोळा|👁️|eye|I see with my eyes.|मी डोळ्यांनी पाहतो.
+ear|कान|👂|ear|I hear with my ears.|मी कानांनी ऐकतो.
+nose|नाक|👃|nose|I smell with my nose.|मी नाकाने वास घेतो.
+mouth|तोंड|👄|mouth|I eat with my mouth.|मी तोंडाने खातो.
+tooth|दात|🦷|tooth|I brush my teeth.|मी दात घासतो.
+tongue|जीभ|👅|tongue|I taste with my tongue.|मी जिभेने चव घेतो.
+face|चेहरा|😊|face|Wash your face.|तुझा चेहरा धू.
+neck|मान|🦒|neck|The giraffe has a long neck.|जिराफची मान लांब असते.
+shoulder|खांदा|💪|shoul-der|I carry my bag on my shoulder.|मी खांद्यावर दप्तर घेतो.
+arm|हात (बाहू)|💪|arm|I have two arms.|मला दोन बाहू आहेत.
+hand|हात|✋|hand|Raise your hand.|तुझा हात वर कर.
+finger|बोट|☝️|fin-ger|I point with my finger.|मी बोटाने दाखवतो.
+nail|नख|💅|nail|Cut your nails.|तुझी नखे कापा.
+leg|पाय|🦵|leg|I stand on my legs.|मी पायांवर उभा राहतो.
+foot|पाऊल|🦶|foot|I kick the ball with my foot.|मी पायाने चेंडूला लाथ मारतो.
+knee|गुडघा|🦵|knee|I hurt my knee.|मला गुडघ्याला लागले.
+stomach|पोट|🫃|stom-ach|My stomach is full.|माझे पोट भरले आहे.
+back|पाठ|🧍|back|Sit with a straight back.|पाठ सरळ ठेवून बस.
+heart organ|हृदय|🫀|heart|My heart beats.|माझे हृदय धडधडते.
+lips|ओठ|👄|lips|I smile with my lips.|मी ओठांनी हसतो.
+cheek|गाल|☺️|cheek|Her cheeks are pink.|तिचे गाल गुलाबी आहेत.
+chin|हनुवटी|🙂|chin|My chin is below my mouth.|माझी हनुवटी तोंडाच्या खाली आहे.
+thumb|अंगठा|👍|thumb|Show me your thumb.|मला तुझा अंगठा दाखव.
+# school|School objects|शाळेतील वस्तू|🎒
+book|पुस्तक|📘|book|I read a book.|मी पुस्तक वाचतो.
+notebook|वही|📓|note-book|I write in my notebook.|मी वहीत लिहितो.
+pencil|पेन्सिल|✏️|pen-cil|I write with a pencil.|मी पेन्सिलने लिहितो.
+pen|पेन|🖊️|pen|My pen is blue.|माझे पेन निळे आहे.
+eraser|खोडरबर|🧽|e-ras-er|I use an eraser to rub out mistakes.|चुका पुसण्यासाठी मी खोडरबर वापरतो.
+sharpener|टोकयंत्र|✏️|sharp-en-er|I sharpen my pencil with a sharpener.|मी टोकयंत्राने पेन्सिलला टोक काढतो.
+ruler|पट्टी|📏|rul-er|I draw lines with a ruler.|मी पट्टीने रेषा काढतो.
+bag|दप्तर|🎒|bag|My school bag is heavy.|माझे दप्तर जड आहे.
+crayon|रंगीत खडू|🖍️|cray-on|I colour with crayons.|मी रंगीत खडूंनी रंग भरतो.
+chalk|खडू|🖍️|chalk|The teacher writes with chalk.|शिक्षक खडूने लिहितात.
+blackboard|फळा|🧑‍🏫|black-board|Look at the blackboard.|फळ्याकडे बघ.
+desk|बाक|🪑|desk|I sit at my desk.|मी माझ्या बाकावर बसतो.
+teacher|शिक्षक|🧑‍🏫|teach-er|My teacher is kind.|माझे शिक्षक दयाळू आहेत.
+student|विद्यार्थी|🧒|stu-dent|I am a student.|मी विद्यार्थी आहे.
+classroom|वर्ग|🏫|class-room|Our classroom is clean.|आमचा वर्ग स्वच्छ आहे.
+school|शाळा|🏫|school|I go to school.|मी शाळेत जातो.
+lunch box|डबा|🍱|lunch box|My lunch box has chapati.|माझ्या डब्यात चपाती आहे.
+water bottle|पाण्याची बाटली|🧴|wa-ter bot-tle|Fill your water bottle.|तुझी पाण्याची बाटली भर.
+scissors|कात्री|✂️|scis-sors|Use scissors carefully.|कात्री काळजीपूर्वक वापर.
+glue|गोंद|🧴|glue|Stick the paper with glue.|गोंदाने कागद चिकटव.
+paper|कागद|📄|pa-per|Fold the paper.|कागदाची घडी कर.
+library|ग्रंथालय|📚|li-brar-y|We read books in the library.|आम्ही ग्रंथालयात पुस्तके वाचतो.
+playground|मैदान|🛝|play-ground|We play on the playground.|आम्ही मैदानावर खेळतो.
+bell|घंटा|🔔|bell|The school bell rings.|शाळेची घंटा वाजते.
+uniform|गणवेश|👕|u-ni-form|I wear my school uniform.|मी शाळेचा गणवेश घालतो.
+homework|गृहपाठ|📝|home-work|I finish my homework.|मी माझा गृहपाठ पूर्ण करतो.
+# household|Household objects|घरातील वस्तू|🏠
+house|घर|🏠|house|This is my house.|हे माझे घर आहे.
+door|दार|🚪|door|Close the door.|दार बंद कर.
+window|खिडकी|🪟|win-dow|Open the window.|खिडकी उघड.
+table|टेबल|🪑|ta-ble|The book is on the table.|पुस्तक टेबलावर आहे.
+chair|खुर्ची|🪑|chair|Sit on the chair.|खुर्चीवर बस.
+bed|पलंग|🛏️|bed|I sleep on my bed.|मी माझ्या पलंगावर झोपतो.
+fan|पंखा|🪭|fan|Switch on the fan.|पंखा चालू कर.
+lamp|दिवा|🪔|lamp|Light the lamp.|दिवा लाव.
+clock|घड्याळ|🕰️|clock|The clock shows the time.|घड्याळ वेळ दाखवते.
+mirror|आरसा|🪞|mir-ror|I look in the mirror.|मी आरशात बघतो.
+cup|कप|☕|cup|Father drinks tea in a cup.|वडील कपातून चहा पितात.
+plate|ताट|🍽️|plate|Put the food on the plate.|ताटात जेवण वाढ.
+spoon|चमचा|🥄|spoon|I eat rice with a spoon.|मी चमच्याने भात खातो.
+glass|पेला|🥛|glass|Drink a glass of water.|एक पेला पाणी पी.
+bucket|बादली|🪣|buck-et|The bucket is full of water.|बादली पाण्याने भरली आहे.
+broom|झाडू|🧹|broom|Sweep the floor with a broom.|झाडूने जमीन झाड.
+key|किल्ली|🔑|key|This key opens the door.|ही किल्ली दार उघडते.
+umbrella|छत्री|☂️|um-brel-la|Take an umbrella in the rain.|पावसात छत्री घे.
+soap|साबण|🧼|soap|Wash your hands with soap.|साबणाने हात धू.
+towel|टॉवेल|🧻|tow-el|Dry your face with a towel.|टॉवेलने चेहरा पूस.
+pillow|उशी|🛌|pil-low|My pillow is soft.|माझी उशी मऊ आहे.
+television|दूरदर्शन|📺|tel-e-vi-sion|We watch television together.|आम्ही एकत्र दूरदर्शन पाहतो.
+phone|फोन|📱|phone|Mother is talking on the phone.|आई फोनवर बोलत आहे.
+kitchen|स्वयंपाकघर|🍳|kitch-en|Mother is in the kitchen.|आई स्वयंपाकघरात आहे.
+toothbrush|टूथब्रश|🪥|tooth-brush|I brush my teeth with a toothbrush.|मी टूथब्रशने दात घासतो.
+comb|कंगवा|🪮|comb|I comb my hair.|मी कंगव्याने केस विंचरतो.
+basket|टोपली|🧺|bas-ket|The basket has fruits.|टोपलीत फळे आहेत.
+pot|भांडे|🍲|pot|The dal is in the pot.|भांड्यात डाळ आहे.
+# food|Food and drinks|खाणे आणि पेये|🍛
+water|पाणी|💧|wa-ter|Drink clean water.|स्वच्छ पाणी प्या.
+milk|दूध|🥛|milk|I drink milk every day.|मी रोज दूध पितो.
+tea|चहा|🍵|tea|Grandfather likes tea.|आजोबांना चहा आवडतो.
+rice|भात|🍚|rice|We eat rice and dal.|आम्ही वरण-भात खातो.
+chapati|चपाती|🫓|cha-pa-ti|Mother makes soft chapatis.|आई मऊ चपात्या बनवते.
+bread|ब्रेड|🍞|bread|I eat bread and butter.|मी ब्रेड आणि लोणी खातो.
+butter|लोणी|🧈|but-ter|Butter is soft.|लोणी मऊ असते.
+curd|दही|🥣|curd|Curd is cool.|दही थंड असते.
+dal|वरण|🍲|dal|Dal is yellow.|वरण पिवळे असते.
+egg food|अंडे|🍳|egg|I eat a boiled egg.|मी उकडलेले अंडे खातो.
+sugar|साखर|🍬|sug-ar|Sugar is sweet.|साखर गोड असते.
+salt|मीठ|🧂|salt|Add a little salt.|थोडे मीठ घाला.
+juice|रस|🧃|juice|I like mango juice.|मला आंब्याचा रस आवडतो.
+biscuit|बिस्किट|🍪|bis-cuit|I eat a biscuit with milk.|मी दुधासोबत बिस्किट खातो.
+cake|केक|🎂|cake|We cut a cake on my birthday.|माझ्या वाढदिवशी आम्ही केक कापतो.
+ice cream|आईस्क्रीम|🍦|ice cream|Ice cream is cold.|आईस्क्रीम थंड असते.
+laddoo|लाडू|🟠|lad-doo|Grandmother makes laddoos for Diwali.|आजी दिवाळीसाठी लाडू बनवते.
+poha|पोहे|🍛|po-ha|We eat poha for breakfast.|आम्ही नाश्त्याला पोहे खातो.
+idli|इडली|🍘|id-li|Idli is soft and white.|इडली मऊ आणि पांढरी असते.
+honey|मध|🍯|hon-ey|Bees make honey.|मधमाश्या मध बनवतात.
+sandwich|सँडविच|🥪|sand-wich|I have a sandwich in my lunch box.|माझ्या डब्यात सँडविच आहे.
+soup|सूप|🥣|soup|The soup is hot.|सूप गरम आहे.
+breakfast|नाश्ता|🥞|break-fast|I eat breakfast at eight.|मी आठ वाजता नाश्ता करतो.
+lunch|दुपारचे जेवण|🍱|lunch|We eat lunch at one.|आम्ही एक वाजता दुपारचे जेवण करतो.
+dinner|रात्रीचे जेवण|🍛|din-ner|We eat dinner together.|आम्ही एकत्र रात्रीचे जेवण करतो.

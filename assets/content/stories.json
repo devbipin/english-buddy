@@ -1,0 +1,1671 @@
+[
+{
+"id": "s01",
+"level": 1,
+"topic": "Animals and nature",
+"title": "A Cat",
+"scene": "🐈🧶",
+"text": "A cat. A big cat. A cat on a mat.",
+"moral": "",
+"questions": [
+{
+"q": "Where is the cat?",
+"answers": [
+"mat",
+"on a mat",
+"on the mat"
+]
+},
+{
+"q": "Is the cat big or small?",
+"answers": [
+"big"
+]
+}
+],
+"vocabulary": [
+"cat",
+"big"
+]
+},
+{
+"id": "s02",
+"level": 1,
+"topic": "Animals and nature",
+"title": "Red Hen",
+"scene": "🐔🥚",
+"text": "A red hen. A hen and an egg. The egg is white.",
+"moral": "",
+"questions": [
+{
+"q": "What colour is the hen?",
+"answers": [
+"red"
+]
+},
+{
+"q": "What does the hen have?",
+"answers": [
+"egg",
+"an egg"
+]
+}
+],
+"vocabulary": [
+"red",
+"hen",
+"egg_food",
+"white"
+]
+},
+{
+"id": "s03",
+"level": 1,
+"topic": "My family",
+"title": "My Mom",
+"scene": "👩🏽❤️",
+"text": "My mom. My mom and me. We hug.",
+"moral": "",
+"questions": [
+{
+"q": "Who hugs?",
+"answers": [
+"mom",
+"my mom",
+"mom and me"
+]
+}
+],
+"vocabulary": []
+},
+{
+"id": "s04",
+"level": 1,
+"topic": "Animals and nature",
+"title": "Sun and Moon",
+"scene": "☀️🌙",
+"text": "The sun. The moon. Day and night.",
+"moral": "",
+"questions": [
+{
+"q": "What do we see at night?",
+"answers": [
+"moon",
+"the moon"
+]
+}
+],
+"vocabulary": [
+"sun",
+"moon",
+"day",
+"night"
+]
+},
+{
+"id": "s05",
+"level": 1,
+"topic": "My school",
+"title": "My Bag",
+"scene": "🎒✏️",
+"text": "My bag. My book. My pen. My pencil.",
+"moral": "",
+"questions": [
+{
+"q": "Name one thing in the bag.",
+"answers": [
+"book",
+"pen",
+"pencil"
+]
+}
+],
+"vocabulary": [
+"bag",
+"book",
+"pen",
+"pencil"
+]
+},
+{
+"id": "s06",
+"level": 1,
+"topic": "A day in the park",
+"title": "Ball",
+"scene": "⚽🐕",
+"text": "A ball. A red ball. A dog and a ball.",
+"moral": "",
+"questions": [
+{
+"q": "What colour is the ball?",
+"answers": [
+"red"
+]
+},
+{
+"q": "Who has the ball?",
+"answers": [
+"dog",
+"a dog"
+]
+}
+],
+"vocabulary": [
+"ball",
+"red",
+"dog"
+]
+},
+{
+"id": "s07",
+"level": 1,
+"topic": "Good habits",
+"title": "Wash, Wash",
+"scene": "🧼👐",
+"text": "Soap. Water. Wash, wash, wash. Clean hands.",
+"moral": "Clean hands keep us healthy.",
+"questions": [
+{
+"q": "What do we use to wash?",
+"answers": [
+"soap",
+"water",
+"soap and water"
+]
+}
+],
+"vocabulary": [
+"soap",
+"water",
+"wash",
+"clean",
+"hand"
+]
+},
+{
+"id": "s08",
+"level": 1,
+"topic": "Animals and nature",
+"title": "Big and Small",
+"scene": "🐘🐭",
+"text": "A big elephant. A small mouse. Big and small.",
+"moral": "",
+"questions": [
+{
+"q": "Which animal is big?",
+"answers": [
+"elephant",
+"an elephant"
+]
+},
+{
+"q": "Which animal is small?",
+"answers": [
+"mouse",
+"a mouse"
+]
+}
+],
+"vocabulary": [
+"big",
+"elephant",
+"small",
+"mouse"
+]
+},
+{
+"id": "s09",
+"level": 1,
+"topic": "A rainy day",
+"title": "Rain",
+"scene": "🌧️☂️",
+"text": "Rain, rain. A big umbrella. Wet feet!",
+"moral": "",
+"questions": [
+{
+"q": "What do we hold in the rain?",
+"answers": [
+"umbrella",
+"an umbrella"
+]
+}
+],
+"vocabulary": [
+"rain",
+"big",
+"umbrella",
+"wet"
+]
+},
+{
+"id": "s10",
+"level": 1,
+"topic": "My favourite festival",
+"title": "Lamps",
+"scene": "🪔✨",
+"text": "A lamp. Two lamps. Many lamps. Happy Diwali!",
+"moral": "",
+"questions": [
+{
+"q": "Which festival is it?",
+"answers": [
+"diwali"
+]
+}
+],
+"vocabulary": [
+"lamp",
+"two",
+"happy"
+]
+},
+{
+"id": "s11",
+"level": 2,
+"topic": "My family",
+"title": "My Family",
+"scene": "👨‍👩‍👧‍👦🏠",
+"text": "I have a small family. My father is tall. My mother is kind. My sister is little.",
+"moral": "Love your family.",
+"questions": [
+{
+"q": "Who is tall?",
+"answers": [
+"father",
+"my father"
+]
+},
+{
+"q": "Who is kind?",
+"answers": [
+"mother",
+"my mother"
+]
+}
+],
+"vocabulary": [
+"small",
+"family",
+"father",
+"tall",
+"mother",
+"kind",
+"sister"
+]
+},
+{
+"id": "s12",
+"level": 2,
+"topic": "My school",
+"title": "My School",
+"scene": "🏫🔔",
+"text": "My school is big. It has a big ground. I go to school by bus.",
+"moral": "",
+"questions": [
+{
+"q": "How do I go to school?",
+"answers": [
+"bus",
+"by bus"
+]
+},
+{
+"q": "What does the school have?",
+"answers": [
+"ground",
+"a big ground"
+]
+}
+],
+"vocabulary": [
+"school",
+"big",
+"go",
+"bus"
+]
+},
+{
+"id": "s13",
+"level": 2,
+"topic": "My best friend",
+"title": "My Friend Kabir",
+"scene": "🧒🧒🏏",
+"text": "Kabir is my best friend. He likes cricket. We play after school.",
+"moral": "Good friends play together.",
+"questions": [
+{
+"q": "Who is my best friend?",
+"answers": [
+"kabir"
+]
+},
+{
+"q": "What does Kabir like?",
+"answers": [
+"cricket"
+]
+}
+],
+"vocabulary": [
+"friend",
+"play",
+"school"
+]
+},
+{
+"id": "s14",
+"level": 2,
+"topic": "Animals and nature",
+"title": "The Parrot",
+"scene": "🦜🌳",
+"text": "The parrot is green. It has a red beak. It sits on a tree.",
+"moral": "",
+"questions": [
+{
+"q": "What colour is the parrot?",
+"answers": [
+"green"
+]
+},
+{
+"q": "Where does it sit?",
+"answers": [
+"tree",
+"on a tree"
+]
+}
+],
+"vocabulary": [
+"parrot",
+"green",
+"red",
+"beak",
+"sit",
+"tree"
+]
+},
+{
+"id": "s15",
+"level": 2,
+"topic": "A rainy day",
+"title": "Paper Boats",
+"scene": "⛵🌧️",
+"text": "It is raining. I make a paper boat. My boat sails in the water.",
+"moral": "",
+"questions": [
+{
+"q": "What do I make?",
+"answers": [
+"paper boat",
+"boat",
+"a paper boat"
+]
+},
+{
+"q": "Where does the boat sail?",
+"answers": [
+"water",
+"in the water"
+]
+}
+],
+"vocabulary": [
+"paper",
+"boat",
+"in",
+"water"
+]
+},
+{
+"id": "s16",
+"level": 2,
+"topic": "Good habits",
+"title": "Brush Your Teeth",
+"scene": "🪥🦷",
+"text": "I wake up early. I brush my teeth. My teeth are clean and white.",
+"moral": "Brush your teeth every day.",
+"questions": [
+{
+"q": "What do I brush?",
+"answers": [
+"teeth",
+"my teeth"
+]
+}
+],
+"vocabulary": [
+"up",
+"early",
+"clean",
+"white"
+]
+},
+{
+"id": "s17",
+"level": 2,
+"topic": "A visit to the zoo",
+"title": "At the Zoo",
+"scene": "🦁🐒",
+"text": "We go to the zoo. We see a lion. We see a monkey on a tree.",
+"moral": "",
+"questions": [
+{
+"q": "Where do we go?",
+"answers": [
+"zoo",
+"the zoo"
+]
+},
+{
+"q": "Which animal is on a tree?",
+"answers": [
+"monkey",
+"a monkey"
+]
+}
+],
+"vocabulary": [
+"go",
+"lion",
+"monkey",
+"tree"
+]
+},
+{
+"id": "s18",
+"level": 2,
+"topic": "A day in the park",
+"title": "The Swing",
+"scene": "🛝🧒",
+"text": "There is a swing in the park. Meera sits on the swing. She goes up and down.",
+"moral": "",
+"questions": [
+{
+"q": "Who sits on the swing?",
+"answers": [
+"meera"
+]
+},
+{
+"q": "Where is the swing?",
+"answers": [
+"park",
+"in the park"
+]
+}
+],
+"vocabulary": [
+"in",
+"park",
+"sit",
+"go",
+"up",
+"down"
+]
+},
+{
+"id": "s19",
+"level": 2,
+"topic": "Helping others",
+"title": "Helping Grandma",
+"scene": "👵🏽🧺",
+"text": "Grandma has a heavy bag. I help her. She says, \"Thank you.\"",
+"moral": "Always help elders.",
+"questions": [
+{
+"q": "Who has a heavy bag?",
+"answers": [
+"grandma",
+"grandmother"
+]
+},
+{
+"q": "What does Grandma say?",
+"answers": [
+"thank you"
+]
+}
+],
+"vocabulary": [
+"heavy",
+"bag",
+"help"
+]
+},
+{
+"id": "s20",
+"level": 2,
+"topic": "My favourite festival",
+"title": "Ganpati Festival",
+"scene": "🐘🌺",
+"text": "Ganpati comes to our home. We make a pretty decoration. We eat sweet modaks.",
+"moral": "",
+"questions": [
+{
+"q": "What do we eat?",
+"answers": [
+"modak",
+"modaks",
+"sweet modaks"
+]
+}
+],
+"vocabulary": [
+"come",
+"eat",
+"sweet"
+]
+},
+{
+"id": "s21",
+"level": 3,
+"topic": "Animals and nature",
+"title": "Riya and Bruno",
+"scene": "👧🏽🐕⚽",
+"text": "Riya has a little dog. His name is Bruno. Bruno likes to play with a red ball. Riya takes Bruno to the park every evening.",
+"moral": "Take good care of your pets.",
+"questions": [
+{
+"q": "What is the dog's name?",
+"answers": [
+"bruno"
+]
+},
+{
+"q": "What colour is the ball?",
+"answers": [
+"red"
+]
+},
+{
+"q": "Where does Riya take Bruno?",
+"answers": [
+"park",
+"the park",
+"to the park"
+]
+}
+],
+"vocabulary": [
+"dog",
+"name",
+"play",
+"red",
+"ball",
+"take",
+"park",
+"evening"
+]
+},
+{
+"id": "s22",
+"level": 3,
+"topic": "My school",
+"title": "The New Pencil Box",
+"scene": "✏️📦",
+"text": "Aarav has a new pencil box. It is blue. It has two pencils, an eraser and a ruler. Aarav keeps it neat.",
+"moral": "Keep your things neat.",
+"questions": [
+{
+"q": "What colour is the pencil box?",
+"answers": [
+"blue"
+]
+},
+{
+"q": "How many pencils are there?",
+"answers": [
+"two",
+"2"
+]
+}
+],
+"vocabulary": [
+"new",
+"pencil",
+"box",
+"blue",
+"two",
+"eraser",
+"ruler"
+]
+},
+{
+"id": "s23",
+"level": 3,
+"topic": "A rainy day",
+"title": "Muddy Shoes",
+"scene": "👟🌧️",
+"text": "It rained all night. In the morning, the road was muddy. Sara's shoes got dirty. She washed them after school.",
+"moral": "",
+"questions": [
+{
+"q": "Why was the road muddy?",
+"answers": [
+"rain",
+"it rained"
+]
+},
+{
+"q": "Whose shoes got dirty?",
+"answers": [
+"sara",
+"sara's"
+]
+}
+],
+"vocabulary": [
+"night",
+"in",
+"morning",
+"road",
+"shoes",
+"dirty",
+"school"
+]
+},
+{
+"id": "s24",
+"level": 3,
+"topic": "Good habits",
+"title": "Early to Bed",
+"scene": "🛏️🌙",
+"text": "Ayan goes to bed at nine. He wakes up at six. He feels fresh in the morning. He is never late for school.",
+"moral": "Sleep early and wake up early.",
+"questions": [
+{
+"q": "When does Ayan go to bed?",
+"answers": [
+"nine",
+"9",
+"at nine"
+]
+},
+{
+"q": "When does he wake up?",
+"answers": [
+"six",
+"6",
+"at six"
+]
+}
+],
+"vocabulary": [
+"go",
+"bed",
+"nine",
+"up",
+"six",
+"in",
+"morning",
+"late"
+]
+},
+{
+"id": "s25",
+"level": 3,
+"topic": "A visit to the zoo",
+"title": "The Tall Giraffe",
+"scene": "🦒🌳",
+"text": "At the zoo, Tara saw a giraffe. It was very tall. It ate leaves from a high tree. Tara clapped happily.",
+"moral": "",
+"questions": [
+{
+"q": "What did Tara see?",
+"answers": [
+"giraffe",
+"a giraffe"
+]
+},
+{
+"q": "What did the giraffe eat?",
+"answers": [
+"leaves"
+]
+}
+],
+"vocabulary": [
+"giraffe",
+"tall",
+"tree"
+]
+},
+{
+"id": "s26",
+"level": 3,
+"topic": "Helping others",
+"title": "The Thirsty Bird",
+"scene": "🐦💧",
+"text": "It was a hot day. A little bird was thirsty. Neel kept a bowl of water on the wall. The bird drank the water.",
+"moral": "Be kind to birds and animals.",
+"questions": [
+{
+"q": "Why was the bird thirsty?",
+"answers": [
+"hot",
+"hot day",
+"it was hot"
+]
+},
+{
+"q": "Who kept the water?",
+"answers": [
+"neel"
+]
+}
+],
+"vocabulary": [
+"hot",
+"day",
+"thirsty",
+"water",
+"wall"
+]
+},
+{
+"id": "s27",
+"level": 3,
+"topic": "My best friend",
+"title": "Sharing Lunch",
+"scene": "🍱🧒🧒",
+"text": "Isha forgot her lunch box. Her friend Anu shared her chapati. They ate together and laughed.",
+"moral": "Sharing is caring.",
+"questions": [
+{
+"q": "Who forgot her lunch box?",
+"answers": [
+"isha"
+]
+},
+{
+"q": "What did Anu share?",
+"answers": [
+"chapati"
+]
+}
+],
+"vocabulary": [
+"lunch",
+"box",
+"friend",
+"chapati"
+]
+},
+{
+"id": "s28",
+"level": 3,
+"topic": "A day in the park",
+"title": "Kite Day",
+"scene": "🪁🌬️",
+"text": "It was windy in the park. Rohan flew a yellow kite. The kite went high in the sky. Rohan was very happy.",
+"moral": "",
+"questions": [
+{
+"q": "What colour was the kite?",
+"answers": [
+"yellow"
+]
+},
+{
+"q": "How was the weather?",
+"answers": [
+"windy"
+]
+}
+],
+"vocabulary": [
+"windy",
+"in",
+"park",
+"yellow",
+"kite",
+"sky",
+"happy"
+]
+},
+{
+"id": "s29",
+"level": 3,
+"topic": "My family",
+"title": "Sunday Cooking",
+"scene": "🧑‍🍳🥞",
+"text": "Every Sunday, Father cooks breakfast. He makes hot dosas. We help him set the table. We all eat together.",
+"moral": "",
+"questions": [
+{
+"q": "Who cooks on Sunday?",
+"answers": [
+"father"
+]
+},
+{
+"q": "What does he make?",
+"answers": [
+"dosa",
+"dosas",
+"hot dosas"
+]
+}
+],
+"vocabulary": [
+"sunday",
+"father",
+"cook",
+"breakfast",
+"hot",
+"help",
+"table",
+"eat"
+]
+},
+{
+"id": "s30",
+"level": 3,
+"topic": "Animals and nature",
+"title": "The Busy Ant",
+"scene": "🐜🌾",
+"text": "A small ant carried a grain of rice. The grain was heavy. The ant did not stop. It reached its home at last.",
+"moral": "Never give up.",
+"questions": [
+{
+"q": "What did the ant carry?",
+"answers": [
+"rice",
+"grain",
+"grain of rice"
+]
+},
+{
+"q": "Did the ant stop?",
+"answers": [
+"no"
+]
+}
+],
+"vocabulary": [
+"small",
+"ant",
+"rice",
+"heavy"
+]
+},
+{
+"id": "s31",
+"level": 4,
+"topic": "My favourite festival",
+"title": "Diwali at Home",
+"scene": "🪔🎆🍬",
+"text": "Diwali is my favourite festival. We clean our house and make a rangoli at the door. Grandmother makes laddoos and chaklis. In the evening, we light many lamps. We wear new clothes and visit our friends. The whole street shines with lights.",
+"moral": "Festivals bring families together.",
+"questions": [
+{
+"q": "What do we make at the door?",
+"answers": [
+"rangoli"
+]
+},
+{
+"q": "What does Grandmother make?",
+"answers": [
+"laddoos",
+"laddoo",
+"chaklis",
+"laddoos and chaklis"
+]
+},
+{
+"q": "What do we light in the evening?",
+"answers": [
+"lamps",
+"lamp"
+]
+}
+],
+"vocabulary": [
+"festival",
+"clean",
+"house",
+"door",
+"grandmother",
+"laddoo",
+"in",
+"evening"
+]
+},
+{
+"id": "s32",
+"level": 4,
+"topic": "A visit to the zoo",
+"title": "A Day at the Zoo",
+"scene": "🦓🐘🦚",
+"text": "Last Saturday, my class went to the zoo. First we saw a zebra with black and white stripes. Then we saw a huge elephant spraying water. A peacock opened its colourful feathers. We ate our lunch under a big tree. It was a wonderful day.",
+"moral": "",
+"questions": [
+{
+"q": "When did the class go to the zoo?",
+"answers": [
+"saturday",
+"last saturday"
+]
+},
+{
+"q": "What was the elephant doing?",
+"answers": [
+"spraying water",
+"spraying"
+]
+},
+{
+"q": "Where did we eat lunch?",
+"answers": [
+"under a tree",
+"tree",
+"under a big tree"
+]
+}
+],
+"vocabulary": [
+"first",
+"zebra",
+"black",
+"white",
+"elephant",
+"water",
+"peacock",
+"colourful"
+]
+},
+{
+"id": "s33",
+"level": 4,
+"topic": "Helping others",
+"title": "The Lost Puppy",
+"scene": "🐶🏠",
+"text": "One evening, Kavya found a little puppy near her gate. It was crying. Kavya gave it some milk. Then she and her father asked the neighbours. The puppy belonged to Mrs. Joshi. She was very happy to get it back.",
+"moral": "Help those who are lost.",
+"questions": [
+{
+"q": "Where did Kavya find the puppy?",
+"answers": [
+"gate",
+"near her gate"
+]
+},
+{
+"q": "What did Kavya give the puppy?",
+"answers": [
+"milk"
+]
+},
+{
+"q": "Who owned the puppy?",
+"answers": [
+"mrs joshi",
+"joshi"
+]
+}
+],
+"vocabulary": [
+"one",
+"evening",
+"puppy",
+"near",
+"milk",
+"father",
+"happy",
+"back"
+]
+},
+{
+"id": "s34",
+"level": 4,
+"topic": "Good habits",
+"title": "Ayan's Garden",
+"scene": "🪴💧🌼",
+"text": "Ayan planted a seed in a small pot. Every morning he gave it water. He kept the pot in the sun. After many days, a green plant came out. Soon it had a pretty yellow flower. Ayan was proud of his plant.",
+"moral": "Patience and care help things grow.",
+"questions": [
+{
+"q": "Where did Ayan plant the seed?",
+"answers": [
+"pot",
+"in a pot",
+"small pot"
+]
+},
+{
+"q": "What colour was the flower?",
+"answers": [
+"yellow"
+]
+}
+],
+"vocabulary": [
+"seed",
+"in",
+"small",
+"pot",
+"morning",
+"water",
+"sun",
+"day"
+]
+},
+{
+"id": "s35",
+"level": 4,
+"topic": "A rainy day",
+"title": "The Rainy Holiday",
+"scene": "🌧️🎲",
+"text": "It rained heavily on Monday. The school was closed. Aryan and his sister stayed at home. They played carrom and read story books. Mother made hot pakodas. It was a cosy rainy day.",
+"moral": "",
+"questions": [
+{
+"q": "Why was the school closed?",
+"answers": [
+"rain",
+"it rained",
+"heavy rain"
+]
+},
+{
+"q": "What did Mother make?",
+"answers": [
+"pakodas",
+"hot pakodas"
+]
+}
+],
+"vocabulary": [
+"monday",
+"school",
+"sister",
+"read",
+"story",
+"book",
+"mother",
+"hot"
+]
+},
+{
+"id": "s36",
+"level": 4,
+"topic": "My school",
+"title": "Sports Day",
+"scene": "🏃🏅",
+"text": "Today is sports day at our school. Everyone wears white clothes. I run in the race. I do not come first, but I try my best. My teacher says, \"Well done!\" I feel happy.",
+"moral": "Trying your best is what matters.",
+"questions": [
+{
+"q": "What colour clothes do we wear?",
+"answers": [
+"white"
+]
+},
+{
+"q": "What does the teacher say?",
+"answers": [
+"well done"
+]
+}
+],
+"vocabulary": [
+"today",
+"day",
+"school",
+"white",
+"run",
+"in",
+"come",
+"first"
+]
+},
+{
+"id": "s37",
+"level": 4,
+"topic": "Animals and nature",
+"title": "The Clever Crow",
+"scene": "🐦‍⬛🏺🪨",
+"text": "A crow was very thirsty. It found a pot with a little water at the bottom. Its beak could not reach the water. The crow dropped small stones into the pot one by one. The water came up. The crow drank it and flew away.",
+"moral": "Think and you will find a way.",
+"questions": [
+{
+"q": "What did the crow drop into the pot?",
+"answers": [
+"stones",
+"small stones",
+"pebbles"
+]
+},
+{
+"q": "Why could the crow not drink at first?",
+"answers": [
+"water was low",
+"little water",
+"beak could not reach"
+]
+}
+],
+"vocabulary": [
+"crow",
+"thirsty",
+"pot",
+"water",
+"beak",
+"small",
+"stone",
+"one"
+]
+},
+{
+"id": "s38",
+"level": 4,
+"topic": "My best friend",
+"title": "The Broken Crayon",
+"scene": "🖍️💔🤝",
+"text": "Mira broke Zoya's red crayon by mistake. Mira felt sad. She said, \"I am sorry, Zoya.\" Zoya smiled and said, \"It is okay. We can share my other crayons.\" They drew a big rainbow together.",
+"moral": "Saying sorry and forgiving make friendships strong.",
+"questions": [
+{
+"q": "Whose crayon broke?",
+"answers": [
+"zoya",
+"zoya's"
+]
+},
+{
+"q": "What did they draw?",
+"answers": [
+"rainbow",
+"a rainbow",
+"a big rainbow"
+]
+}
+],
+"vocabulary": [
+"red",
+"crayon",
+"sad",
+"sorry",
+"big",
+"rainbow"
+]
+},
+{
+"id": "s39",
+"level": 4,
+"topic": "My family",
+"title": "Grandfather's Stories",
+"scene": "👴🏽📖",
+"text": "Every night, my grandfather tells me a story. Some stories are about kings. Some are about clever animals. He uses funny voices. I laugh a lot. Then I fall asleep.",
+"moral": "",
+"questions": [
+{
+"q": "Who tells stories?",
+"answers": [
+"grandfather",
+"my grandfather"
+]
+},
+{
+"q": "When does he tell stories?",
+"answers": [
+"night",
+"every night"
+]
+}
+],
+"vocabulary": [
+"night",
+"grandfather",
+"story",
+"laugh"
+]
+},
+{
+"id": "s40",
+"level": 4,
+"topic": "A day in the park",
+"title": "The Picnic",
+"scene": "🧺🌳🍉",
+"text": "On Sunday, our family went on a picnic to the park. We carried sandwiches, fruits and juice. My brother and I played catch. Father took photos. We ate watermelon under a tree. We put all the waste in the dustbin before leaving.",
+"moral": "Keep public places clean.",
+"questions": [
+{
+"q": "What did we eat under the tree?",
+"answers": [
+"watermelon"
+]
+},
+{
+"q": "Where did we put the waste?",
+"answers": [
+"dustbin",
+"in the dustbin"
+]
+}
+],
+"vocabulary": [
+"sunday",
+"family",
+"park",
+"sandwich",
+"juice",
+"brother",
+"catch",
+"father"
+]
+},
+{
+"id": "s41",
+"level": 5,
+"topic": "Animals and nature",
+"title": "The Lion and the Mouse",
+"scene": "🦁🐭🕸️",
+"text": "A lion was sleeping in the forest. A little mouse ran over his nose. The lion woke up and caught the mouse. \"Please let me go,\" said the mouse. \"One day I will help you.\" The lion laughed and let him go. A few days later, the lion was caught in a hunter's net. He roared loudly. The mouse heard him and came running. He cut the net with his sharp teeth. The lion was free. \"Thank you, little friend,\" said the lion.",
+"moral": "Even small friends can be a big help.",
+"questions": [
+{
+"q": "Where was the lion sleeping?",
+"answers": [
+"forest",
+"in the forest"
+]
+},
+{
+"q": "How did the mouse help the lion?",
+"answers": [
+"cut the net",
+"cut the net with his teeth",
+"teeth"
+]
+},
+{
+"q": "What did the lion say at the end?",
+"answers": [
+"thank you",
+"thank you little friend"
+]
+}
+],
+"vocabulary": [
+"lion",
+"in",
+"forest",
+"mouse",
+"nose",
+"up",
+"please",
+"go"
+]
+},
+{
+"id": "s42",
+"level": 5,
+"topic": "Helping others",
+"title": "The Kind Shopkeeper",
+"scene": "🏪🍎👵",
+"text": "Raju's grandfather has a small fruit shop in Pune. One day, an old woman came to buy apples. She had very little money. Grandfather gave her the apples and said, \"Pay me when you can.\" The next week, the woman came back with the money and a box of homemade laddoos. \"Thank you for your kindness,\" she said. Raju learned that kindness always comes back.",
+"moral": "Kindness always comes back to you.",
+"questions": [
+{
+"q": "Where is the fruit shop?",
+"answers": [
+"pune",
+"in pune"
+]
+},
+{
+"q": "What did the woman want to buy?",
+"answers": [
+"apples"
+]
+},
+{
+"q": "What did the woman bring the next week?",
+"answers": [
+"laddoos",
+"money and laddoos",
+"money"
+]
+}
+],
+"vocabulary": [
+"grandfather",
+"small",
+"in",
+"one",
+"day",
+"old",
+"apple",
+"money"
+]
+},
+{
+"id": "s43",
+"level": 5,
+"topic": "My school",
+"title": "The Spelling Test",
+"scene": "📝⭐",
+"text": "Ananya had a spelling test on Friday. She was worried. Every evening she practised five words with her mother. She wrote them, said them aloud and used them in sentences. On Friday, she read each word carefully. She got nine out of ten. Her teacher gave her a gold star. Ananya smiled. Practice really helps!",
+"moral": "Practice makes us better.",
+"questions": [
+{
+"q": "When was the test?",
+"answers": [
+"friday",
+"on friday"
+]
+},
+{
+"q": "How many words did she practise each evening?",
+"answers": [
+"five",
+"5"
+]
+},
+{
+"q": "What did the teacher give her?",
+"answers": [
+"gold star",
+"a star",
+"star"
+]
+}
+],
+"vocabulary": [
+"worried",
+"evening",
+"five",
+"word",
+"mother",
+"in",
+"read",
+"nine"
+]
+},
+{
+"id": "s44",
+"level": 5,
+"topic": "Animals and nature",
+"title": "The Hare and the Tortoise",
+"scene": "🐇🐢🏁",
+"text": "A hare always laughed at a slow tortoise. One day the tortoise said, \"Let us have a race.\" The hare ran very fast and left the tortoise far behind. He thought, \"I have lots of time. I will sleep a little.\" The tortoise kept walking slowly and steadily. When the hare woke up, the tortoise was at the finish line. The tortoise won the race!",
+"moral": "Slow and steady wins the race.",
+"questions": [
+{
+"q": "Who was slow?",
+"answers": [
+"tortoise",
+"the tortoise"
+]
+},
+{
+"q": "What did the hare do in the middle of the race?",
+"answers": [
+"slept",
+"sleep",
+"he slept"
+]
+},
+{
+"q": "Who won the race?",
+"answers": [
+"tortoise",
+"the tortoise"
+]
+}
+],
+"vocabulary": [
+"slow",
+"tortoise",
+"one",
+"day",
+"fast",
+"far",
+"time",
+"sleep"
+]
+},
+{
+"id": "s45",
+"level": 5,
+"topic": "My favourite festival",
+"title": "Kites on Sankranti",
+"scene": "🪁☀️🍬",
+"text": "It was Makar Sankranti. The sky was full of colourful kites. Om and his cousin Tanvi went to the terrace with their kites. Om's kite was orange and Tanvi's was green. The wind was strong. Their kites flew higher and higher. In the evening, Grandmother gave everyone tilgul and said, \"Tilgul ghya, god god bola.\" It means, take sweets and speak sweetly.",
+"moral": "Speak kindly to everyone.",
+"questions": [
+{
+"q": "Which festival was it?",
+"answers": [
+"sankranti",
+"makar sankranti"
+]
+},
+{
+"q": "What colour was Om's kite?",
+"answers": [
+"orange"
+]
+},
+{
+"q": "What did Grandmother give everyone?",
+"answers": [
+"tilgul"
+]
+}
+],
+"vocabulary": [
+"sky",
+"full",
+"colourful",
+"kite",
+"cousin",
+"orange_colour",
+"green",
+"wind"
+]
+},
+{
+"id": "s46",
+"level": 5,
+"topic": "A rainy day",
+"title": "The Rainbow After the Rain",
+"scene": "🌧️🌈😊",
+"text": "Ayan was sad because the rain stopped his cricket game. He sat by the window and watched the drops. Slowly, the rain stopped. The sun came out from behind the clouds. Suddenly, Ayan saw a beautiful rainbow in the sky. He counted the colours: red, orange, yellow, green, blue, indigo and violet. \"Seven colours!\" he shouted. Ayan was not sad anymore.",
+"moral": "After sad times, happy times come.",
+"questions": [
+{
+"q": "Why was Ayan sad?",
+"answers": [
+"rain",
+"rain stopped his cricket game",
+"cricket"
+]
+},
+{
+"q": "What did Ayan see in the sky?",
+"answers": [
+"rainbow",
+"a rainbow"
+]
+},
+{
+"q": "How many colours did he count?",
+"answers": [
+"seven",
+"7"
+]
+}
+],
+"vocabulary": [
+"sad",
+"rain",
+"window",
+"sun",
+"out",
+"cloud",
+"rainbow",
+"in"
+]
+},
+{
+"id": "s47",
+"level": 5,
+"topic": "Good habits",
+"title": "The Water Tap",
+"scene": "🚰💧🌍",
+"text": "At school, Sia saw a water tap that was running. No one was using it. Water was going to waste. Sia closed the tap tightly. Her teacher saw her and said, \"Well done, Sia! Water is precious.\" The next day, the class made a poster: Save Water, Save Life. They put it near every tap in the school.",
+"moral": "Do not waste water.",
+"questions": [
+{
+"q": "What did Sia see?",
+"answers": [
+"tap",
+"running tap",
+"a water tap"
+]
+},
+{
+"q": "What did the poster say?",
+"answers": [
+"save water",
+"save water save life"
+]
+}
+],
+"vocabulary": [
+"school",
+"water",
+"no",
+"one",
+"teacher",
+"day",
+"near",
+"in"
+]
+},
+{
+"id": "s48",
+"level": 5,
+"topic": "My best friend",
+"title": "The New Boy",
+"scene": "🧒🏽👋🏫",
+"text": "A new boy named Faiz joined Ayan's class. He did not know anyone. At lunch, he sat alone. Ayan went to him and said, \"Hello! Do you want to eat with us?\" Faiz smiled. Soon he was laughing with everyone. Now Faiz and Ayan are best friends. They play cricket together every day.",
+"moral": "Be friendly to new children.",
+"questions": [
+{
+"q": "What was the new boy's name?",
+"answers": [
+"faiz"
+]
+},
+{
+"q": "Where did Faiz sit at lunch?",
+"answers": [
+"alone"
+]
+},
+{
+"q": "What do they play together?",
+"answers": [
+"cricket"
+]
+}
+],
+"vocabulary": [
+"new",
+"lunch",
+"hello",
+"eat",
+"friend",
+"play",
+"day"
+]
+},
+{
+"id": "s49",
+"level": 5,
+"topic": "A visit to the zoo",
+"title": "The Elephant Who Loved Bananas",
+"scene": "🐘🍌🧑‍🌾",
+"text": "In the Pune zoo lived a gentle elephant named Moti. Moti loved bananas. Every morning, the zookeeper brought him a big bunch. One day, a small boy dropped his cap into Moti's area. Moti picked up the cap with his trunk and gave it back to the boy. Everyone clapped. The zookeeper gave Moti an extra banana for being so kind.",
+"moral": "Good deeds make everyone happy.",
+"questions": [
+{
+"q": "What was the elephant's name?",
+"answers": [
+"moti"
+]
+},
+{
+"q": "What did Moti love?",
+"answers": [
+"bananas",
+"banana"
+]
+},
+{
+"q": "What did Moti give back to the boy?",
+"answers": [
+"cap",
+"his cap"
+]
+}
+],
+"vocabulary": [
+"in",
+"elephant",
+"banana",
+"morning",
+"big",
+"one",
+"day",
+"small"
+]
+},
+{
+"id": "s50",
+"level": 5,
+"topic": "Helping others",
+"title": "Clean Our Street",
+"scene": "🧹🗑️🏘️",
+"text": "There was a lot of rubbish on Neha's street. Neha felt bad. She talked to her friends. On Sunday morning, they all came with gloves and bags. They picked up papers, bottles and wrappers. Some parents helped too. By noon, the street was clean. The neighbours thanked the children and put new dustbins on the street.",
+"moral": "Together we can make our world better.",
+"questions": [
+{
+"q": "What was on Neha's street?",
+"answers": [
+"rubbish",
+"garbage",
+"waste"
+]
+},
+{
+"q": "When did they clean the street?",
+"answers": [
+"sunday",
+"sunday morning"
+]
+},
+{
+"q": "What did the neighbours put on the street?",
+"answers": [
+"dustbins",
+"new dustbins"
+]
+}
+],
+"vocabulary": [
+"bad",
+"friend",
+"sunday",
+"morning",
+"gloves",
+"bag",
+"up",
+"paper"
+]
+}
+]
