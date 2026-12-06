@@ -14,7 +14,7 @@ if (keyFile.exists()) FileInputStream(keyFile).use { keyProps.load(it) }
 
 android {
     namespace = "com.englishbuddy.app"
-    compileSdk = flutter.compileSdkVersion
+    compileSdk = maxOf(flutter.compileSdkVersion, 37)
     ndkVersion = flutter.ndkVersion
 
     compileOptions {
