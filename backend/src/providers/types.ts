@@ -17,4 +17,6 @@ export class ProviderError extends Error {
 export interface TeacherProvider {
   readonly name: string;
   generateTurn(req: TurnRequest): Promise<TeacherTurnOut>;
+  /** Marathi sentence → simple English sentence. Optional: providers without it return 501. */
+  translate?(marathi: string): Promise<string>;
 }

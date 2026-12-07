@@ -10,6 +10,7 @@ import 'services/audio_service.dart';
 import 'services/connectivity_service.dart';
 import 'services/local_database.dart';
 import 'services/speech_service.dart';
+import 'services/translation_service.dart';
 import 'services/tts_service.dart';
 
 // Overridden in main() / tests.
@@ -80,3 +81,12 @@ final dailyPlanProvider = FutureProvider<DailyPlan>((ref) {
   final s = ref.watch(settingsProvider);
   return ref.watch(adaptiveProvider).buildPlan(s);
 });
+
+/// On-device Marathi→English engine (Google ML Kit). Overridden in tests.
+final deviceTranslationProvider = Provider<DeviceTranslationEngine>((ref) => MlKitTranslationEngine());
+
+final translatorProvider = Provider<MarathiTranslator>((ref) => MarathiTranslator(
+      content: ref.watch(contentProvider),
+      device: ref.watch(deviceTranslationProvider),
+      backend: BackendTranslationClient(ref.watch(httpClientProvider)),
+    ));

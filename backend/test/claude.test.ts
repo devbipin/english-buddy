@@ -78,3 +78,16 @@ describe("ClaudeProvider", () => {
     expect(err.kind).toBe("bad_output");
   });
 });
+
+describe("ClaudeProvider.translate", () => {
+  it("asks for a structured translation and returns the English", async () => {
+    next = { status: 200, body: message(JSON.stringify({ english: "I like mangoes." })) };
+    expect(await provider().translate("मला आंबे आवडतात")).toBe("I like mangoes.");
+    expect(lastReq!.body.output_config.format.type).toBe("json_schema");
+    expect(JSON.stringify(lastReq!.body.messages)).toContain("<child_said>");
+  });
+  it("maps refusals", async () => {
+    next = { status: 200, body: message("", "refusal") };
+    await expect(provider().translate("x")).rejects.toMatchObject({ kind: "refused" });
+  });
+});

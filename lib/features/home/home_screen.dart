@@ -19,6 +19,7 @@ const learningModules = [
   LearningModule('🔤', 'Phonics', '/learn/phonics', AppColors.sky),
   LearningModule('📖', 'Reading', '/learn/reading', AppColors.mint),
   LearningModule('🎤', 'Speaking', '/learn/speaking', AppColors.yellow),
+  LearningModule('🗣️', 'Say it in English', '/learn/translate', AppColors.mint),
   LearningModule('✍️', 'Writing', '/learn/writing', AppColors.lavender),
   LearningModule('✏️', 'Grammar', '/learn/grammar', AppColors.peach),
   LearningModule('🎮', 'Fun Games', '/games', AppColors.sky),

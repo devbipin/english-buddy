@@ -58,3 +58,10 @@ export const TeacherTurnSchema = z.object({
   vocabWordId: z.string().nullable().describe("Glossary id of the word being practised, or null."),
 });
 export type TeacherTurnOut = z.infer<typeof TeacherTurnSchema>;
+
+/** Marathi → English request from the "Say it in English" module. */
+export const TranslateRequestSchema = z.object({ marathi: z.string().min(1).max(300) }).strict();
+
+export const TranslationSchema = z.object({
+  english: z.string().describe("The child's sentence in simple, natural English that a Grade 2 child can say aloud."),
+});

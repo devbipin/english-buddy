@@ -8,6 +8,7 @@ import 'package:english_buddy/core/services/connectivity_service.dart';
 import 'package:english_buddy/core/services/local_database.dart';
 import 'package:english_buddy/core/services/pin_service.dart';
 import 'package:english_buddy/core/services/speech_service.dart';
+import 'package:english_buddy/core/services/translation_service.dart';
 import 'package:english_buddy/core/services/tts_service.dart';
 import 'package:flutter/widgets.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
@@ -41,6 +42,7 @@ class TestEnv {
   final SilentAudioService audio = SilentAudioService();
   final DateTime Function() clock;
   http.Client? httpClient;
+  FakeDeviceTranslation deviceTranslation = FakeDeviceTranslation();
   TestEnv(this.db, this.content, {FakeSpeechService? speech, DateTime Function()? clock})
       : speech = speech ?? FakeSpeechService(),
         clock = clock ?? DateTime.now;
@@ -57,6 +59,7 @@ class TestEnv {
         connectivityProvider.overrideWithValue(FixedConnectivityService(online)),
         clockProvider.overrideWithValue(clock),
         if (httpClient != null) httpClientProvider.overrideWithValue(httpClient!),
+        deviceTranslationProvider.overrideWithValue(deviceTranslation),
       ];
 
   ProviderContainer container({AppSettings? settings}) => ProviderContainer(overrides: overrides(settings: settings));
@@ -78,4 +81,22 @@ Future<ProviderContainer> pumpApp(WidgetTester tester, TestEnv env, {AppSettings
   await tester.pumpWidget(UncontrolledProviderScope(container: container, child: const EnglishBuddyApp()));
   await tester.pump(const Duration(milliseconds: 100));
   return container;
+}
+
+/// Stand-in for Google ML Kit on-device translation.
+class FakeDeviceTranslation implements DeviceTranslationEngine {
+  bool ready;
+  bool downloadSucceeds;
+  Map<String, String> answers;
+  int calls = 0;
+  FakeDeviceTranslation({this.ready = true, this.downloadSucceeds = true, Map<String, String>? answers}) : answers = answers ?? {};
+  @override
+  Future<bool> isReady() async => ready;
+  @override
+  Future<bool> download() async => ready = downloadSucceeds;
+  @override
+  Future<String> translate(String marathi) async {
+    calls++;
+    return answers[marathi] ?? 'i went to the market with my father';
+  }
 }

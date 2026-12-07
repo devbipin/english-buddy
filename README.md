@@ -4,7 +4,7 @@
 
 An Android app (Flutter) that teaches English to a Grade 2 child (about 8 years old) in Pune, with Marathi support and **Buddy**, a friendly owl teacher. It works fully offline. A live AI teacher (Claude by default) can be switched on by a parent through a small, secure backend that keeps the AI key off the phone.
 
-> **Status:** source complete, `flutter analyze` clean, **131 Flutter tests + 16 backend tests passing** (run on 6 Dec 2026). The APK has **not** been built yet: the build machine had no Android SDK. Build it on your computer with the steps below.
+> **Status:** `flutter analyze` clean, **141 Flutter tests + 21 backend tests passing** (7 Dec 2026). APKs are built automatically by GitHub Actions on every push to `main` (see Releases).
 
 ---
 
@@ -16,6 +16,7 @@ An Android app (Flutter) that teaches English to a Grade 2 child (about 8 years 
 | Vocabulary | 518 words in 20 topics, each with Marathi meaning, picture (emoji), syllables and example sentence. 8 activities: flashcards, picture quiz, English→Marathi, listen & choose, missing letter, rearrange letters, guess the word, say the word. Favourites. Leitner spaced repetition (1/2/4/8/16 days) |
 | Phonics | 7 levels: alphabet sounds, short vowels, CVC words, consonant blends, digraphs, long vowels / magic e, vowel teams + 30 sight words. Blending, first sound, word families, minimal pairs |
 | Reading | 50 stories in 5 levels: word highlighting while Buddy reads, tap a word for its meaning, read-aloud check (counts recognised words; **not** a pronunciation score), comprehension questions |
+| Say it in English | The child says (or types) any Marathi sentence; Buddy shows and speaks the English, then the child repeats it for a star. Translation: checked phrasebook first, then Buddy's live AI if a parent enabled it, otherwise Google ML Kit on the phone (free, offline after a one-time ~30 MB download). The screen always says which one translated |
 | Speaking | 12 everyday scenarios, repeat-after-me, Marathi→English sentences, sentence building. Unclear speech gets "please say it again", never "wrong" |
 | Writing | Letter tracing A–Z / a–z with tolerant checking, word tracing, free writing (self-check), spelling, dictation, fill-in-blanks, rearrange, picture writing, guided paragraph. Pencil, eraser, undo, clear, hint, submit |
 | Grammar | 18 short lessons with a Marathi explanation and practice each |
@@ -54,8 +55,8 @@ The first screen asks for the child's name (default **Ayan**) and a parent PIN.
 
 ```
 flutter analyze
-flutter test                 # 131 tests: logic, content, AI client/validator, offline teacher, 68 screens, accessibility
-cd backend && npm ci && npm test   # 16 tests: auth, limits, safety, Claude request/refusal/error handling
+flutter test                 # 141 tests: logic, content, AI client/validator, offline teacher, 68 screens, accessibility
+cd backend && npm ci && npm test   # 21 tests: auth, limits, safety, Claude request/refusal/error handling
 ```
 
 ## Build an APK
@@ -101,6 +102,7 @@ The app never contains an AI key. A parent runs the backend in `backend/` (on a 
 | Speech recognition (mic) | Google speech services on the phone (most Android phones have it). Some phones need an internet connection for it |
 | Indian English / Marathi voice | Phone's text-to-speech engine with English (India) voice; Marathi voice optional (Settings › Text-to-speech) |
 | Real phoneme recordings | Optional audio files; see [docs/ADDING_AUDIO.md](docs/ADDING_AUDIO.md) |
+| Say it in English | Marathi speech recognition on the phone (Settings › Google › Voice › add Marathi), otherwise the child types. One-time ~30 MB translator download (internet). AI translation only if the live AI teacher is set up |
 
 ## More docs
 

@@ -236,7 +236,9 @@ class MicButton extends ConsumerWidget {
   final VoidCallback? onPressed;
   final bool enabled;
   final double size;
-  const MicButton({super.key, required this.onPressed, this.enabled = true, this.size = 84});
+  /// Caption under the button (and its screen-reader label), e.g. a Marathi prompt.
+  final String label;
+  const MicButton({super.key, required this.onPressed, this.enabled = true, this.size = 84, this.label = 'Tap to speak'});
 
   @override
   Widget build(BuildContext context, WidgetRef ref) {
@@ -247,7 +249,7 @@ class MicButton extends ConsumerWidget {
         Semantics(
           button: true,
           enabled: enabled,
-          label: listening ? 'Listening. Speak now' : (enabled ? 'Tap to speak' : 'Microphone off'),
+          label: listening ? 'Listening. Speak now' : (enabled ? label : 'Microphone off'),
           child: GestureDetector(
             onTap: enabled && !listening ? onPressed : null,
             child: AnimatedContainer(
@@ -274,7 +276,7 @@ class MicButton extends ConsumerWidget {
           height: 26,
           child: listening
               ? ValueListenableBuilder<double>(valueListenable: speech.level, builder: (_, l, _) => Waveform(level: l))
-              : ExcludeSemantics(child: Text(enabled ? 'Tap to speak' : 'Microphone off', style: AppText.small)),
+              : ExcludeSemantics(child: Text(enabled ? label : 'Microphone off', style: AppText.small.copyWith(fontFamilyFallback: const ['NotoSansDevanagari']))),
         ),
       ]),
     );

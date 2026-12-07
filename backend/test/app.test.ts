@@ -155,3 +155,39 @@ describe("config", () => {
     expect(loadConfig({ DEVICE_TOKENS: TOKEN, CLAUDE_MODEL: "claude-haiku-5-5" }).claudeModel).toBe("claude-haiku-5-5");
   });
 });
+
+describe("POST /v1/translate", () => {
+  const auth = { authorization: `Bearer ${TOKEN}` };
+  class Translator extends StubProvider {
+    constructor(private readonly out: () => Promise<string>) {
+      super(async () => turn());
+    }
+    lastInput = "";
+    async translate(m: string) {
+      this.lastInput = m;
+      return this.out();
+    }
+  }
+
+  it("translates with auth, scrubs contact details and never logs the sentence", async () => {
+    const logs: unknown[] = [];
+    const t = new Translator(async () => "I like mangoes.");
+    const res = await request(make(t, logs)).post("/v1/translate").set(auth).send({ marathi: "मला आंबे आवडतात 9876543210" }).expect(200);
+    expect(res.body).toEqual({ english: "I like mangoes." });
+    expect(t.lastInput).not.toContain("9876543210");
+    expect(JSON.stringify(logs)).not.toContain("आंबे");
+  });
+
+  it("rejects bad tokens and bad bodies", async () => {
+    const t = new Translator(async () => "Hi.");
+    await request(make(t)).post("/v1/translate").send({ marathi: "नमस्कार" }).expect(401);
+    await request(make(t)).post("/v1/translate").set(auth).send({ marathi: "" }).expect(400);
+    await request(make(t)).post("/v1/translate").set(auth).send({ marathi: "x", extra: 1 }).expect(400);
+  });
+
+  it("returns 422 for unsuitable output and 501 when the provider cannot translate", async () => {
+    await request(make(new Translator(async () => "Let's try a different sentence."))).post("/v1/translate").set(auth).send({ marathi: "x" }).expect(422);
+    await request(make(new Translator(async () => "go to www.bad.com"))).post("/v1/translate").set(auth).send({ marathi: "x" }).expect(422);
+    await request(make(new DemoProvider())).post("/v1/translate").set(auth).send({ marathi: "x" }).expect(501);
+  });
+});

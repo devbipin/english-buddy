@@ -1,6 +1,6 @@
 # Requirements traceability matrix
 
-Maps each requirement in the master prompt to where it is built and how it is checked. "Tests" refers to files under `test/` (Flutter) and `backend/test/` (Node). Every listed test was run and passed on 6 Dec 2026 (Flutter 131/131, backend 16/16).
+Maps each requirement in the master prompt to where it is built and how it is checked. "Tests" refers to files under `test/` (Flutter) and `backend/test/` (Node). Every listed test was run and passed on 6 Dec 2026 (Flutter 141/141, backend 21/21; updated 7 Dec 2026).
 
 Legend: ✅ done and tested · 🟡 done, checked by rendering test or by hand only · ⚠️ done with a documented limitation (see KNOWN_LIMITATIONS.md)
 
@@ -35,3 +35,4 @@ Legend: ✅ done and tested · 🟡 done, checked by rendering test or by hand o
 | 27 | Cloud failures fall back gracefully | `ClassroomScreen._run` | `features_test.dart` (503 → offline; phone offline → no backend call) | ✅ |
 | 28 | Tests, README, .env template, AI guide, APK/signing instructions, limitations | `README.md`, `backend/.env.example`, `docs/*` | – | ✅ |
 | 29 | Development checklist | `docs/DEVELOPMENT_CHECKLIST.md` | – | ✅ |
+| 30 | (Added 7 Dec) Child speaks Marathi; app translates to English and speaks it | `features/translate/`, `MarathiTranslator` (phrasebook → AI → ML Kit), backend `/v1/translate` | `translation_test.dart`, 2 widget tests in `features_test.dart`, backend translate tests | ✅ (device untested ⚠️) |

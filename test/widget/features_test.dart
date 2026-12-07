@@ -155,5 +155,44 @@ void main() {
     }
   });
 
+  testWidgets('Say it in English: Marathi speech is translated, spoken, and repeating it earns a star', (tester) async {
+    final speech = FakeSpeechService(queue: [
+      const SpeechResult('मी बाबांबरोबर बाजारात गेलो', 0.9),
+      const SpeechResult('I went to the market with my father', 0.9),
+    ]);
+    final env = (await tester.runAsync(() => makeEnv(speech: speech)))!;
+    final c = await pumpApp(tester, env);
+    c.read(routerProvider).go('/learn/translate');
+    await settle(tester);
+    await tester.tap(find.bySemanticsLabel('मराठीत बोल'));
+    await settle(tester, 4);
+    expect(speech.requestedLocales.first, 'mr_IN');
+    expect(find.text('I went to the market with my father.'), findsOneWidget);
+    await tester.scrollUntilVisible(find.text('📱 Translated on this phone (may not be perfect)'), 200, scrollable: find.byType(Scrollable).last);
+    await tester.scrollUntilVisible(find.bySemanticsLabel('Tap to speak'), 200, scrollable: find.byType(Scrollable).last);
+    await tester.tap(find.bySemanticsLabel('Tap to speak'));
+    await settle(tester, 4);
+    expect(speech.requestedLocales.last, 'en_IN');
+    expect(find.text('Wonderful! You said it in English!'), findsOneWidget);
+    final stars = await tester.runAsync(() => c.read(rewardsRepoProvider).totalStars());
+    expect(stars, greaterThan(0));
+  });
+
+  testWidgets('Say it in English: phone without Marathi recognition offers typing; translator download prompt', (tester) async {
+    final env = (await tester.runAsync(() => makeEnv(speech: FakeSpeechService(locales: {'en_IN'}))))!;
+    env.deviceTranslation = FakeDeviceTranslation(ready: false);
+    final c = await pumpApp(tester, env);
+    c.read(routerProvider).go('/learn/translate');
+    await settle(tester);
+    expect(find.textContaining('cannot listen to Marathi'), findsOneWidget);
+    await tester.enterText(find.byType(TextField), 'मी शाळेत गेलो');
+    await tester.tap(find.byTooltip('Send'));
+    await settle(tester, 3);
+    expect(find.text('Download translator'), findsOneWidget);
+    await tester.tap(find.text('Download translator'));
+    await settle(tester, 4);
+    expect(find.text('I went to the market with my father.'), findsOneWidget);
+  });
+
   test('settings type used in tests compiles', () => expect(const AppSettings().onboarded, isFalse));
 }

@@ -24,6 +24,8 @@ abstract class SpeechService {
   ValueListenable<double> get level; // 0..1 sound level for the waveform
   Future<MicState> prepare();
   Future<SpeechResult?> listenOnce({String locale = 'en_IN', Duration max = const Duration(seconds: 8)});
+  /// True if the phone's recogniser offers [locale] (e.g. `mr_IN` for Marathi).
+  Future<bool> supportsLocale(String locale);
   Future<void> cancel();
 }
 
@@ -55,7 +57,9 @@ class DeviceSpeechService implements SpeechService {
     SpeechRecognitionResult? last;
     final locales = await _stt.locales();
     final ids = locales.map((l) => l.localeId).toSet();
-    final useLocale = ids.contains(locale) ? locale : (ids.contains('en_US') ? 'en_US' : null);
+    // English falls back to another English voice; other languages never fall back to English.
+    final useLocale = ids.contains(locale) ? locale : (locale.startsWith('en') && ids.contains('en_US') ? 'en_US' : null);
+    if (useLocale == null && !locale.startsWith('en')) return null;
     _listening.value = true;
     await _stt.listen(
       listenOptions: SpeechListenOptions(
@@ -98,6 +102,13 @@ class DeviceSpeechService implements SpeechService {
   }
 
   @override
+  Future<bool> supportsLocale(String locale) async {
+    if (await prepare() != MicState.ready) return false;
+    final ids = (await _stt.locales()).map((l) => l.localeId.replaceAll('-', '_')).toSet();
+    return ids.contains(locale);
+  }
+
+  @override
   Future<void> cancel() async {
     await _stt.cancel();
     _listening.value = false;
@@ -108,7 +119,11 @@ class DeviceSpeechService implements SpeechService {
 class FakeSpeechService implements SpeechService {
   final List<SpeechResult?> queue;
   MicState state;
-  FakeSpeechService({List<SpeechResult?>? queue, this.state = MicState.ready}) : queue = queue ?? [];
+  Set<String> locales;
+  final List<String> requestedLocales = [];
+  FakeSpeechService({List<SpeechResult?>? queue, this.state = MicState.ready, Set<String>? locales})
+      : queue = queue ?? [],
+        locales = locales ?? {'en_IN', 'mr_IN'};
   final _l = ValueNotifier(false);
   final _v = ValueNotifier(0.0);
   @override
@@ -118,8 +133,12 @@ class FakeSpeechService implements SpeechService {
   @override
   Future<MicState> prepare() async => state;
   @override
-  Future<SpeechResult?> listenOnce({String locale = 'en_IN', Duration max = const Duration(seconds: 8)}) async =>
-      state != MicState.ready ? null : (queue.isEmpty ? const SpeechResult('', 0) : queue.removeAt(0));
+  Future<SpeechResult?> listenOnce({String locale = 'en_IN', Duration max = const Duration(seconds: 8)}) async {
+    requestedLocales.add(locale);
+    return state != MicState.ready ? null : (queue.isEmpty ? const SpeechResult('', 0) : queue.removeAt(0));
+  }
+  @override
+  Future<bool> supportsLocale(String locale) async => state == MicState.ready && locales.contains(locale);
   @override
   Future<void> cancel() async {}
 }

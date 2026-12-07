@@ -4,8 +4,8 @@ import { makeTokenChecker } from "./auth.js";
 import type { Config } from "./config.js";
 import { Limiter } from "./limits.js";
 import { ProviderError, type TeacherProvider } from "./providers/types.js";
-import { minimiseRequest, safeFallbackTurn, sanitizeTurn } from "./safety.js";
-import { TurnRequestSchema } from "./schema.js";
+import { isUnsafe, LIMITS, minimiseRequest, safeFallbackTurn, sanitizeTurn, scrubInput } from "./safety.js";
+import { TranslateRequestSchema, TurnRequestSchema } from "./schema.js";
 
 export interface AppDeps {
   config: Config;
@@ -67,6 +67,35 @@ export function createApp({ config, provider, limiter, log = (e) => console.log(
         default:
           return res.status(503).json({ error: "unavailable" });
       }
+    }
+  });
+
+  /** Marathi → English for the "Say it in English" module. The sentence is never logged. */
+  app.post("/v1/translate", async (req: Request, res: Response) => {
+    const device = checkToken(req.header("authorization"));
+    if (!device) return res.status(401).json({ error: "unauthorized" });
+    const parsed = TranslateRequestSchema.safeParse(req.body);
+    if (!parsed.success) return res.status(400).json({ error: "invalid_request" });
+    if (!provider.translate) return res.status(501).json({ error: "not_supported" });
+    const blocked = lim.take(device);
+    if (blocked) return res.status(429).json({ error: blocked });
+    const started = Date.now();
+    try {
+      let english = (await provider.translate(scrubInput(parsed.data.marathi))).trim();
+      if (english.length > LIMITS.question) english = `${english.slice(0, LIMITS.question).trimEnd()}…`;
+      if (!english || isUnsafe(english) || /^let.?s try a different sentence/i.test(english)) {
+        log({ event: "translate_replaced", device });
+        return res.status(422).json({ error: "unsuitable" });
+      }
+      log({ event: "translate_ok", device, ms: Date.now() - started });
+      return res.json({ english });
+    } catch (err) {
+      const kind = err instanceof ProviderError ? err.kind : "upstream";
+      log({ event: "translate_error", kind, device, ms: Date.now() - started });
+      if (kind === "rate_limited") return res.status(429).json({ error: "rate_limited" });
+      if (kind === "refused" || kind === "bad_output") return res.status(422).json({ error: "unsuitable" });
+      if (kind === "auth") return res.status(502).json({ error: "server_misconfigured" });
+      return res.status(503).json({ error: "unavailable" });
     }
   });
 

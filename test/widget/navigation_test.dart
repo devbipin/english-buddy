@@ -19,7 +19,7 @@ const routes = [
   '/learn/grammar', '/learn/grammar/nouns', '/learn/grammar/articles',
   '/games', '/games/word_match', '/games/memory', '/games/spelling_bee', '/games/word_puzzle', '/games/listen_tap',
   '/games/picture_quiz', '/games/build_sentence', '/games/phonics_train', '/games/balloon_pop', '/games/guess_animal',
-  '/games/missing_letter', '/games/treasure_hunt',
+  '/games/missing_letter', '/games/treasure_hunt', '/learn/translate',
   '/daily', '/progress', '/parent', '/teacher/session/newWords', '/teacher/session/story', '/teacher/session/phonics',
   '/teacher/session/grammar', '/teacher/session/speaking', '/teacher/session/revise', '/teacher/session/questions', '/teacher/session/teachEnglish',
 ];

@@ -18,6 +18,11 @@ Honest list of what is not done, not verified, or depends on something outside t
 - Speech recognition uses the phone's Google speech service. Children's speech is often recognised poorly; the app asks to repeat on low confidence and accepts small slips, but it **cannot judge pronunciation**. Some phones need internet for recognition.
 - Hands-free mode listens only after Buddy finishes speaking; on some phones with loud speakers, echo may still be picked up. Push-to-talk is the default.
 
+## Say it in English (Marathi → English)
+- Translations that are not in the built-in phrasebook come from a machine (Google ML Kit on the phone, or the AI if enabled). They can be wrong or sound unnatural, so the screen labels the source. ML Kit's Marathi quality has not been checked here.
+- Needs the phone's speech service to support Marathi (mr-IN); otherwise the child types. Not tested on a real phone yet.
+- The first use downloads the ML Kit translator (~30 MB) and needs internet; after that it works offline.
+
 ## Writing
 - Free writing, dictation and picture writing are **self-checked** (the child compares with the model answer). There is no handwriting recognition (e.g. ML Kit Digital Ink is not integrated).
 - Tracing checks shape coverage and staying on the path, not stroke order.

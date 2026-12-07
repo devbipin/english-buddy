@@ -103,6 +103,8 @@ Reply (all fields always present; unused ones are `null`):
   "nextAction": "wait_for_answer", "vocabWordId": "fruits_apple" }
 ```
 
+`POST /v1/translate` with the same token: `{"marathi": "मला आंबे आवडतात"}` → `{"english": "I like mangoes."}` (422 if unsuitable for a child, 501 if the provider can't translate). Used by the Say it in English module; it counts toward the same limits.
+
 Statuses: 400 bad request, 401 bad token, 429 rate/daily limit, 502 server AI credentials wrong, 503 AI unavailable. A refused or unsafe AI reply is replaced with a safe, friendly turn (HTTP 200).
 
 ## Using a different AI provider

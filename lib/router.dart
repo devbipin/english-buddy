@@ -17,6 +17,7 @@ import 'features/progress/progress_screens.dart';
 import 'features/reading/reading_screens.dart';
 import 'features/rewards/rewards_screens.dart';
 import 'features/speaking/speaking_screens.dart';
+import 'features/translate/translate_screen.dart';
 import 'features/vocabulary/vocabulary_screens.dart';
 import 'features/writing/writing_screens.dart';
 
@@ -76,6 +77,7 @@ final routerProvider = Provider<GoRouter>((ref) {
       page('/learn/speaking/repeat', (_) => const RepeatSentencesScreen()),
       page('/learn/speaking/mr2en', (_) => const MarathiToEnglishScreen()),
       page('/learn/speaking/build', (_) => const BuildSentenceScreen()),
+      page('/learn/translate', (_) => const TranslateScreen()),
       page('/learn/writing', (_) => const WritingHomeScreen()),
       page('/learn/writing/trace/:mode', (s) => TracingScreen(mode: s.pathParameters['mode']!)),
       page('/learn/writing/free', (_) => const FreeWritingScreen()),
