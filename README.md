@@ -85,7 +85,7 @@ flutter build apk --debug
    flutter build apk --release --split-per-abi   # smaller APKs per CPU type
    flutter build appbundle --release      # for Google Play
    ```
-   Without `key.properties` the release build falls back to the debug key, which is fine for home use but not for the Play Store.
+   Without `key.properties` the release build uses the home signing key committed in `android/app/signing/` (chosen so GitHub builds update each other on the phone). Anyone with access to this private repo can sign builds with it, so use your own key for a Play Store release.
 4. Install: `adb install build/app/outputs/flutter-apk/app-release.apk`, or copy the APK to the phone and open it (allow "install unknown apps" for the file manager).
 
 App id: `com.englishbuddy.app`, minimum Android 6.0 (API 23).

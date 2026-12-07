@@ -8,8 +8,10 @@ plugins {
 }
 
 // Release signing: create android/key.properties (see README "Build an APK").
+// Without android/key.properties, the committed home key (app/signing/) is used so updates install over each other.
 val keyProps = Properties()
-val keyFile = rootProject.file("key.properties")
+val ownKey = rootProject.file("key.properties")
+val keyFile = if (ownKey.exists()) ownKey else file("signing/home-signing.properties")
 if (keyFile.exists()) FileInputStream(keyFile).use { keyProps.load(it) }
 
 android {
