@@ -28,7 +28,10 @@ class _TranslateScreenState extends ConsumerState<TranslateScreen> {
   String? _marathi, _heard, _msg;
   FeedbackKind _kind = FeedbackKind.info;
   TranslationResult? _result;
-  bool _typing = false, _marathiMic = true, _done = false;
+  bool _typing = false, _done = false;
+  int _misses = 0;
+  static const _marathiHelp = 'If the phone keeps missing Marathi, a parent can add it: Google app › profile picture › '
+      'Settings › Voice › Languages › add मराठी (Marathi). It needs internet unless Marathi is downloaded for offline use.';
   final _text = TextEditingController();
   final _scroll = ScrollController();
   final List<TranslationResult> _history = [];
@@ -42,20 +45,7 @@ class _TranslateScreenState extends ConsumerState<TranslateScreen> {
     _ttsSvc = ref.read(ttsProvider);
     _speechSvc = ref.read(speechProvider);
     ref.read(recorderProvider).rememberLesson('/learn/translate', 'Say it in English');
-    WidgetsBinding.instance.addPostFrameCallback((_) async {
-      final ok = await _speechSvc.supportsLocale('mr_IN');
-      if (!mounted) return;
-      setState(() {
-        _marathiMic = ok;
-        if (!ok) {
-          _typing = true;
-          _kind = FeedbackKind.info;
-          _msg = 'This phone cannot listen to Marathi yet, so please type the Marathi sentence. '
-              'A parent can add Marathi in Settings › Google › Voice (speech recognition).';
-        }
-      });
-      if (ok) _ttsSvc.speak('Say a sentence in Marathi. I will tell you how to say it in English!');
-    });
+    WidgetsBinding.instance.addPostFrameCallback((_) => _ttsSvc.speak('Say a sentence in Marathi. I will tell you how to say it in English!'));
   }
 
   @override
@@ -92,11 +82,24 @@ class _TranslateScreenState extends ConsumerState<TranslateScreen> {
     setState(() => _mood = BuddyMood.idle);
     if (r == null || r.isEmpty) {
       setState(() {
+        _misses++;
         _kind = FeedbackKind.info;
-        _msg = 'I could not hear you clearly. Please say it again, or type it.';
+        _msg = _misses >= 2 ? _marathiHelp : 'I could not hear you clearly. Please say it again, or type it.';
+        if (_misses >= 2) _typing = true;
       });
       return;
     }
+    // No Devanagari at all usually means the phone recognised English instead of Marathi.
+    if (!RegExp(r'[\u0900-\u097F]').hasMatch(r.text)) {
+      setState(() {
+        _misses++;
+        _typing = true;
+        _kind = FeedbackKind.info;
+        _msg = 'I heard "${r.text}" in English letters. Please speak in Marathi, or type it in Marathi. $_marathiHelp';
+      });
+      return;
+    }
+    _misses = 0;
     await _translate(r.text);
   }
 
@@ -247,7 +250,6 @@ class _TranslateScreenState extends ConsumerState<TranslateScreen> {
     final micOn = ref.watch(settingsProvider).micEnabled;
     return ModuleScaffold(
       title: 'Say it in English',
-      actions: const [Padding(padding: EdgeInsets.only(right: 12), child: Center(child: StarCount()))],
       body: ListView(controller: _scroll, padding: const EdgeInsets.all(16), children: [
         Center(child: BuddyOwl(mood: _mood, size: 110)),
         const SizedBox(height: 8),
@@ -334,9 +336,9 @@ class _TranslateScreenState extends ConsumerState<TranslateScreen> {
         ];
       case _Stage.ask:
         return [
-          if (_marathiMic) Center(child: MicButton(onPressed: _listenMarathi, enabled: micOn, label: 'मराठीत बोल')),
-          if (_typing || !_marathiMic || !micOn) _typeBox('Type in Marathi (मराठीत लिहा)', _translate),
-          if (_marathiMic && micOn && !_typing)
+          Center(child: MicButton(onPressed: _listenMarathi, enabled: micOn, label: 'मराठीत बोल')),
+          if (_typing || !micOn) _typeBox('Type in Marathi (मराठीत लिहा)', _translate),
+          if (micOn && !_typing)
             TextButton(onPressed: () => setState(() => _typing = true), child: const Text('Type instead')),
         ];
     }

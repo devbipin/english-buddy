@@ -20,7 +20,7 @@ Honest list of what is not done, not verified, or depends on something outside t
 
 ## Say it in English (Marathi → English)
 - Translations that are not in the built-in phrasebook come from a machine (Google ML Kit on the phone, or the AI if enabled). They can be wrong or sound unnatural, so the screen labels the source. ML Kit's Marathi quality has not been checked here.
-- Needs the phone's speech service to support Marathi (mr-IN); otherwise the child types. Not tested on a real phone yet.
+- Spoken Marathi uses Google's speech service, usually online. Android's list of 'supported' languages only shows offline packs, so the app no longer relies on it; if the phone returns English letters instead of Marathi, the child is asked to speak again or type.
 - The first use downloads the ML Kit translator (~30 MB) and needs internet; after that it works offline.
 
 ## Writing

@@ -178,13 +178,20 @@ void main() {
     expect(stars, greaterThan(0));
   });
 
-  testWidgets('Say it in English: phone without Marathi recognition offers typing; translator download prompt', (tester) async {
-    final env = (await tester.runAsync(() => makeEnv(speech: FakeSpeechService(locales: {'en_IN'}))))!;
+  testWidgets('Say it in English: English-only recognition result asks for Marathi and offers typing; translator download prompt', (tester) async {
+    final speech = FakeSpeechService(queue: [const SpeechResult('me shalet gelo', 0.8)]);
+    final env = (await tester.runAsync(() => makeEnv(speech: speech)))!;
     env.deviceTranslation = FakeDeviceTranslation(ready: false);
     final c = await pumpApp(tester, env);
     c.read(routerProvider).go('/learn/translate');
     await settle(tester);
-    expect(find.textContaining('cannot listen to Marathi'), findsOneWidget);
+    expect(find.textContaining('cannot listen'), findsNothing);
+    expect(find.byType(StarCount), findsOneWidget, reason: 'only one star counter in the app bar');
+    await tester.tap(find.bySemanticsLabel('मराठीत बोल'));
+    await settle(tester, 3);
+    expect(speech.requestedLocales, ['mr_IN']);
+    expect(find.textContaining('in English letters'), findsOneWidget);
+    await tester.scrollUntilVisible(find.byType(TextField), 200, scrollable: find.byType(Scrollable).last);
     await tester.enterText(find.byType(TextField), 'मी शाळेत गेलो');
     await tester.tap(find.byTooltip('Send'));
     await settle(tester, 3);
