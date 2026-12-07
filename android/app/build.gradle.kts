@@ -66,3 +66,8 @@ kotlin {
 flutter {
     source = "../.."
 }
+
+dependencies {
+    // On-device Marathi → English translation (see MainActivity.kt).
+    implementation("com.google.mlkit:translate:17.0.3")
+}

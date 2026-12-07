@@ -1,7 +1,7 @@
 import 'dart:async';
 import 'dart:convert';
 
-import 'package:google_mlkit_translation/google_mlkit_translation.dart';
+import 'package:flutter/services.dart';
 import 'package:http/http.dart' as http;
 
 import '../models/content_models.dart';
@@ -47,24 +47,19 @@ abstract class DeviceTranslationEngine {
   Future<String> translate(String marathi);
 }
 
+/// Google ML Kit on-device translation, implemented in MainActivity.kt (channel `englishbuddy/translate`).
 class MlKitTranslationEngine implements DeviceTranslationEngine {
-  final _manager = OnDeviceTranslatorModelManager();
-  OnDeviceTranslator? _translator;
-
-  // English is built into ML Kit; only the Marathi model is downloaded.
-  @override
-  Future<bool> isReady() => _manager.isModelDownloaded(TranslateLanguage.marathi.bcpCode);
+  static const _channel = MethodChannel('englishbuddy/translate');
 
   @override
-  Future<bool> download() =>
-      // Wi-Fi is not required: families often use mobile data. The size is shown before downloading.
-      _manager.downloadModel(TranslateLanguage.marathi.bcpCode, isWifiRequired: false);
+  Future<bool> isReady() async => (await _channel.invokeMethod<bool>('isReady')) ?? false;
 
   @override
-  Future<String> translate(String marathi) {
-    _translator ??= OnDeviceTranslator(sourceLanguage: TranslateLanguage.marathi, targetLanguage: TranslateLanguage.english);
-    return _translator!.translateText(marathi);
-  }
+  Future<bool> download() async => (await _channel.invokeMethod<bool>('download')) ?? false;
+
+  @override
+  Future<String> translate(String marathi) async =>
+      (await _channel.invokeMethod<String>('translate', {'text': marathi})) ?? '';
 }
 
 /// Calls the parent's English Buddy backend (`POST /v1/translate`). The AI key stays on the backend.
