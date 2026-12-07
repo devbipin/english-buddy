@@ -187,6 +187,10 @@ void main() {
     await settle(tester);
     expect(find.textContaining('cannot listen'), findsNothing);
     expect(find.byType(StarCount), findsOneWidget, reason: 'only one star counter in the app bar');
+    // Translator not downloaded yet: offered up front, before the child speaks.
+    expect(find.text('Download translator'), findsOneWidget);
+    await tester.tap(find.text('Not now (type instead)'));
+    await settle(tester);
     await tester.tap(find.bySemanticsLabel('मराठीत बोल'));
     await settle(tester, 3);
     expect(speech.requestedLocales, ['mr_IN']);

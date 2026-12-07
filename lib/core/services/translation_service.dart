@@ -25,11 +25,18 @@ class TranslationResult {
 }
 
 class TranslationException implements Exception {
-  /// needs_download, download_failed, unsafe, empty, failed
+  /// needs_download, download_failed, unsafe, empty, failed, timeout
   final String kind;
-  const TranslationException(this.kind);
+  /// Short technical detail shown in small print, so a parent's screenshot shows what went wrong.
+  final String? detail;
+  const TranslationException(this.kind, [this.detail]);
   @override
-  String toString() => 'TranslationException($kind)';
+  String toString() => 'TranslationException($kind${detail == null ? '' : ': $detail'})';
+}
+
+String _short(Object e) {
+  final t = e.toString().replaceAll(RegExp(r'\s+'), ' ');
+  return t.length > 140 ? '${t.substring(0, 140)}…' : t;
 }
 
 /// On-device machine translation engine (Marathi → English).
@@ -44,18 +51,14 @@ class MlKitTranslationEngine implements DeviceTranslationEngine {
   final _manager = OnDeviceTranslatorModelManager();
   OnDeviceTranslator? _translator;
 
+  // English is built into ML Kit; only the Marathi model is downloaded.
   @override
-  Future<bool> isReady() async =>
-      await _manager.isModelDownloaded(TranslateLanguage.marathi.bcpCode) &&
-      await _manager.isModelDownloaded(TranslateLanguage.english.bcpCode);
+  Future<bool> isReady() => _manager.isModelDownloaded(TranslateLanguage.marathi.bcpCode);
 
   @override
-  Future<bool> download() async {
-    // Wi-Fi is not required: families often use mobile data. The size is shown before downloading.
-    final mr = await _manager.downloadModel(TranslateLanguage.marathi.bcpCode, isWifiRequired: false);
-    final en = await _manager.downloadModel(TranslateLanguage.english.bcpCode, isWifiRequired: false);
-    return mr && en;
-  }
+  Future<bool> download() =>
+      // Wi-Fi is not required: families often use mobile data. The size is shown before downloading.
+      _manager.downloadModel(TranslateLanguage.marathi.bcpCode, isWifiRequired: false);
 
   @override
   Future<String> translate(String marathi) {
@@ -107,6 +110,7 @@ class TranslatorConfig {
 /// Marathi → English: phrasebook first, then Buddy's AI (if a parent turned it on and the phone is online),
 /// then on-device ML Kit translation.
 class MarathiTranslator {
+  final Duration checkTimeout, translateTimeout, downloadTimeout;
   final LearningContent content;
   final DeviceTranslationEngine device;
   final BackendTranslationClient backend;
@@ -114,7 +118,14 @@ class MarathiTranslator {
     for (final p in content.marathiToEnglish) normalize(p.marathi): p.english,
   };
 
-  MarathiTranslator({required this.content, required this.device, required this.backend});
+  MarathiTranslator({
+    required this.content,
+    required this.device,
+    required this.backend,
+    this.checkTimeout = const Duration(seconds: 10),
+    this.translateTimeout = const Duration(seconds: 20),
+    this.downloadTimeout = const Duration(minutes: 5),
+  });
 
   static String normalize(String s) =>
       s.replaceAll(RegExp('[।॥.,!?‘’"“”\':;-]'), ' ').replaceAll(RegExp(r'\s+'), ' ').trim();
@@ -125,6 +136,28 @@ class MarathiTranslator {
     e = e[0].toUpperCase() + e.substring(1);
     if (!RegExp(r'[.!?]$').hasMatch(e)) e = '$e.';
     return e;
+  }
+
+  /// Whether the on-device Marathi model is present. Never hangs or throws: errors count as "not ready".
+  Future<bool> isDeviceReady() async {
+    try {
+      return await device.isReady().timeout(checkTimeout);
+    } catch (_) {
+      return false;
+    }
+  }
+
+  /// One-time model download. Throws [TranslationException] (download_failed / timeout) instead of hanging.
+  Future<void> downloadDeviceModel() async {
+    bool ok;
+    try {
+      ok = await device.download().timeout(downloadTimeout);
+    } on TimeoutException {
+      throw const TranslationException('timeout', 'download');
+    } catch (e) {
+      throw TranslationException('download_failed', _short(e));
+    }
+    if (!ok) throw const TranslationException('download_failed');
   }
 
   Future<TranslationResult> translate(String marathi, {TranslatorConfig config = const TranslatorConfig(), bool online = false}) async {
@@ -141,11 +174,13 @@ class MarathiTranslator {
       if (ai != null) result = TranslationResult(_tidy(ai), TranslationSource.ai);
     }
     if (result == null) {
-      if (!await device.isReady()) throw const TranslationException('needs_download');
+      if (!await isDeviceReady()) throw const TranslationException('needs_download');
       try {
-        result = TranslationResult(_tidy(await device.translate(marathi.trim())), TranslationSource.device);
-      } catch (_) {
-        throw const TranslationException('failed');
+        result = TranslationResult(_tidy(await device.translate(marathi.trim()).timeout(translateTimeout)), TranslationSource.device);
+      } on TimeoutException {
+        throw const TranslationException('timeout', 'translate');
+      } catch (e) {
+        throw TranslationException('failed', _short(e));
       }
     }
     if (result.english.length < 2) throw const TranslationException('failed');

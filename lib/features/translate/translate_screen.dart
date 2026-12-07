@@ -25,7 +25,7 @@ class TranslateScreen extends ConsumerStatefulWidget {
 class _TranslateScreenState extends ConsumerState<TranslateScreen> {
   _Stage _stage = _Stage.ask;
   BuddyMood _mood = BuddyMood.idle;
-  String? _marathi, _heard, _msg;
+  String? _marathi, _heard, _msg, _detail;
   FeedbackKind _kind = FeedbackKind.info;
   TranslationResult? _result;
   bool _typing = false, _done = false;
@@ -45,7 +45,10 @@ class _TranslateScreenState extends ConsumerState<TranslateScreen> {
     _ttsSvc = ref.read(ttsProvider);
     _speechSvc = ref.read(speechProvider);
     ref.read(recorderProvider).rememberLesson('/learn/translate', 'Say it in English');
-    WidgetsBinding.instance.addPostFrameCallback((_) => _ttsSvc.speak('Say a sentence in Marathi. I will tell you how to say it in English!'));
+    WidgetsBinding.instance.addPostFrameCallback((_) {
+      _ttsSvc.speak('Say a sentence in Marathi. I will tell you how to say it in English!');
+      _checkTranslator();
+    });
   }
 
   @override
@@ -110,6 +113,7 @@ class _TranslateScreenState extends ConsumerState<TranslateScreen> {
       _stage = _Stage.translating;
       _mood = BuddyMood.thinking;
       _msg = null;
+      _detail = null;
       _heard = null;
       _done = false;
     });
@@ -134,7 +138,8 @@ class _TranslateScreenState extends ConsumerState<TranslateScreen> {
       _scrollToAnswer();
       await _ttsSvc.speak('In English we say: ${r.english}');
       if (mounted) setState(() => _mood = BuddyMood.idle);
-    } on TranslationException catch (e) {
+    } catch (err) {
+      final e = err is TranslationException ? err : TranslationException('failed', err.toString());
       if (!mounted) return;
       setState(() {
         _mood = BuddyMood.encouraging;
@@ -144,8 +149,10 @@ class _TranslateScreenState extends ConsumerState<TranslateScreen> {
           'needs_download' => null,
           'unsafe' => 'Let\'s try a different sentence.',
           'empty' => 'Please say or type a Marathi sentence first.',
-          _ => 'Buddy could not translate that. Try a shorter sentence.',
+          'timeout' => 'The translator is taking too long. Please check the internet and tap Send again.',
+          _ => 'Buddy could not translate that. Please try again.',
         };
+        _detail = e.detail;
       });
     }
   }
@@ -160,18 +167,43 @@ class _TranslateScreenState extends ConsumerState<TranslateScreen> {
   }
 
   Future<void> _download() async {
-    setState(() => _stage = _Stage.downloading);
-    final ok = await ref.read(deviceTranslationProvider).download();
-    if (!mounted) return;
-    if (ok && _marathi != null) {
-      await _translate(_marathi!);
-    } else {
+    setState(() {
+      _stage = _Stage.downloading;
+      _msg = null;
+      _detail = null;
+    });
+    try {
+      await ref.read(translatorProvider).downloadDeviceModel();
+    } on TranslationException catch (e) {
+      if (!mounted) return;
       setState(() {
         _stage = _Stage.needsDownload;
         _kind = FeedbackKind.tryAgain;
         _msg = 'The download did not finish. Please check the internet and try again.';
+        _detail = e.detail;
+      });
+      return;
+    }
+    if (!mounted) return;
+    if (_marathi != null) {
+      await _translate(_marathi!);
+    } else {
+      setState(() {
+        _stage = _Stage.ask;
+        _kind = FeedbackKind.correct;
+        _msg = 'The translator is ready! Now say or type a Marathi sentence.';
       });
     }
+  }
+
+  /// Checks the on-device translator when the screen opens, so the one-time download is offered
+  /// before the child speaks (not after a long wait).
+  Future<void> _checkTranslator() async {
+    final s = ref.read(settingsProvider);
+    if (s.onlineAiEnabled && s.aiConfigured) return; // AI translates; the device model is only a fallback
+    final ready = await ref.read(translatorProvider).isDeviceReady();
+    if (!mounted || ready || _stage != _Stage.ask) return;
+    setState(() => _stage = _Stage.needsDownload);
   }
 
   Future<void> _listenEnglish() async {
@@ -257,6 +289,8 @@ class _TranslateScreenState extends ConsumerState<TranslateScreen> {
         const MarathiText('मराठीत एक वाक्य बोल. बडी तुला इंग्रजीत कसे म्हणायचे ते शिकवेल!', size: 16),
         const SizedBox(height: 12),
         if (_msg != null) Padding(padding: const EdgeInsets.only(bottom: 12), child: FeedbackBanner(_kind, _msg!)),
+        if (_detail != null)
+          Padding(padding: const EdgeInsets.only(bottom: 12), child: Text('Details for a parent: $_detail', style: AppText.small, textAlign: TextAlign.center)),
         if (_marathi != null)
           PastelCard(
             color: AppColors.peach,
@@ -292,13 +326,13 @@ class _TranslateScreenState extends ConsumerState<TranslateScreen> {
           PastelCard(
             color: AppColors.sky,
             child: Column(children: [
-              const Text('Buddy needs to download the Marathi translator once (about 30 MB). '
+              const Text('First, Buddy needs to download the Marathi translator once (about 30 MB). '
                   'After that, it works without internet.', style: AppText.body, textAlign: TextAlign.center),
               const SizedBox(height: 4),
               const Text('Ask a grown-up first. It uses internet data.', style: AppText.small, textAlign: TextAlign.center),
               const SizedBox(height: 12),
               FilledButton.icon(onPressed: _download, icon: const Icon(Icons.download_rounded), label: const Text('Download translator')),
-              TextButton(onPressed: _again, child: const Text('Not now')),
+              TextButton(onPressed: _again, child: const Text('Not now (type instead)')),
             ]),
           ),
         ];

@@ -80,4 +80,26 @@ void main() {
       throwsA(isA<TranslationException>().having((e) => e.kind, 'kind', 'unsafe')),
     );
   });
+
+  test('ML Kit errors or hangs never leave the app stuck', () async {
+    MarathiTranslator quick(FakeDeviceTranslation d) => MarathiTranslator(
+          content: content,
+          device: d,
+          backend: BackendTranslationClient(MockClient((_) async => http.Response('', 500))),
+          checkTimeout: const Duration(milliseconds: 50),
+          translateTimeout: const Duration(milliseconds: 50),
+        );
+    expect(
+      () => quick(FakeDeviceTranslation()..checkThrows = true).translate('काहीतरी'),
+      throwsA(isA<TranslationException>().having((e) => e.kind, 'kind', 'needs_download')),
+    );
+    expect(
+      () => quick(FakeDeviceTranslation()..translateHangs = true).translate('काहीतरी'),
+      throwsA(isA<TranslationException>().having((e) => e.kind, 'kind', 'timeout')),
+    );
+    expect(
+      () => quick(FakeDeviceTranslation(ready: false)..downloadThrows = true).downloadDeviceModel(),
+      throwsA(isA<TranslationException>().having((e) => e.kind, 'kind', 'download_failed')),
+    );
+  });
 }

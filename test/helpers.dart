@@ -1,3 +1,5 @@
+import 'dart:async';
+
 import 'package:english_buddy/app.dart';
 import 'package:english_buddy/core/models/content_models.dart';
 import 'package:english_buddy/core/models/settings.dart';
@@ -87,16 +89,25 @@ Future<ProviderContainer> pumpApp(WidgetTester tester, TestEnv env, {AppSettings
 class FakeDeviceTranslation implements DeviceTranslationEngine {
   bool ready;
   bool downloadSucceeds;
+  /// Simulate ML Kit misbehaving: throw from the model check, or never answer.
+  bool checkThrows = false, translateHangs = false, downloadThrows = false;
   Map<String, String> answers;
   int calls = 0;
   FakeDeviceTranslation({this.ready = true, this.downloadSucceeds = true, Map<String, String>? answers}) : answers = answers ?? {};
   @override
-  Future<bool> isReady() async => ready;
+  Future<bool> isReady() async {
+    if (checkThrows) throw Exception('model check failed');
+    return ready;
+  }
   @override
-  Future<bool> download() async => ready = downloadSucceeds;
+  Future<bool> download() async {
+    if (downloadThrows) throw Exception('download error');
+    return ready = downloadSucceeds;
+  }
   @override
   Future<String> translate(String marathi) async {
     calls++;
+    if (translateHangs) await Completer<void>().future;
     return answers[marathi] ?? 'i went to the market with my father';
   }
 }
