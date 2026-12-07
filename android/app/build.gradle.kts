@@ -53,6 +53,12 @@ android {
     buildTypes {
         release {
             signingConfig = if (keyFile.exists()) signingConfigs.getByName("release") else signingConfigs.getByName("debug")
+            // R8 renamed/stripped ML Kit Translate internals and the model
+            // download crashed with a NullPointerException in release builds.
+            // Keep the code as-is; the keep rules guard us if this is re-enabled.
+            isMinifyEnabled = false
+            isShrinkResources = false
+            proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
         }
     }
 }
